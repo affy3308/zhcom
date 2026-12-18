@@ -1,0 +1,16 @@
+{
+  "name": "zhcom-mirror",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Декодированная копия сайта zhcom.ru: зеркало, декодированный бандл Nuxt, реверс API и интеграции с 1С",
+  "scripts": {
+    "crawl": "node tools/crawl.js",
+    "crawl:media": "node tools/crawl.js --media",
+    "summarize": "node tools/summarize_flats.js",
+    "beautify": "node tools/beautify.js",
+    "extract-lot": "node tools/extract_lot.js"
+  },
+  "dependencies": {
+    "js-beautify": "^1.15.0"
+  }
+}
