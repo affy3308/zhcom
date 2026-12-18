@@ -243,7 +243,7 @@ VChips.CVC2X2fg.css
 VDropDown.Cbmdjn-0.css
 VDropDownSingle.DL4KjjAO.css
 VFile.BnM2kgoz.css
-VFileUpload.DTAmJ_wg.css
+VFileUpload.DTAmwJ_g.css
 VInfo.dLzQBk-2.css
 VInput.B33AP4eM.css
 VInputThousands.CcNhej7n.css

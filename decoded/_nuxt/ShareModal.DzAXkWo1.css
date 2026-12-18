@@ -1,0 +1,70 @@
+._ShareModal_6dhtt_15 {
+  background: #0000;
+  bottom: 9rem;
+  display: flex;
+  justify-content: center;
+  left: 0;
+  position: fixed;
+  right: 0;
+  z-index: 9999
+}
+
+._wrapperModal_6dhtt_26 {
+  background-color: var(--base-0);
+  border-radius: 1.4rem;
+  box-shadow: var(--box-shadow-default);
+  color: var(--base-800);
+  height: fit-content;
+  margin: auto auto 0;
+  padding: 1.2rem 2rem;
+  width: calc(100% - 6.4rem);
+  z-index: 200
+}
+
+@media(max-width:767.98px) {
+  ._wrapperModal_6dhtt_26 {
+    padding: 2rem;
+    width: calc(100% - 4rem)
+  }
+}
+
+._wrapper_6dhtt_26 {
+  align-items: center;
+  display: flex;
+  flex: 1;
+  gap: .8rem;
+  justify-content: space-between
+}
+
+._buttons_6dhtt_52 {
+  align-items: center;
+  display: flex;
+  gap: .4rem
+}
+
+._text_6dhtt_58 {
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._closeIcon_6dhtt_67 {
+  align-items: center;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  height: 2.6rem;
+  justify-content: center;
+  min-width: 2.6rem;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._left_6dhtt_78 {
+  align-items: center;
+  display: flex;
+  gap: .8rem
+}

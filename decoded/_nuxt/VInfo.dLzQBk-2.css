@@ -1,0 +1,30 @@
+._VInfo_g243h_15 {
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%;
+  margin-top: .8rem;
+  position: relative;
+  width: calc(100% - 2rem)
+}
+
+._VInfo_g243h_15.__absolute_g243h_26 {
+  margin: 0;
+  position: absolute;
+  top: calc(100% + .8rem)
+}
+
+._VInfo_g243h_15.__dark_g243h_37,
+._VInfo_g243h_15.__light_g243h_34 {
+  color: var(--base-500)
+}
+
+._VInfo_g243h_15.__alert_g243h_40 {
+  color: var(--error-500)
+}
+
+._VInfo_g243h_15.__disabled_g243h_43 {
+  color: var(--base-200)
+}

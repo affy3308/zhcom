@@ -1,0 +1,52 @@
+._TagsSelectFilter_1a327_15 {
+  position: relative
+}
+
+._TagsSelectFilter_1a327_15.__isDropdown_1a327_18 {
+  flex-shrink: 0;
+  width: 21rem
+}
+
+._TagsSelectFilter_1a327_15.__fullWidth_1a327_22 {
+  max-width: 100%;
+  min-width: 100%
+}
+
+._icon_1a327_27.__info_1a327_27 {
+  color: var(--base-200)
+}
+
+@media(max-width:1279.98px) {
+  ._icon_1a327_27.__desktop_1a327_31 {
+    display: none
+  }
+}
+
+._icon_1a327_27.__mobile_1a327_35 {
+  display: none;
+  pointer-events: none
+}
+
+@media(max-width:1279.98px) {
+  ._icon_1a327_27.__mobile_1a327_35 {
+    display: flex;
+    pointer-events: all
+  }
+}
+
+._option_1a327_46 {
+  align-items: center;
+  display: flex;
+  gap: .9rem
+}
+
+._modalContent_1a327_52 {
+  padding: .8rem .8rem 0;
+  width: 100%
+}
+
+@media(max-width:767.98px) {
+  ._modalContent_1a327_52 {
+    padding: .8rem .4rem 0
+  }
+}

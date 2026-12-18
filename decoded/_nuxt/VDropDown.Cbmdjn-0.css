@@ -1,0 +1,26 @@
+._VDropDown_1cmc5_15 {
+  position: relative
+}
+
+._VDropDown_1cmc5_15.__left_1cmc5_18 ._dropdown_1cmc5_18 {
+  left: 0
+}
+
+._VDropDown_1cmc5_15.__right_1cmc5_21 ._dropdown_1cmc5_18 {
+  right: 0
+}
+
+._VDropDown_1cmc5_15.__center_1cmc5_24 ._dropdown_1cmc5_18 {
+  left: 50%;
+  transform: translate(-50%)
+}
+
+._trigger_1cmc5_29 {
+  position: relative
+}
+
+._dropdown_1cmc5_18 {
+  position: absolute;
+  top: 100%;
+  z-index: 100
+}

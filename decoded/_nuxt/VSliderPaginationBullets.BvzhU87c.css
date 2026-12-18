@@ -1,0 +1,53 @@
+._VSliderPaginationBullets_70ccz_15 {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  --bullet-width: .8rem;
+  --gap: .8rem
+}
+
+._VSliderPaginationBullets_70ccz_15.__dark_70ccz_23 ._bullet_70ccz_23 {
+  background-color: var(--opacity-black-20)
+}
+
+._VSliderPaginationBullets_70ccz_15.__dark_70ccz_23 ._bullet_70ccz_23.__active_70ccz_26 {
+  background-color: var(--base-800)
+}
+
+._container_70ccz_30 {
+  display: flex;
+  overflow: hidden;
+  padding: .1rem 0
+}
+
+._center_70ccz_36 {
+  align-items: center;
+  display: flex;
+  height: 100%;
+  position: relative;
+  width: 0
+}
+
+._wrapper_70ccz_44 {
+  align-items: center;
+  display: inline-flex;
+  gap: var(--gap);
+  transition: transform var(--default-transition), width var(--default-transition);
+  width: calc(var(--visible-count)*var(--bullet-width) + (var(--visible-count) - 1)*var(--gap))
+}
+
+._bullet_70ccz_23 {
+  border-radius: calc(var(--bullet-width)/2);
+  cursor: pointer;
+  display: inline-block;
+  flex-shrink: 0;
+  height: var(--bullet-width);
+  min-width: var(--bullet-width);
+  overflow: hidden;
+  position: relative;
+  transition: var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none;
+  width: var(--bullet-width)
+}

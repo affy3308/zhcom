@@ -1,0 +1,45 @@
+._VSkeleton_fh15w_15 {
+  border-radius: 1.2rem;
+  overflow: hidden;
+  position: relative
+}
+
+._VSkeleton_fh15w_15 ._highlight_fh15w_20 {
+  animation: _translate-left_fh15w_1 1.5s infinite;
+  content: "";
+  display: block;
+  height: 200%;
+  left: 0;
+  position: absolute;
+  top: -25%;
+  transform: skew(-10deg);
+  width: 100%
+}
+
+@keyframes _translate-left_fh15w_1 {
+  0% {
+    opacity: 0;
+    transform: translate(-110%) skew(-10deg)
+  }
+
+  30% {
+    opacity: 1
+  }
+
+  70% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0;
+    transform: translate(110%) skew(-10deg)
+  }
+}
+
+._VSkeleton_fh15w_15.__sharp_fh15w_47 {
+  border-radius: 0
+}
+
+._VSkeleton_fh15w_15.__round_fh15w_50 {
+  border-radius: 100%
+}

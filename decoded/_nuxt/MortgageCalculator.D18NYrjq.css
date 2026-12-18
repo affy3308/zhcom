@@ -1,0 +1,1080 @@
+._adaptive_1js4p_15 {
+  align-items: center;
+  display: flex;
+  gap: .8rem
+}
+
+._btn_1js4p_21 {
+  background-color: var(--base-0)
+}
+
+@media(max-width:767.98px) {
+
+  ._btn_1js4p_21,
+  ._order_1js4p_26 {
+    width: 100%
+  }
+}
+
+._programs_18ovr_15 {
+  margin-bottom: 2.4rem
+}
+
+@media(max-width:767.98px) {
+  ._programs_18ovr_15 {
+    margin-bottom: 2.8rem
+  }
+}
+
+._row_18ovr_24 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem
+}
+
+._row_18ovr_24.__price_18ovr_29 {
+  margin-bottom: 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._row_18ovr_24.__price_18ovr_29 {
+    margin-bottom: 2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._row_18ovr_24.__price_18ovr_29 {
+    margin-bottom: 1.2rem
+  }
+}
+
+._row_18ovr_24.__payment_18ovr_42 {
+  margin-bottom: 2rem
+}
+
+@media(max-width:767.98px) {
+  ._row_18ovr_24.__payment_18ovr_42 {
+    margin-bottom: 1.2rem
+  }
+}
+
+._row_18ovr_24.__term_18ovr_50 {
+  margin-bottom: 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._row_18ovr_24.__term_18ovr_50 {
+    margin-bottom: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._row_18ovr_24.__term_18ovr_50 {
+    margin-bottom: 3.2rem
+  }
+}
+
+._rootWrap_18ovr_64 {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem
+}
+
+@media(max-width:767.98px) {
+  ._rootWrap_18ovr_64 {
+    gap: .4rem
+  }
+}
+
+._wrap_18ovr_75 {
+  display: flex;
+  flex-direction: column
+}
+
+._text_18ovr_80 {
+  font-size: 1.6rem;
+  font-weight: 500;
+  justify-content: space-between;
+  letter-spacing: -.024rem;
+  line-height: 110%
+}
+
+._price_18ovr_88 {
+  color: var(--base-500);
+  margin-top: .4rem
+}
+
+._FullPaymentFooter_cpabc_15 {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  margin-top: auto
+}
+
+@media(max-width:1279.98px) {
+  ._FullPaymentFooter_cpabc_15 {
+    align-items: center;
+    background-color: var(--base-0);
+    bottom: 0;
+    box-shadow: var(--box-shadow-top);
+    flex-direction: row;
+    gap: 1.2rem;
+    justify-content: space-between;
+    left: 0;
+    padding: 2.4rem 3.2rem;
+    position: fixed;
+    right: 0;
+    z-index: 4
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FullPaymentFooter_cpabc_15 {
+    flex-direction: column;
+    padding: 1.6rem 2.4rem
+  }
+}
+
+._buttons_cpabc_44 {
+  align-items: center;
+  display: flex;
+  gap: .8rem
+}
+
+@media(max-width:1279.98px) {
+  ._buttons_cpabc_44 {
+    gap: .4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._buttons_cpabc_44 {
+    width: 100%
+  }
+}
+
+._back_cpabc_60 {
+  flex-shrink: 0;
+  width: 10rem
+}
+
+._MortgageCalculatorFilterBlock_1eczp_15 {
+  display: flex;
+  flex-direction: column;
+  top: var(--header-h);
+  z-index: 10
+}
+
+._MortgageCalculatorFilterBlock_1eczp_15.__sticky_1eczp_21 {
+  position: sticky
+}
+
+@media(max-width:1279.98px) {
+  ._MortgageCalculatorFilterBlock_1eczp_15 {
+    height: max-content;
+    order: none;
+    padding: 0;
+    position: static
+  }
+
+  ._MortgageCalculatorFilterBlock_1eczp_15.__sticky_1eczp_21 {
+    position: static
+  }
+}
+
+._filter_1eczp_36 {
+  flex: 1;
+  margin-bottom: 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._filter_1eczp_36 {
+    margin-bottom: 1.6rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._filter_1eczp_36 {
+    margin-bottom: 1.6rem
+  }
+}
+
+._btn_1eczp_51 {
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._btn_1eczp_51 {
+    display: none
+  }
+}
+
+._adaptive_1eczp_60 {
+  display: none
+}
+
+@media(max-width:767.98px) {
+  ._adaptive_1eczp_60 {
+    display: flex;
+    flex-direction: column;
+    width: 100%
+  }
+}
+
+._textInfo_1eczp_71 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  margin-top: auto
+}
+
+@media(max-width:1279.98px) {
+  ._textInfo_1eczp_71 {
+    margin-top: 0
+  }
+}
+
+@media(max-width:767.98px) {
+  ._textInfo_1eczp_71 {
+    gap: 2rem
+  }
+}
+
+._infoText_1eczp_88 {
+  color: var(--base-600);
+  font-size: 1.3rem;
+  font-weight: 400;
+  letter-spacing: -.0195rem;
+  line-height: 130%;
+  max-width: 41.6rem
+}
+
+._MortgageBankLogos_zy4t0_15 {
+  align-items: center;
+  display: flex;
+  min-width: 11.3rem
+}
+
+@media(max-width:767.98px) {
+  ._MortgageBankLogos_zy4t0_15 {
+    min-width: auto
+  }
+}
+
+._logo_zy4t0_26 {
+  align-items: center;
+  background: var(--base-100);
+  border: .6rem solid var(--base-0);
+  border-radius: 100%;
+  display: flex;
+  height: 4.4rem;
+  justify-content: center;
+  margin-left: -1rem;
+  overflow: hidden;
+  position: relative;
+  width: 4.4rem
+}
+
+@media(max-width:767.98px) {
+  ._logo_zy4t0_26 {
+    height: 4rem;
+    width: 4rem
+  }
+}
+
+._logo_zy4t0_26:first-child {
+  margin-left: 0
+}
+
+@media(max-width:767.98px) {
+  ._logo_zy4t0_26 {
+    border-width: .4rem
+  }
+}
+
+._logo_zy4t0_26.__hiddenLogoLength_zy4t0_53 {
+  align-items: center;
+  background-color: var(--base-100);
+  border: none;
+  border: .6rem solid var(--base-0);
+  color: var(--base-700);
+  display: flex;
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  height: 4.4rem;
+  justify-content: center;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%;
+  width: 4.4rem
+}
+
+@media(max-width:767.98px) {
+  ._logo_zy4t0_26.__hiddenLogoLength_zy4t0_53 {
+    height: 4rem;
+    width: 4rem
+  }
+}
+
+._image_zy4t0_77 {
+  height: 2.1rem;
+  padding: .1rem;
+  width: 2.1rem
+}
+
+._tag_138db_15 {
+  left: 3.2rem;
+  position: absolute;
+  top: -1.2rem
+}
+
+@media(max-width:767.98px) {
+  ._tag_138db_15 {
+    left: 1.4rem
+  }
+}
+
+._tag_138db_15 ._tagElement_138db_25 {
+  background: var(--primary-600)
+}
+
+._best_138db_29 {
+  align-items: center;
+  border-top: 1px solid var(--opacity-black-10);
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.6rem;
+  padding-top: 1.5rem
+}
+
+@media(max-width:1279.98px) {
+  ._best_138db_29 {
+    align-items: flex-end
+  }
+}
+
+@media(max-width:767.98px) {
+  ._best_138db_29 {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.2rem
+  }
+}
+
+._bestText_138db_50 {
+  color: var(--base-700);
+  font-size: 1.3rem;
+  font-weight: 400;
+  letter-spacing: -.0195rem;
+  line-height: 130%;
+  max-width: 39.3rem
+}
+
+._bestText_138db_50 .isTablet {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._bestText_138db_50 .isTablet {
+    display: block
+  }
+
+  ._bestText_138db_50 .isDesktop {
+    display: none
+  }
+
+  ._bestText_138db_50 {
+    max-width: 100%
+  }
+}
+
+._bestBtn_138db_77 {
+  align-items: center;
+  display: flex;
+  gap: .4rem
+}
+
+@media(max-width:767.98px) {
+  ._bestBtn_138db_77 {
+    justify-content: space-between;
+    width: 100%
+  }
+}
+
+._MortgageBankCard_1vdbn_15 {
+  position: relative
+}
+
+._MortgageBankCard_1vdbn_15:not(.__bestOffer_1vdbn_18) ._cardShell_1vdbn_18 {
+  transition: border-color var(--default-transition)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._MortgageBankCard_1vdbn_15:not(.__bestOffer_1vdbn_18) ._cardShell_1vdbn_18:hover {
+    border-color: var(--primary-600)
+  }
+}
+
+._MortgageBankCard_1vdbn_15.__bestOffer_1vdbn_18 ._cardShell_1vdbn_18 {
+  border: .2rem solid var(--primary-600)
+}
+
+@media(max-width:767.98px) {
+  ._MortgageBankCard_1vdbn_15.__bestOffer_1vdbn_18 ._headerLeft_1vdbn_30 {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    width: 100%
+  }
+
+  ._MortgageBankCard_1vdbn_15.__bestOffer_1vdbn_18 ._priceBlock_1vdbn_37 {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: .7rem
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._MortgageBankCard_1vdbn_15.__bestOffer_1vdbn_18 ._seporator_1vdbn_44 {
+    margin: 0 1.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._MortgageBankCard_1vdbn_15 .accordionItem_content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.6rem;
+    margin-top: 2.6rem
+  }
+}
+
+._cardShell_1vdbn_18 {
+  background-color: var(--base-0);
+  border: 1px solid var(--base-200);
+  border-radius: var(--radius-40);
+  overflow: hidden;
+  padding: 2.4rem 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._cardShell_1vdbn_18 {
+    border: none;
+    border-radius: var(--radius-24);
+    padding: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._cardShell_1vdbn_18 {
+    border-radius: var(--radius-18);
+    padding: 1.6rem
+  }
+}
+
+._mobileOnly_1vdbn_78 {
+  display: none
+}
+
+@media(max-width:767.98px) {
+  ._mobileOnly_1vdbn_78 {
+    display: block
+  }
+}
+
+._normalVersion_1vdbn_87 {
+  display: block
+}
+
+@media(max-width:767.98px) {
+  ._normalVersion_1vdbn_87 {
+    display: none
+  }
+
+  ._normalVersion_1vdbn_87.__forceShowOnMobile_1vdbn_96 {
+    display: block
+  }
+}
+
+._headerRow_1vdbn_101 {
+  align-items: center;
+  display: flex;
+  gap: 6rem;
+  justify-content: space-between;
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._headerRow_1vdbn_101 {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.8rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._headerRow_1vdbn_101 {
+    gap: 2.5rem
+  }
+}
+
+._headerLeft_1vdbn_30 {
+  align-items: center;
+  display: flex;
+  gap: 1.6rem
+}
+
+@media(max-width:767.98px) {
+  ._headerLeft_1vdbn_30 {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: .4rem
+  }
+}
+
+._headerRight_1vdbn_134 {
+  align-items: center;
+  display: flex;
+  gap: .8rem
+}
+
+._firstWrapper_1vdbn_140 {
+  align-items: center;
+  display: flex;
+  gap: 1.6rem
+}
+
+._bankWrapper_1vdbn_146 {
+  align-items: center;
+  display: flex;
+  gap: .8rem;
+  padding-bottom: .8rem
+}
+
+@media(max-width:767.98px) {
+  ._bankWrapper_1vdbn_146 {
+    padding: 0
+  }
+}
+
+._tooltipWrapper_1vdbn_158 {
+  align-items: center;
+  color: var(--base-300);
+  display: flex;
+  gap: .4rem
+}
+
+@media(max-width:1279.98px) {
+  ._tooltipText_1vdbn_166 {
+    font-family: var(--additional-font);
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: -.024rem;
+    letter-spacing: 0;
+    line-height: 110%;
+    padding: 1.6rem 3.2rem 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._tooltipText_1vdbn_166 {
+    font-family: var(--additional-font);
+    font-size: 1.3rem;
+    font-weight: 500;
+    letter-spacing: -.0195rem;
+    letter-spacing: 0;
+    line-height: 110%;
+    padding: 1.6rem 2.4rem 2.4rem
+  }
+}
+
+._price_1vdbn_37 {
+  color: var(--base-800);
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: -.04rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._price_1vdbn_37 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    letter-spacing: -.036rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._price_1vdbn_37 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: -.024rem;
+    line-height: 110%
+  }
+}
+
+._bankProgramm_1vdbn_212 {
+  color: var(--base-800)
+}
+
+._bankCount_1vdbn_222,
+._bankProgramm_1vdbn_212 {
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._bankCount_1vdbn_222 {
+  color: var(--base-500)
+}
+
+._data_1vdbn_232 {
+  color: var(--base-800);
+  display: inline-block;
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -.024rem;
+  line-height: 100%;
+  padding-top: .89rem
+}
+
+@media(max-width:1279.98px) {
+  ._data_1vdbn_232 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: -.024rem;
+    line-height: 110%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._data_1vdbn_232 {
+    padding-top: .2rem
+  }
+}
+
+._rightWrapper_1vdbn_255 {
+  align-items: center;
+  display: flex
+}
+
+._rightWrapper_1vdbn_255>div {
+  min-width: 9.5rem
+}
+
+._rightWrapper_1vdbn_255>div:first-child {
+  width: 10.4rem
+}
+
+@media(max-width:1279.98px) {
+  ._rightWrapper_1vdbn_255 {
+    justify-content: space-between;
+    width: 100%
+  }
+
+  ._rightWrapper_1vdbn_255>div {
+    min-width: unset;
+    width: 100%
+  }
+
+  ._rightWrapper_1vdbn_255>div:first-child {
+    width: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._rightWrapper_1vdbn_255 {
+    flex-wrap: wrap;
+    gap: 1.6rem
+  }
+
+  ._rightWrapper_1vdbn_255>div:first-child {
+    width: 100%
+  }
+
+  ._rightWrapper_1vdbn_255>div {
+    flex: 1 1 45%
+  }
+}
+
+._seporator_1vdbn_44 {
+  background-color: var(--base-200);
+  display: inline-block;
+  height: 1.6rem;
+  margin: 0 2rem;
+  width: .1rem
+}
+
+@media(max-width:1279.98px) {
+  ._seporator_1vdbn_44 {
+    margin: 0 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._seporator_1vdbn_44 {
+    display: none
+  }
+}
+
+._mortgageBankCardAccordion_1vdbn_309 {
+  width: 100%
+}
+
+._mortgageBankCardAccordionContent_1vdbn_313 {
+  position: relative
+}
+
+._body_1vdbn_317 {
+  display: flex;
+  flex-direction: column;
+  padding-top: 2.6rem
+}
+
+@media(max-width:767.98px) {
+  ._body_1vdbn_317 {
+    display: flex;
+    flex: 1 1 45%;
+    flex-direction: column;
+    padding-top: 0
+  }
+}
+
+._topInfo_1vdbn_331 {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 1.2rem
+}
+
+._arrow_1vdbn_338 {
+  align-items: center;
+  background-color: var(--base-0);
+  border-radius: 100%;
+  color: var(--primary-900);
+  display: flex;
+  flex-shrink: 0;
+  height: 3.2rem;
+  justify-content: center;
+  width: 3.2rem
+}
+
+._icon_1vdbn_350 {
+  transition: transform var(--default-transition)
+}
+
+._icon_1vdbn_350.__rotated_1vdbn_353 {
+  transform: rotate(180deg)
+}
+
+._normalVersion_1vdbn_87.__clickable_1vdbn_357 {
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._MortgageCalculatorPanel_rbumm_15 {
+  align-items: center;
+  display: flex;
+  justify-content: space-between
+}
+
+._MortgageCalculatorPanel_rbumm_15 ._order_rbumm_20.__adaptive_rbumm_20 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._MortgageCalculatorPanel_rbumm_15 ._order_rbumm_20 {
+    display: none
+  }
+
+  ._MortgageCalculatorPanel_rbumm_15 ._order_rbumm_20.__adaptive_rbumm_20 {
+    display: flex
+  }
+
+  ._MortgageCalculatorPanel_rbumm_15 ._select_rbumm_30 {
+    display: none
+  }
+}
+
+._wrapperLeft_rbumm_35 {
+  align-items: center;
+  display: flex;
+  gap: 5rem
+}
+
+@media(max-width:1279.98px) {
+  ._wrapperLeft_rbumm_35 {
+    display: none
+  }
+}
+
+._wrapper_rbumm_35 {
+  align-items: center;
+  display: flex
+}
+
+@media(max-width:1279.98px) {
+  ._wrapper_rbumm_35 {
+    display: none
+  }
+}
+
+._select_rbumm_30 {
+  width: 27.1rem
+}
+
+@media(max-width:1279.98px) {
+  ._select_rbumm_30 {
+    display: none
+  }
+}
+
+._text_rbumm_65 {
+  color: var(--base-600);
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._adaptiveText_rbumm_75 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._adaptiveText_rbumm_75 {
+    color: var(--base-600);
+    display: block;
+    font-family: var(--additional-font);
+    font-size: 1.3rem;
+    font-weight: 500;
+    letter-spacing: -.0195rem;
+    letter-spacing: 0;
+    line-height: 110%
+  }
+
+  ._adaptiveText_rbumm_75 span {
+    color: var(--base-800)
+  }
+}
+
+@media(max-width:767.98px) {
+  ._adaptiveText_rbumm_75 {
+    text-align: start
+  }
+}
+
+._isMobile_rbumm_99 {
+  display: none
+}
+
+@media(max-width:767.98px) {
+  ._isMobile_rbumm_99 {
+    display: block
+  }
+}
+
+._adaptive_rbumm_75 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._adaptive_rbumm_75 {
+    display: flex
+  }
+}
+
+@media(max-width:767.98px) {
+  ._adaptive_rbumm_75 {
+    display: none
+  }
+}
+
+._MortgageCalculatorSkeleton_s635r_15 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem
+}
+
+@media(max-width:767.98px) {
+  ._MortgageCalculator_157tc_16.__empty_157tc_16 ._content_157tc_16 {
+    padding: 5rem 0
+  }
+}
+
+._MortgageCalculator_157tc_16.__medium_157tc_23 ._title_157tc_23 {
+  font-size: 4rem;
+  font-weight: 500;
+  letter-spacing: -.12rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._MortgageCalculator_157tc_16.__medium_157tc_23 ._title_157tc_23 {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._MortgageCalculator_157tc_16.__medium_157tc_23 ._title_157tc_23 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+._MortgageCalculator_157tc_16.__small_157tc_45 ._title_157tc_23 {
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%;
+  margin-bottom: 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._MortgageCalculator_157tc_16.__small_157tc_45 ._title_157tc_23 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._MortgageCalculator_157tc_16.__small_157tc_45 ._title_157tc_23 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%
+  }
+}
+
+._title_157tc_23 {
+  color: var(--base-800);
+  margin-bottom: 4.8rem
+}
+
+@media(max-width:1279.98px) {
+  ._title_157tc_23 {
+    margin-bottom: 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._title_157tc_23 {
+    margin-bottom: 2.4rem
+  }
+}
+
+._main_157tc_84 {
+  display: flex
+}
+
+@media(max-width:1279.98px) {
+  ._main_157tc_84 {
+    flex-direction: column
+  }
+}
+
+._filterBox_157tc_93 {
+  flex-shrink: 0;
+  margin-right: 3.2rem;
+  width: 44rem
+}
+
+@media(max-width:1279.98px) {
+  ._filterBox_157tc_93 {
+    margin-bottom: 3.2rem;
+    margin-right: 0;
+    width: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._filterBox_157tc_93 {
+    margin-bottom: 2rem
+  }
+}
+
+._content_157tc_16 {
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._content_157tc_16 {
+    background: var(--base-100);
+    border-radius: var(--radius-32);
+    padding: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._content_157tc_16 {
+    border-radius: var(--radius-24);
+    padding: 2rem
+  }
+}
+
+._panel_157tc_128 {
+  margin-bottom: 2.4rem
+}
+
+@media(max-width:1279.98px) {
+  ._panel_157tc_128 {
+    margin-bottom: 2rem;
+    padding-right: 1rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._panel_157tc_128 {
+    margin-bottom: 3.2rem
+  }
+}
+
+._bank_157tc_143:not(:last-child) {
+  margin-bottom: 1.6rem
+}
+
+@media(max-width:1279.98px) {
+  ._bank_157tc_143:not(:last-child) {
+    margin-bottom: 1.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._bank_157tc_143:not(:last-child) {
+    margin-bottom: .8rem
+  }
+}
+
+._list_157tc_157 {
+  position: relative
+}
+
+._btn_157tc_161 {
+  text-align: center
+}
+
+@media(max-width:1279.98px) {
+  ._btn_157tc_161 {
+    padding-top: .8rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._btn_157tc_161 {
+    padding-top: .4rem
+  }
+}

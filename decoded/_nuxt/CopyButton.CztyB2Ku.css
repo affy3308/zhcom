@@ -1,0 +1,19 @@
+._icon_13zgh_15 {
+  color: var(--base-400);
+  cursor: pointer;
+  height: 1.6rem;
+  transition: color var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none;
+  width: 1.6rem
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._icon_13zgh_15:hover {
+    color: var(--base-500)
+  }
+}
+
+._copy_13zgh_29 {
+  height: 2rem
+}

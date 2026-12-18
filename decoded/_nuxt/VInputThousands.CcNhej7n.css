@@ -1,0 +1,53 @@
+._VInputThousands_3rfmb_15 {
+  position: relative;
+  width: 100%
+}
+
+._VInputThousands_3rfmb_15.__medium_3rfmb_20 input._native_3rfmb_20 {
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -.024rem;
+  line-height: 110%;
+  width: 100%
+}
+
+@media(max-width:767.98px) {
+  ._VInputThousands_3rfmb_15.__medium_3rfmb_20 input._native_3rfmb_20 {
+    font-size: 16px
+  }
+}
+
+._VInputThousands_3rfmb_15.__light_3rfmb_35.__primary_3rfmb_35 input._native_3rfmb_20 {
+  color: var(--base-700)
+}
+
+._VInputThousands_3rfmb_15.__light_3rfmb_35.__primary_3rfmb_35.__focused_3rfmb_38 input._native_3rfmb_20,
+._VInputThousands_3rfmb_15.__light_3rfmb_35.__primary_3rfmb_35.__hasValue_3rfmb_41 input._native_3rfmb_20 {
+  color: var(--base-800)
+}
+
+._VInputThousands_3rfmb_15.__dark_3rfmb_44.__primary_3rfmb_35 input._native_3rfmb_20 {
+  color: var(--white)
+}
+
+._VInputThousands_3rfmb_15.__disabled_3rfmb_50 {
+  pointer-events: none
+}
+
+._VInputThousands_3rfmb_15.__disabled_3rfmb_50 input._native_3rfmb_20 {
+  -webkit-text-fill-color: var(--base-600);
+  color: var(--base-600)
+}
+
+._VInputThousands_3rfmb_15.__disabled_3rfmb_50 select._nativeSelect_3rfmb_57 {
+  pointer-events: none
+}
+
+input._native_3rfmb_20 {
+  transition: color var(--default-transition)
+}
+
+._inner_3rfmb_65 {
+  position: relative;
+  z-index: 2
+}

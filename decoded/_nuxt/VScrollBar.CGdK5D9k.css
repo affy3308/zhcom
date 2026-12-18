@@ -1,0 +1,35 @@
+._VScrollBar_r3mdc_15.__light_r3mdc_15 ._xScrollbar_r3mdc_15 {
+  background-color: var(--opacity-white-20)
+}
+
+._VScrollBar_r3mdc_15.__light_r3mdc_15 ._xThumb_r3mdc_18 {
+  background-color: var(--base-0)
+}
+
+._VScrollBar_r3mdc_15.__dark_r3mdc_21 ._xScrollbar_r3mdc_15 {
+  background-color: initial
+}
+
+._VScrollBar_r3mdc_15.__dark_r3mdc_21 ._xThumb_r3mdc_18 {
+  background-color: var(--base-500)
+}
+
+._xScrollbar_r3mdc_15 {
+  border-radius: 10px;
+  height: 3px;
+  overflow: hidden;
+  position: relative;
+  width: 100%
+}
+
+._xScrollbar_r3mdc_15.__hidden_r3mdc_35 {
+  visibility: hidden
+}
+
+._xThumb_r3mdc_18 {
+  border-radius: 10px;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0
+}

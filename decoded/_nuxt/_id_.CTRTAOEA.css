@@ -1,0 +1,479 @@
+._FullPaymentMethodBlock_rk2rt_15 {
+  display: flex;
+  gap: 4rem
+}
+
+@media(max-width:1279.98px) {
+  ._FullPaymentMethodBlock_rk2rt_15 {
+    flex-direction: column;
+    gap: 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FullPaymentMethodBlock_rk2rt_15 {
+    gap: 2.4rem
+  }
+}
+
+._info_rk2rt_31 {
+  display: flex;
+  flex-direction: column;
+  max-width: 44rem
+}
+
+@media(max-width:1279.98px) {
+  ._info_rk2rt_31 {
+    max-width: unset;
+    padding: 0 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._info_rk2rt_31 {
+    padding: 0 2rem
+  }
+}
+
+._head_rk2rt_48 {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4rem
+}
+
+@media(max-width:1279.98px) {
+  ._head_rk2rt_48 {
+    margin-bottom: 1.2rem
+  }
+}
+
+._title_rk2rt_60 {
+  color: var(--base-800);
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._title_rk2rt_60 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._title_rk2rt_60 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%
+  }
+}
+
+._description_rk2rt_84 {
+  color: var(--base-700);
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -.04rem;
+  line-height: 130%
+}
+
+._content_rk2rt_92 {
+  display: grid;
+  gap: 1.2rem;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._content_rk2rt_92 {
+    gap: .8rem
+  }
+}
+
+._card_rk2rt_105 {
+  background-color: var(--base-100);
+  border-radius: var(--radius-24);
+  height: 22.4rem;
+  overflow: hidden;
+  padding: 3.2rem;
+  position: relative
+}
+
+._card_rk2rt_105.__wide_rk2rt_113:first-child {
+  grid-column: 1/3
+}
+
+@media(max-width:1279.98px) {
+  ._card_rk2rt_105 {
+    height: 24.6rem;
+    padding: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._card_rk2rt_105 {
+    height: 18rem;
+    padding: 2rem
+  }
+}
+
+._background_rk2rt_129 {
+  inset: 0;
+  position: absolute
+}
+
+._image_rk2rt_134 {
+  height: 22.4rem;
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._image_rk2rt_134 {
+    height: 24.6rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._image_rk2rt_134 {
+    height: 18rem
+  }
+}
+
+._text_rk2rt_149 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._text_rk2rt_149 {
+    gap: 1.2rem
+  }
+}
+
+._cardTitle_rk2rt_161 {
+  color: var(--base-800);
+  font-size: 2.4rem;
+  font-weight: 500;
+  letter-spacing: -.06rem;
+  line-height: 100%
+}
+
+@media(max-width:767.98px) {
+  ._cardTitle_rk2rt_161 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: -.024rem;
+    line-height: 110%
+  }
+}
+
+._cardDescription_rk2rt_177 {
+  color: var(--base-700);
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -.04rem;
+  line-height: 130%;
+  max-width: 38.4rem
+}
+
+@media(max-width:1279.98px) {
+  ._cardDescription_rk2rt_177 {
+    max-width: 50rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._cardDescription_rk2rt_177 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: -.0195rem;
+    line-height: 130%;
+    max-width: 22rem
+  }
+}
+
+._PaymentMethodsBlock_1nfbn_15 {
+  display: block;
+  margin: 2.4rem 0
+}
+
+@media(max-width:767.98px) {
+  ._PaymentMethodsBlock_1nfbn_15 {
+    margin: 1.6rem 0
+  }
+}
+
+._paymentBlock_1nfbn_25 {
+  margin-bottom: 4rem
+}
+
+@media(max-width:1279.98px) {
+  ._paymentBlock_1nfbn_25 {
+    margin-bottom: 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._paymentBlock_1nfbn_25 {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch
+  }
+
+  ._paymentBlock_1nfbn_25::-webkit-scrollbar {
+    display: none
+  }
+
+  ._paymentBlock_1nfbn_25 {
+    margin-bottom: 2.4rem;
+    overflow-x: auto
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._payment_1nfbn_25 {
+    padding: 0 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._payment_1nfbn_25 {
+    padding: 0 2rem
+  }
+}
+
+._LotDetailMenu_t8kte_15 {
+  align-items: center;
+  background-color: var(--base-0);
+  border-radius: var(--radius-full);
+  bottom: 2.4rem;
+  box-shadow: var(--box-shadow-default);
+  display: flex;
+  gap: 1.2rem;
+  justify-content: space-between;
+  left: 50%;
+  min-height: 5.6rem;
+  padding: 0 .8rem 0 2.4rem;
+  position: fixed;
+  transform: translate(-50%);
+  transition: opacity var(--default-transition) ease, visibility var(--default-transition) ease, transform var(--default-transition) ease;
+  width: 120rem;
+  z-index: calc(var(--header-z-index) + 1)
+}
+
+._LotDetailMenu_t8kte_15.__hidden_t8kte_33 {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden
+}
+
+@media(max-width:1279.98px) {
+  ._LotDetailMenu_t8kte_15 {
+    border-radius: 0;
+    bottom: auto;
+    left: 0;
+    min-height: 9rem;
+    padding: 2.4rem 3.2rem;
+    top: 0;
+    transform: translate(0);
+    width: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._LotDetailMenu_t8kte_15 {
+    min-height: 5.6rem;
+    padding: .8rem 2.4rem
+  }
+}
+
+._info_t8kte_57 {
+  align-items: center;
+  display: flex;
+  gap: .8rem
+}
+
+@media(max-width:1279.98px) {
+  ._info_t8kte_57 {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: .4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._info_t8kte_57 {
+    gap: .2rem
+  }
+}
+
+._base_t8kte_75 {
+  align-items: center;
+  display: flex;
+  gap: 3.2rem
+}
+
+._additional_t8kte_81 {
+  display: flex;
+  gap: 1.6rem
+}
+
+@media(max-width:1279.98px) {
+  ._lotPrice_t8kte_87 {
+    display: none
+  }
+}
+
+._lotPriceMobile_t8kte_92 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._lotPriceMobile_t8kte_92 {
+    display: flex
+  }
+}
+
+._controls_t8kte_101 {
+  flex-direction: row
+}
+
+@media(max-width:1279.98px) {
+  ._controls_t8kte_101 {
+    display: none
+  }
+}
+
+._buttons_t8kte_110 {
+  align-items: center;
+  display: flex;
+  gap: .4rem
+}
+
+._favorite_t8kte_116 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._favorite_t8kte_116 {
+    display: flex
+  }
+}
+
+._button_t8kte_110.__booking_t8kte_125 {
+  display: none
+}
+
+._side_t8kte_129 {
+  display: flex;
+  gap: .8rem
+}
+
+@media(max-width:767.98px) {
+  ._side_t8kte_129 {
+    gap: .4rem
+  }
+}
+
+._infoChips_t8kte_139 {
+  display: none
+}
+
+._FlatDetailPage_1ggek_15 {
+  min-height: 100vh
+}
+
+@media(max-width:1279.98px) {
+  ._FlatDetailPage_1ggek_15 {
+    position: relative
+  }
+
+  ._top_1ggek_25 {
+    position: absolute;
+    top: 4rem
+  }
+}
+
+._container_1ggek_31 {
+  background-color: var(--base-100);
+  border-radius: 4rem
+}
+
+@media(max-width:1279.98px) {
+  ._container_1ggek_31 {
+    border-radius: unset
+  }
+}
+
+._hero_1ggek_41 {
+  display: flex;
+  gap: 2rem;
+  padding: 4rem 0
+}
+
+@media(max-width:1279.98px) {
+  ._hero_1ggek_41 {
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: 2.4rem 0 4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._hero_1ggek_41 {
+    gap: .8rem;
+    padding: 2.4rem 0 3.2rem
+  }
+}
+
+._preview_1ggek_60 {
+  flex-shrink: 0;
+  height: fit-content;
+  position: sticky;
+  top: 9.6rem;
+  width: 90rem
+}
+
+@media(max-width:1279.98px) {
+  ._preview_1ggek_60 {
+    position: static;
+    top: unset;
+    width: 100%
+  }
+}
+
+._advantages_1ggek_75 {
+  padding: 9.6rem 0 6.4rem
+}
+
+@media(max-width:1279.98px) {
+  ._advantages_1ggek_75 {
+    padding: 4rem 0
+  }
+}
+
+._mortgage_1ggek_84 {
+  padding-bottom: 6rem;
+  padding-top: 6rem
+}
+
+@media(max-width:1279.98px) {
+  ._mortgage_1ggek_84 {
+    padding: 4rem 0
+  }
+}
+
+@media(max-width:767.98px) {
+  ._mortgage_1ggek_84 {
+    padding-bottom: 3.2rem;
+    padding-top: 3.2rem
+  }
+}

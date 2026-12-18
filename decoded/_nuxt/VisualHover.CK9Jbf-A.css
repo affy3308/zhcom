@@ -1,0 +1,118 @@
+._VisualHover_114wa_15 {
+  cursor: pointer;
+  fill: #0000;
+  opacity: 1;
+  position: relative;
+  stroke: var(--primary-600);
+  stroke-width: 0;
+  transform-origin: 0 0;
+  transition: stroke-width var(--default-transition), fill var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none;
+  z-index: 100
+}
+
+._VisualHover_114wa_15 polygon {
+  clip-path: var(--url);
+  vector-effect: non-scaling-stroke
+}
+
+._VisualHover_114wa_15.__stroke_114wa_31 polygon {
+  clip-path: unset
+}
+
+._VisualHover_114wa_15.__mini_114wa_34 {
+  fill: var(--primary-600);
+  transition: fill var(--default-transition)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._VisualHover_114wa_15.__mini_114wa_34:hover:hover {
+    fill: var(--primary-600);
+    stroke-width: 0
+  }
+}
+
+._VisualHover_114wa_15.__property_114wa_44 {
+  fill: var(--opacity-primary-15)
+}
+
+._VisualHover_114wa_15.__property_114wa_44.__active_114wa_47 {
+  fill: var(--opacity-primary-35)
+}
+
+._VisualHover_114wa_15.__hover_114wa_50 {
+  cursor: default;
+  fill: var(--primary-600);
+  transition: fill var(--default-transition)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._VisualHover_114wa_15.__hover_114wa_50:hover:hover {
+    fill: var(--primary-600);
+    stroke-width: 0
+  }
+}
+
+._VisualHover_114wa_15.__mini_114wa_34.__active_114wa_47 {
+  cursor: default;
+  fill: var(--primary-600);
+  pointer-events: none
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._VisualHover_114wa_15.__mini_114wa_34.__active_114wa_47:hover:hover {
+    fill: var(--primary-600);
+    stroke-width: 0
+  }
+}
+
+._VisualHover_114wa_15.__section_114wa_72.__active_114wa_47 {
+  fill: green
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._VisualHover_114wa_15.__section_114wa_72.__active_114wa_47:hover:hover {
+    fill: green
+  }
+}
+
+._VisualHover_114wa_15.__fill_114wa_80 {
+  fill: green;
+  opacity: .38;
+  transition: fill, var(--default-transition) stroke-width var(--default-transition)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._VisualHover_114wa_15.__fill_114wa_80:hover:hover {
+    fill: #0000;
+    opacity: 1
+  }
+}
+
+._VisualHover_114wa_15.__active_114wa_47 {
+  fill: var(--opacity-primary-35);
+  opacity: 1
+}
+
+._VisualHover_114wa_15.__active_114wa_47.__stroke_114wa_31 {
+  stroke: var(--primary-600);
+  stroke-width: .1rem
+}
+
+._VisualHover_114wa_15.__active_114wa_47,
+._VisualHover_114wa_15:active,
+._VisualHover_114wa_15:focus,
+._VisualHover_114wa_15:hover {
+  outline: none
+}
+
+._VisualHover_114wa_15.__always_114wa_102 {
+  fill: var(--opacity-primary-35);
+  opacity: 1;
+  pointer-events: auto
+}
+
+._VisualHover_114wa_15.__office_114wa_107 {
+  fill: var(--primary-500)
+}

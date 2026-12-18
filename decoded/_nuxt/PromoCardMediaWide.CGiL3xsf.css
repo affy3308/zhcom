@@ -1,0 +1,88 @@
+._PromoCardMediaWide_1vc73_15 {
+  align-items: center;
+  background-color: var(--primary-500);
+  border-radius: var(--radius-32);
+  color: var(--white);
+  display: flex;
+  height: 12.4rem;
+  justify-content: center;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 3.2rem;
+  position: relative
+}
+
+@media(max-width:767.98px) {
+  ._PromoCardMediaWide_1vc73_15 {
+    align-items: flex-start;
+    flex-direction: column;
+    height: 22.8rem;
+    justify-content: space-between;
+    padding: 2rem
+  }
+}
+
+._title_1vc73_38 {
+  color: var(--opacity-white-60)
+}
+
+._description_1vc73_42 {
+  color: var(--base-0)
+}
+
+._description_1vc73_42,
+._title_1vc73_38 {
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+
+  ._description_1vc73_42,
+  ._title_1vc73_38 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+
+  ._description_1vc73_42,
+  ._title_1vc73_38 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%
+  }
+}
+
+._button_1vc73_72 {
+  bottom: 2.8rem;
+  position: absolute;
+  right: 2.8rem
+}
+
+@media(max-width:1279.98px) {
+  ._button_1vc73_72 {
+    bottom: 2rem;
+    right: 2rem
+  }
+}
+
+._image_1vc73_84 {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 0
+}
+
+._top_1vc73_93 {
+  position: relative;
+  z-index: 1
+}

@@ -1,0 +1,555 @@
+id,url,project,project_slug,building_id,building_number,completion_year,completion_quarter,number,rooms,custom_rooms,area,floor,price,price_per_meter,finishing_options,type
+119505,https://zhcom.ru/ulyanovsk/flats/119505/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,1,3,3e,67.59,1,12376540.00,194800.00,True,flat
+119506,https://zhcom.ru/ulyanovsk/flats/119506/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,2,3,3e,69.90,1,10618089.00,161600.00,True,flat
+119507,https://zhcom.ru/ulyanovsk/flats/119507/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,4,3,3e,67.33,1,11594764.00,183200.00,True,flat
+119509,https://zhcom.ru/ulyanovsk/flats/119509/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,7,3,3e,67.59,2,10445088.00,164400.00,True,flat
+119511,https://zhcom.ru/ulyanovsk/flats/119511/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,10,3,3e,67.33,2,9917574.00,156700.00,True,flat
+119513,https://zhcom.ru/ulyanovsk/flats/119513/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,12,3,3e,67.01,2,9939727.00,157800.00,True,flat
+119516,https://zhcom.ru/ulyanovsk/flats/119516/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,21,3,3e,69.10,4,8814257.00,135700.00,True,flat
+119518,https://zhcom.ru/ulyanovsk/flats/119518/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,28,3,3e,69.10,5,10652456.00,164000.00,True,flat
+119521,https://zhcom.ru/ulyanovsk/flats/119521/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,34,2,2e,45.42,5,6865323.00,160800.00,True,flat
+119522,https://zhcom.ru/ulyanovsk/flats/119522/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,35,3,3e,69.10,6,9697632.00,149300.00,True,flat
+119529,https://zhcom.ru/ulyanovsk/flats/119529/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,42,3,3e,69.10,7,9775577.00,150500.00,True,flat
+119531,https://zhcom.ru/ulyanovsk/flats/119531/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,45,3,3e,69.69,7,9158102.00,139800.00,True,flat
+119533,https://zhcom.ru/ulyanovsk/flats/119533/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,47,3,3e,69.47,7,9436110.00,144500.00,True,flat
+119534,https://zhcom.ru/ulyanovsk/flats/119534/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,48,2,2e,45.42,7,7445973.00,174400.00,True,flat
+119535,https://zhcom.ru/ulyanovsk/flats/119535/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,49,3,3e,69.10,8,9145523.00,140800.00,True,flat
+119536,https://zhcom.ru/ulyanovsk/flats/119536/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,50,3,3e,71.34,8,9441991.00,140800.00,True,flat
+119539,https://zhcom.ru/ulyanovsk/flats/119539/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,54,3,3e,69.47,8,10820508.00,165700.00,True,flat
+119540,https://zhcom.ru/ulyanovsk/flats/119540/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,55,2,2e,45.42,8,8385258.00,196400.00,True,flat
+119546,https://zhcom.ru/ulyanovsk/flats/119546/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,64,3,3e,64.51,2,11721596.00,193300.00,True,flat
+119547,https://zhcom.ru/ulyanovsk/flats/119547/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,65,3,3e,69.33,2,12825495.00,196800.00,True,flat
+119552,https://zhcom.ru/ulyanovsk/flats/119552/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,86,3,3e,72.21,5,9380656.00,138200.00,True,flat
+119560,https://zhcom.ru/ulyanovsk/flats/119560/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,99,3,3e,66.37,7,9326976.00,149500.00,True,flat
+119561,https://zhcom.ru/ulyanovsk/flats/119561/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,100,3,3e,72.21,7,10310577.00,151900.00,True,flat
+119564,https://zhcom.ru/ulyanovsk/flats/119564/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,105,2,2e,45.08,8,6763081.00,159600.00,True,flat
+119565,https://zhcom.ru/ulyanovsk/flats/119565/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,107,3,3e,72.21,8,9625015.00,141800.00,True,flat
+119566,https://zhcom.ru/ulyanovsk/flats/119566/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,108,2,2e,45.28,9,8197672.00,192600.00,True,flat
+119567,https://zhcom.ru/ulyanovsk/flats/119567/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,110,1,1,32.50,9,5914480.00,193600.00,True,flat
+119570,https://zhcom.ru/ulyanovsk/flats/119570/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,113,3,3e,66.37,9,10811805.00,173300.00,True,flat
+119574,https://zhcom.ru/ulyanovsk/flats/119574/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,119,3,3e,65.60,2,9860073.00,159900.00,True,flat
+119582,https://zhcom.ru/ulyanovsk/flats/119582/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,146,3,3,76.50,7,9765378.00,135800.00,True,flat
+119583,https://zhcom.ru/ulyanovsk/flats/119583/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,152,3,3,76.50,8,11620656.00,161600.00,True,flat
+119585,https://zhcom.ru/ulyanovsk/flats/119585/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,155,3,3e,68.17,8,10912789.00,170300.00,True,flat
+119588,https://zhcom.ru/ulyanovsk/flats/119588/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,158,3,3e,62.16,2,9687760.00,165800.00,True,flat
+119589,https://zhcom.ru/ulyanovsk/flats/119589/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,160,2,2e,36.99,2,6522964.00,187600.00,True,flat
+119591,https://zhcom.ru/ulyanovsk/flats/119591/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,162,2,2e,42.35,2,7312913.00,183700.00,True,flat
+119601,https://zhcom.ru/ulyanovsk/flats/119601/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,190,2,2e,43.82,6,6586408.00,159900.00,True,flat
+119604,https://zhcom.ru/ulyanovsk/flats/119604/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,197,2,2e,43.82,7,6631718.00,161000.00,True,flat
+119607,https://zhcom.ru/ulyanovsk/flats/119607/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,200,3,3e,64.66,8,9001577.00,148100.00,True,flat
+119610,https://zhcom.ru/ulyanovsk/flats/119610/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,204,2,2e,43.82,8,7146603.00,173500.00,True,flat
+119611,https://zhcom.ru/ulyanovsk/flats/119611/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,207,3,3e,64.66,9,10594023.00,174300.00,True,flat
+119612,https://zhcom.ru/ulyanovsk/flats/119612/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,208,2,2e,41.77,9,7817422.00,199100.00,True,flat
+119613,https://zhcom.ru/ulyanovsk/flats/119613/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,211,2,2e,43.82,9,7929229.00,192500.00,True,flat
+119616,https://zhcom.ru/ulyanovsk/flats/119616/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,214,3,3e,69.16,2,12917566.00,198700.00,True,flat
+119622,https://zhcom.ru/ulyanovsk/flats/119622/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,226,3,3e,71.15,4,9082439.00,135800.00,True,flat
+119625,https://zhcom.ru/ulyanovsk/flats/119625/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,233,2,2,53.89,5,7750459.00,153000.00,True,flat
+119626,https://zhcom.ru/ulyanovsk/flats/119626/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,235,3,3e,64.03,5,8504592.00,141300.00,True,flat
+119629,https://zhcom.ru/ulyanovsk/flats/119629/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,238,3,3e,71.15,6,11322953.00,169300.00,True,flat
+119631,https://zhcom.ru/ulyanovsk/flats/119631/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,241,3,3e,64.03,6,8564780.00,142300.00,True,flat
+119633,https://zhcom.ru/ulyanovsk/flats/119633/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,244,3,3e,71.15,7,10259545.00,153400.00,True,flat
+119634,https://zhcom.ru/ulyanovsk/flats/119634/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,245,2,2,53.89,7,8434323.00,166500.00,True,flat
+119637,https://zhcom.ru/ulyanovsk/flats/119637/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,250,3,3e,71.15,8,11677422.00,174600.00,True,flat
+119638,https://zhcom.ru/ulyanovsk/flats/119638/,ЖК «Центрополис 2.0»,cntrp2,166,9,2027,1,251,2,2,53.89,8,9391733.00,185400.00,True,flat
+123461,https://zhcom.ru/ulyanovsk/flats/123461/,ЖК «Город новаторов»,gorod_novatorov,174,3,2026,1,44,2,2e,49.20,8,6078955.00,134300.00,True,flat
+123469,https://zhcom.ru/ulyanovsk/flats/123469/,ЖК «Город новаторов»,gorod_novatorov,174,3,2026,1,83,4,4e,81.70,6,10605640.00,141100.00,True,flat
+123530,https://zhcom.ru/ulyanovsk/flats/123530/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,35,0,0,30.41,6,4828378.00,178400.00,True,flat
+123533,https://zhcom.ru/ulyanovsk/flats/123533/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,38,1,1,36.67,6,5580807.00,171000.00,True,flat
+123534,https://zhcom.ru/ulyanovsk/flats/123534/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,39,1,1,38.19,6,5733961.00,168700.00,True,flat
+123536,https://zhcom.ru/ulyanovsk/flats/123536/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,41,2,2e,42.47,6,6516426.00,172400.00,True,flat
+123550,https://zhcom.ru/ulyanovsk/flats/123550/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,44,3,3e,79.28,1,10675606.00,151300.00,True,flat
+123565,https://zhcom.ru/ulyanovsk/flats/123565/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,75,2,2e,45.06,6,6657164.00,166000.00,True,flat
+123576,https://zhcom.ru/ulyanovsk/flats/123576/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,98,3,3e,63.88,8,9539966.00,167800.00,True,flat
+123579,https://zhcom.ru/ulyanovsk/flats/123579/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,101,3,3e,63.88,9,9596820.00,168800.00,True,flat
+123581,https://zhcom.ru/ulyanovsk/flats/123581/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,103,3,3,74.10,9,10802446.00,163800.00,True,flat
+123590,https://zhcom.ru/ulyanovsk/flats/123590/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,122,0,0,29.75,4,4821552.00,182100.00,True,flat
+123599,https://zhcom.ru/ulyanovsk/flats/123599/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,133,3,3e,68.75,6,11998868.00,196100.00,True,flat
+123604,https://zhcom.ru/ulyanovsk/flats/123604/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,138,0,0,32.72,6,5952291.00,204400.00,True,flat
+123605,https://zhcom.ru/ulyanovsk/flats/123605/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,140,3,3e,68.75,7,10346806.00,169100.00,True,flat
+123607,https://zhcom.ru/ulyanovsk/flats/123607/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,142,1,1,36.46,7,5668910.00,174700.00,True,flat
+123608,https://zhcom.ru/ulyanovsk/flats/123608/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,143,3,3e,81.19,7,11771007.00,162900.00,True,flat
+123610,https://zhcom.ru/ulyanovsk/flats/123610/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,145,3,3e,74.05,8,10182245.00,154500.00,True,flat
+123611,https://zhcom.ru/ulyanovsk/flats/123611/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,146,3,3e,68.75,8,11692931.00,191100.00,True,flat
+123614,https://zhcom.ru/ulyanovsk/flats/123614/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,149,0,0,30.66,8,4903545.00,179700.00,True,flat
+123616,https://zhcom.ru/ulyanovsk/flats/123616/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,151,0,0,32.72,8,4234164.00,145400.00,True,flat
+123617,https://zhcom.ru/ulyanovsk/flats/123617/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,152,3,3e,74.05,9,8798250.00,133500.00,True,flat
+123618,https://zhcom.ru/ulyanovsk/flats/123618/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,153,3,3e,68.75,9,8449993.00,138100.00,True,flat
+123619,https://zhcom.ru/ulyanovsk/flats/123619/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,154,2,2e,38.97,9,5996742.00,172900.00,True,flat
+123620,https://zhcom.ru/ulyanovsk/flats/123620/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,155,1,1,36.46,9,4734367.00,145900.00,True,flat
+123621,https://zhcom.ru/ulyanovsk/flats/123621/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,156,0,0,30.66,9,3989417.00,146200.00,True,flat
+123622,https://zhcom.ru/ulyanovsk/flats/123622/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,157,2,2e,42.55,9,5472142.00,144500.00,True,flat
+123623,https://zhcom.ru/ulyanovsk/flats/123623/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,158,0,0,32.72,9,4234164.00,145400.00,True,flat
+123627,https://zhcom.ru/ulyanovsk/flats/123627/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,168,1,1,36.46,3,4322260.00,133200.00,True,flat
+123629,https://zhcom.ru/ulyanovsk/flats/123629/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,170,1,1,34.62,3,4994592.00,162100.00,True,flat
+123634,https://zhcom.ru/ulyanovsk/flats/123634/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,178,1,1,34.62,4,4430736.00,143800.00,True,flat
+123637,https://zhcom.ru/ulyanovsk/flats/123637/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,184,1,1,36.46,5,4490996.00,138400.00,True,flat
+123643,https://zhcom.ru/ulyanovsk/flats/123643/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,192,2,2e,37.81,6,4869285.00,144700.00,True,flat
+123644,https://zhcom.ru/ulyanovsk/flats/123644/,ЖК «Город новаторов»,gorod_novatorov,175,5,2026,4,193,1,1,34.62,6,4492360.00,145800.00,True,flat
+123670,https://zhcom.ru/ulyanovsk/flats/123670/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,3,3,3e,62.11,1,7576177.00,128400.00,True,flat
+123671,https://zhcom.ru/ulyanovsk/flats/123671/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,4,0,0,27.41,1,3426798.00,131600.00,True,flat
+123672,https://zhcom.ru/ulyanovsk/flats/123672/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,5,2,2e,35.92,1,4712524.00,138100.00,True,flat
+123673,https://zhcom.ru/ulyanovsk/flats/123673/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,6,0,0,27.40,1,3425548.00,131600.00,True,flat
+123674,https://zhcom.ru/ulyanovsk/flats/123674/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,7,2,2e,35.05,1,4598384.00,138100.00,True,flat
+123678,https://zhcom.ru/ulyanovsk/flats/123678/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,11,3,3e,61.76,2,7750571.00,132100.00,True,flat
+123680,https://zhcom.ru/ulyanovsk/flats/123680/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,13,2,2e,35.58,2,4928185.00,145800.00,True,flat
+123681,https://zhcom.ru/ulyanovsk/flats/123681/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,14,0,0,27.23,2,3489660.00,134900.00,True,flat
+123682,https://zhcom.ru/ulyanovsk/flats/123682/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,15,2,2e,34.70,2,4743663.00,143900.00,True,flat
+123683,https://zhcom.ru/ulyanovsk/flats/123683/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,16,3,3e,59.64,2,7240892.00,127800.00,True,flat
+123684,https://zhcom.ru/ulyanovsk/flats/123684/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,17,2,2e,39.83,2,5547124.00,146600.00,True,flat
+123688,https://zhcom.ru/ulyanovsk/flats/123688/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,21,0,0,27.24,3,3591866.00,138800.00,True,flat
+123702,https://zhcom.ru/ulyanovsk/flats/123702/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,35,2,2e,39.25,4,5544651.00,148700.00,True,flat
+123718,https://zhcom.ru/ulyanovsk/flats/123718/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,51,2,2e,34.70,6,5927107.00,179800.00,True,flat
+123728,https://zhcom.ru/ulyanovsk/flats/123728/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,61,3,3e,59.64,7,7677159.00,135500.00,True,flat
+123732,https://zhcom.ru/ulyanovsk/flats/123732/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,65,4,4e,65.84,1,7674639.00,122700.00,True,flat
+123733,https://zhcom.ru/ulyanovsk/flats/123733/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,66,2,2e,40.06,1,5050163.00,132700.00,True,flat
+123734,https://zhcom.ru/ulyanovsk/flats/123734/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,67,2,2e,39.86,1,5195352.00,137200.00,True,flat
+123735,https://zhcom.ru/ulyanovsk/flats/123735/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,68,3,3e,60.20,1,7434700.00,130000.00,True,flat
+123745,https://zhcom.ru/ulyanovsk/flats/123745/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,78,2,2e,39.60,3,5232942.00,139100.00,True,flat
+123748,https://zhcom.ru/ulyanovsk/flats/123748/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,81,3,3e,64.10,4,7849365.00,128900.00,True,flat
+123749,https://zhcom.ru/ulyanovsk/flats/123749/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,82,4,4e,84.79,4,10052702.00,124800.00,True,flat
+123758,https://zhcom.ru/ulyanovsk/flats/123758/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,91,2,2e,39.50,5,5452382.00,145300.00,True,flat
+123784,https://zhcom.ru/ulyanovsk/flats/123784/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,117,3,3e,56.60,1,7189049.00,133700.00,True,flat
+123786,https://zhcom.ru/ulyanovsk/flats/123786/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,119,3,3e,63.25,1,8033698.00,133700.00,True,flat
+123789,https://zhcom.ru/ulyanovsk/flats/123789/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,122,3,3e,56.29,2,7347533.00,137400.00,True,flat
+123796,https://zhcom.ru/ulyanovsk/flats/123796/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,129,3,3e,62.95,3,7989614.00,133600.00,True,flat
+123818,https://zhcom.ru/ulyanovsk/flats/123818/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,151,3,3e,60.27,1,7443345.00,130000.00,True,flat
+123819,https://zhcom.ru/ulyanovsk/flats/123819/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,152,2,2e,39.86,1,5096898.00,134600.00,True,flat
+123820,https://zhcom.ru/ulyanovsk/flats/123820/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,153,2,2e,39.95,1,5108406.00,134600.00,True,flat
+123821,https://zhcom.ru/ulyanovsk/flats/123821/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,154,4,4e,66.33,1,7126826.00,113100.00,True,flat
+123825,https://zhcom.ru/ulyanovsk/flats/123825/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,158,2,2e,39.50,2,5336055.00,142200.00,True,flat
+123828,https://zhcom.ru/ulyanovsk/flats/123828/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,161,4,4e,84.96,2,9532087.00,118100.00,True,flat
+123831,https://zhcom.ru/ulyanovsk/flats/123831/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,164,2,2e,39.50,3,5328550.00,142000.00,True,flat
+123835,https://zhcom.ru/ulyanovsk/flats/123835/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,168,3,3e,64.36,3,8205256.00,134200.00,True,flat
+123840,https://zhcom.ru/ulyanovsk/flats/123840/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,173,4,4e,84.96,4,9984074.00,123700.00,True,flat
+123853,https://zhcom.ru/ulyanovsk/flats/123853/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,186,3,3e,64.36,6,8425367.00,137800.00,True,flat
+123854,https://zhcom.ru/ulyanovsk/flats/123854/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,187,3,3e,60.01,7,7838806.00,137500.00,True,flat
+123880,https://zhcom.ru/ulyanovsk/flats/123880/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,193,3,3e,59.93,1,9274467.00,162900.00,True,flat
+123881,https://zhcom.ru/ulyanovsk/flats/123881/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,194,2,2e,35.05,1,5560682.00,167000.00,True,flat
+123882,https://zhcom.ru/ulyanovsk/flats/123882/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,195,0,0,27.40,1,4115343.00,158100.00,True,flat
+123883,https://zhcom.ru/ulyanovsk/flats/123883/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,196,2,2e,35.92,1,5569036.00,163200.00,True,flat
+123891,https://zhcom.ru/ulyanovsk/flats/123891/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,204,0,0,27.24,2,4275045.00,165200.00,True,flat
+123894,https://zhcom.ru/ulyanovsk/flats/123894/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,207,3,3e,61.56,2,9591048.00,164000.00,True,flat
+123898,https://zhcom.ru/ulyanovsk/flats/123898/,ЖК «Светлые кварталы»,svetlye_kvartaly,176,4,2028,3,211,3,3e,59.77,3,9226993.00,162500.00,True,flat
+123996,https://zhcom.ru/ulyanovsk/flats/123996/,ЖК «Светлые кварталы»,svetlye_kvartaly,178,3,2027,2,133,3,3e,59.62,8,7453692.00,133000.00,True,flat
+124006,https://zhcom.ru/ulyanovsk/flats/124006/,ЖК «Светлые кварталы»,svetlye_kvartaly,178,3,2027,2,179,3,3e,61.78,9,7735350.00,133200.00,True,flat
+124047,https://zhcom.ru/ulyanovsk/flats/124047/,ЖК «Светлые кварталы»,svetlye_kvartaly,178,3,2027,2,229,3,3e,61.44,6,9540894.00,165200.00,True,flat
+124048,https://zhcom.ru/ulyanovsk/flats/124048/,ЖК «Светлые кварталы»,svetlye_kvartaly,178,3,2027,2,234,3,3e,61.30,7,9640160.00,167300.00,True,flat
+124055,https://zhcom.ru/ulyanovsk/flats/124055/,ЖК «Светлые кварталы»,svetlye_kvartaly,178,3,2027,2,244,3,3e,61.30,8,9668971.00,167800.00,True,flat
+124678,https://zhcom.ru/ulyanovsk/flats/124678/,ЖК «Центрополис»,centropolis,193,6,2028,4,2,3,3e,65.44,2,9153354.00,144200.00,True,flat
+124680,https://zhcom.ru/ulyanovsk/flats/124680/,ЖК «Центрополис»,centropolis,193,6,2028,4,5,3,3e,60.85,2,9302261.00,157600.00,True,flat
+124681,https://zhcom.ru/ulyanovsk/flats/124681/,ЖК «Центрополис»,centropolis,193,6,2028,4,6,2,2e,49.05,2,8040766.00,169000.00,True,flat
+124683,https://zhcom.ru/ulyanovsk/flats/124683/,ЖК «Центрополис»,centropolis,193,6,2028,4,8,2,2e,50.07,2,7678584.00,158100.00,True,flat
+124691,https://zhcom.ru/ulyanovsk/flats/124691/,ЖК «Центрополис»,centropolis,193,6,2028,4,24,2,2e,50.54,4,7887929.00,160900.00,True,flat
+124692,https://zhcom.ru/ulyanovsk/flats/124692/,ЖК «Центрополис»,centropolis,193,6,2028,4,25,2,2e,50.26,5,7946608.00,163000.00,True,flat
+124696,https://zhcom.ru/ulyanovsk/flats/124696/,ЖК «Центрополис»,centropolis,193,6,2028,4,31,4,4e,92.87,5,12918031.00,143400.00,True,flat
+124706,https://zhcom.ru/ulyanovsk/flats/124706/,ЖК «Центрополис»,centropolis,193,6,2028,4,44,2,2,52.91,7,8144912.00,158700.00,True,flat
+124708,https://zhcom.ru/ulyanovsk/flats/124708/,ЖК «Центрополис»,centropolis,193,6,2028,4,46,3,3e,85.67,7,12863864.00,154800.00,True,flat
+124713,https://zhcom.ru/ulyanovsk/flats/124713/,ЖК «Центрополис»,centropolis,193,6,2028,4,52,2,2,52.97,8,8154148.00,158700.00,True,flat
+124740,https://zhcom.ru/ulyanovsk/flats/124740/,ЖК «Центрополис»,centropolis,193,6,2028,4,56,2,2e,49.12,2,7618659.00,159900.00,True,flat
+124741,https://zhcom.ru/ulyanovsk/flats/124741/,ЖК «Центрополис»,centropolis,193,6,2028,4,57,3,3e,61.73,2,9436788.00,157600.00,True,flat
+124742,https://zhcom.ru/ulyanovsk/flats/124742/,ЖК «Центрополис»,centropolis,193,6,2028,4,58,2,2e,48.95,2,8024373.00,169000.00,True,flat
+124744,https://zhcom.ru/ulyanovsk/flats/124744/,ЖК «Центрополис»,centropolis,193,6,2028,4,60,2,2,51.36,2,7637283.00,153300.00,True,flat
+124745,https://zhcom.ru/ulyanovsk/flats/124745/,ЖК «Центрополис»,centropolis,193,6,2028,4,61,3,3e,66.70,2,9601331.00,148400.00,True,flat
+124746,https://zhcom.ru/ulyanovsk/flats/124746/,ЖК «Центрополис»,centropolis,193,6,2028,4,62,2,2,54.10,2,8254632.00,157300.00,True,flat
+124747,https://zhcom.ru/ulyanovsk/flats/124747/,ЖК «Центрополис»,centropolis,193,6,2028,4,64,2,2e,49.08,3,8940707.00,187800.00,True,flat
+124751,https://zhcom.ru/ulyanovsk/flats/124751/,ЖК «Центрополис»,centropolis,193,6,2028,4,72,2,2e,49.65,4,7816449.00,162300.00,True,flat
+124752,https://zhcom.ru/ulyanovsk/flats/124752/,ЖК «Центрополис»,centropolis,193,6,2028,4,73,4,4e,92.63,4,12929573.00,143900.00,True,flat
+124753,https://zhcom.ru/ulyanovsk/flats/124753/,ЖК «Центрополис»,centropolis,193,6,2028,4,74,2,2e,44.95,4,7264009.00,166600.00,True,flat
+124754,https://zhcom.ru/ulyanovsk/flats/124754/,ЖК «Центрополис»,centropolis,193,6,2028,4,76,2,2,52.85,4,9232736.00,180100.00,True,flat
+124756,https://zhcom.ru/ulyanovsk/flats/124756/,ЖК «Центрополис»,centropolis,193,6,2028,4,78,2,2,55.16,4,8560832.00,160000.00,True,flat
+124764,https://zhcom.ru/ulyanovsk/flats/124764/,ЖК «Центрополис»,centropolis,193,6,2028,4,92,2,2,52.85,6,8202320.00,160000.00,True,flat
+124768,https://zhcom.ru/ulyanovsk/flats/124768/,ЖК «Центрополис»,centropolis,193,6,2028,4,97,4,4e,92.71,7,13480312.00,149900.00,True,flat
+124773,https://zhcom.ru/ulyanovsk/flats/124773/,ЖК «Центрополис»,centropolis,193,6,2028,4,102,2,2,55.12,7,8661556.00,162000.00,True,flat
+124780,https://zhcom.ru/ulyanovsk/flats/124780/,ЖК «Центрополис»,centropolis,193,6,2028,4,110,1,1,32.94,8,6035695.00,188900.00,True,flat
+124792,https://zhcom.ru/ulyanovsk/flats/124792/,ЖК «Центрополис»,centropolis,195,5/1,2025,4,1,3,3e,72.50,1,8220775.00,133400.00,True,flat
+124874,https://zhcom.ru/ulyanovsk/flats/124874/,ЖК «Ультраград»,ultragrad,198,1,2026,1,142,3,3,81.50,3,8877306.00,125200.00,True,flat
+124912,https://zhcom.ru/ulyanovsk/flats/124912/,ЖК «Улла»,ulla,206,3,2028,4,1,1,1,35.95,1,5305069.00,160400.00,True,flat
+124914,https://zhcom.ru/ulyanovsk/flats/124914/,ЖК «Улла»,ulla,206,3,2028,4,3,1,1,38.34,1,5301501.00,150300.00,True,flat
+124916,https://zhcom.ru/ulyanovsk/flats/124916/,ЖК «Улла»,ulla,206,3,2028,4,5,2,2,51.84,1,7115765.00,149200.00,True,flat
+124917,https://zhcom.ru/ulyanovsk/flats/124917/,ЖК «Улла»,ulla,206,3,2028,4,6,1,1,35.04,1,4909664.00,152300.00,True,flat
+124922,https://zhcom.ru/ulyanovsk/flats/124922/,ЖК «Улла»,ulla,206,3,2028,4,11,3,3e,64.49,2,9113210.00,153600.00,True,flat
+124923,https://zhcom.ru/ulyanovsk/flats/124923/,ЖК «Улла»,ulla,206,3,2028,4,12,1,1,37.89,2,5591351.00,160400.00,True,flat
+124932,https://zhcom.ru/ulyanovsk/flats/124932/,ЖК «Улла»,ulla,206,3,2028,4,21,1,1,37.92,3,5595778.00,160400.00,True,flat
+124936,https://zhcom.ru/ulyanovsk/flats/124936/,ЖК «Улла»,ulla,206,3,2028,4,25,3,3e,62.37,3,8733296.00,152200.00,True,flat
+124948,https://zhcom.ru/ulyanovsk/flats/124948/,ЖК «Улла»,ulla,206,3,2028,4,37,1,1,35.49,5,5289429.00,162000.00,True,flat
+124949,https://zhcom.ru/ulyanovsk/flats/124949/,ЖК «Улла»,ulla,206,3,2028,4,38,3,3e,64.45,5,9220217.00,155500.00,True,flat
+124960,https://zhcom.ru/ulyanovsk/flats/124960/,ЖК «Улла»,ulla,206,3,2028,4,49,1,1,40.05,6,5718499.00,155200.00,True,flat
+124962,https://zhcom.ru/ulyanovsk/flats/124962/,ЖК «Улла»,ulla,206,3,2028,4,51,1,1,34.58,6,5185616.00,163000.00,True,flat
+124964,https://zhcom.ru/ulyanovsk/flats/124964/,ЖК «Улла»,ulla,206,3,2028,4,53,3,3e,56.06,6,8035416.00,155800.00,True,flat
+124969,https://zhcom.ru/ulyanovsk/flats/124969/,ЖК «Улла»,ulla,206,3,2028,4,59,2,2,51.28,7,7237043.00,153400.00,True,flat
+124971,https://zhcom.ru/ulyanovsk/flats/124971/,ЖК «Улла»,ulla,206,3,2028,4,61,3,3e,62.31,7,8914068.00,155500.00,True,flat
+124992,https://zhcom.ru/ulyanovsk/flats/124992/,ЖК «Улла»,ulla,206,3,2028,4,82,1,1,31.59,1,3682256.00,126700.00,True,flat
+124994,https://zhcom.ru/ulyanovsk/flats/124994/,ЖК «Улла»,ulla,206,3,2028,4,84,1,1,31.30,2,4028560.00,139900.00,True,flat
+125000,https://zhcom.ru/ulyanovsk/flats/125000/,ЖК «Улла»,ulla,206,3,2028,4,90,1,1,31.35,3,3864828.00,134000.00,True,flat
+125001,https://zhcom.ru/ulyanovsk/flats/125001/,ЖК «Улла»,ulla,206,3,2028,4,91,3,3e,69.75,3,7629813.00,118900.00,True,flat
+125009,https://zhcom.ru/ulyanovsk/flats/125009/,ЖК «Улла»,ulla,206,3,2028,4,99,3,3e,69.71,5,7747290.00,120800.00,True,flat
+125010,https://zhcom.ru/ulyanovsk/flats/125010/,ЖК «Улла»,ulla,206,3,2028,4,100,1,1,31.23,6,4002311.00,139300.00,True,flat
+125011,https://zhcom.ru/ulyanovsk/flats/125011/,ЖК «Улла»,ulla,206,3,2028,4,101,2,2,49.78,6,6205574.00,135500.00,True,flat
+125026,https://zhcom.ru/ulyanovsk/flats/125026/,ЖК «Улла»,ulla,206,3,2028,4,116,1,1,35.95,1,4177246.00,126300.00,True,flat
+125028,https://zhcom.ru/ulyanovsk/flats/125028/,ЖК «Улла»,ulla,206,3,2028,4,118,1,1,38.34,1,4193935.00,118900.00,True,flat
+125031,https://zhcom.ru/ulyanovsk/flats/125031/,ЖК «Улла»,ulla,206,3,2028,4,121,1,1,35.04,1,4010257.00,124400.00,True,flat
+125038,https://zhcom.ru/ulyanovsk/flats/125038/,ЖК «Улла»,ulla,206,3,2028,4,127,2,2,51.38,2,7052624.00,149200.00,True,flat
+125040,https://zhcom.ru/ulyanovsk/flats/125040/,ЖК «Улла»,ulla,206,3,2028,4,129,3,3e,63.02,2,8511229.00,146800.00,True,flat
+125049,https://zhcom.ru/ulyanovsk/flats/125049/,ЖК «Улла»,ulla,206,3,2028,4,138,3,3e,62.43,3,6995656.00,121800.00,True,flat
+125053,https://zhcom.ru/ulyanovsk/flats/125053/,ЖК «Улла»,ulla,206,3,2028,4,142,3,3e,64.50,4,7417500.00,125000.00,True,flat
+125065,https://zhcom.ru/ulyanovsk/flats/125065/,ЖК «Улла»,ulla,206,3,2028,4,154,2,2,51.32,5,5967900.00,126400.00,True,flat
+125066,https://zhcom.ru/ulyanovsk/flats/125066/,ЖК «Улла»,ulla,206,3,2028,4,155,1,1,34.58,5,4259841.00,133900.00,True,flat
+125109,https://zhcom.ru/ulyanovsk/flats/125109/,ЖК «Улла»,ulla,206,3,2028,4,196,1,1,31.67,2,4076182.00,139900.00,True,flat
+125128,https://zhcom.ru/ulyanovsk/flats/125128/,ЖК «Улла»,ulla,206,3,2028,4,216,1,1,31.20,7,4116153.00,143400.00,True,flat
+125130,https://zhcom.ru/ulyanovsk/flats/125130/,ЖК «Улла»,ulla,206,3,2028,4,218,1,1,31.29,7,3955306.00,137400.00,True,flat
+125133,https://zhcom.ru/ulyanovsk/flats/125133/,ЖК «Улла»,ulla,206,3,2028,4,221,2,2,49.69,8,6198926.00,135600.00,True,flat
+125135,https://zhcom.ru/ulyanovsk/flats/125135/,ЖК «Улла»,ulla,206,3,2028,4,223,3,3e,69.69,8,8059230.00,125700.00,True,flat
+125140,https://zhcom.ru/ulyanovsk/flats/125140/,ЖК «Улла»,ulla,206,3,2028,4,228,1,1,34.68,1,3994581.00,125200.00,True,flat
+125141,https://zhcom.ru/ulyanovsk/flats/125141/,ЖК «Улла»,ulla,206,3,2028,4,229,2,2,57.82,1,6393966.00,120200.00,True,flat
+125142,https://zhcom.ru/ulyanovsk/flats/125142/,ЖК «Улла»,ulla,206,3,2028,4,230,2,2,57.20,1,6262256.00,119000.00,True,flat
+125149,https://zhcom.ru/ulyanovsk/flats/125149/,ЖК «Улла»,ulla,206,3,2028,4,234,1,1,34.41,2,4058453.00,128200.00,True,flat
+125151,https://zhcom.ru/ulyanovsk/flats/125151/,ЖК «Улла»,ulla,206,3,2028,4,236,2,2,56.59,2,7694881.00,147800.00,True,flat
+125155,https://zhcom.ru/ulyanovsk/flats/125155/,ЖК «Улла»,ulla,206,3,2028,4,240,1,1,34.03,3,4473856.00,142900.00,True,flat
+125160,https://zhcom.ru/ulyanovsk/flats/125160/,ЖК «Улла»,ulla,206,3,2028,4,245,3,3e,60.92,4,8423773.00,150300.00,True,flat
+125170,https://zhcom.ru/ulyanovsk/flats/125170/,ЖК «Улла»,ulla,206,3,2028,4,256,3,3,73.81,6,8141833.00,119900.00,True,flat
+125196,https://zhcom.ru/ulyanovsk/flats/125196/,ЖК «Улла»,ulla,206,3,2028,4,282,2,2e,39.38,1,4586667.00,126600.00,True,flat
+125197,https://zhcom.ru/ulyanovsk/flats/125197/,ЖК «Улла»,ulla,206,3,2028,4,283,2,2e,39.17,1,4594641.00,127500.00,True,flat
+125207,https://zhcom.ru/ulyanovsk/flats/125207/,ЖК «Улла»,ulla,206,3,2028,4,292,2,2e,38.72,2,4794775.00,134600.00,True,flat
+125211,https://zhcom.ru/ulyanovsk/flats/125211/,ЖК «Улла»,ulla,206,3,2028,4,296,1,1,32.95,3,3986291.00,131500.00,True,flat
+125212,https://zhcom.ru/ulyanovsk/flats/125212/,ЖК «Улла»,ulla,206,3,2028,4,297,1,1,32.90,3,3980242.00,131500.00,True,flat
+125227,https://zhcom.ru/ulyanovsk/flats/125227/,ЖК «Улла»,ulla,206,3,2028,4,312,3,3e,59.42,5,7292497.00,133400.00,True,flat
+125234,https://zhcom.ru/ulyanovsk/flats/125234/,ЖК «Улла»,ulla,206,3,2028,4,319,2,2e,38.70,5,5718002.00,160600.00,True,flat
+125245,https://zhcom.ru/ulyanovsk/flats/125245/,ЖК «Улла»,ulla,206,3,2028,4,330,3,3e,59.42,7,6587301.00,120500.00,True,flat
+125246,https://zhcom.ru/ulyanovsk/flats/125246/,ЖК «Улла»,ulla,206,3,2028,4,331,4,4e,74.40,7,8343811.00,121900.00,True,flat
+125247,https://zhcom.ru/ulyanovsk/flats/125247/,ЖК «Улла»,ulla,206,3,2028,4,332,1,1,32.89,7,4084938.00,135000.00,True,flat
+125273,https://zhcom.ru/ulyanovsk/flats/125273/,ЖК «Улла»,ulla,206,3,2028,4,358,2,2,57.99,1,7895918.00,148000.00,True,flat
+125275,https://zhcom.ru/ulyanovsk/flats/125275/,ЖК «Улла»,ulla,206,3,2028,4,360,2,2,51.31,1,7009972.00,148500.00,True,flat
+125281,https://zhcom.ru/ulyanovsk/flats/125281/,ЖК «Улла»,ulla,206,3,2028,4,366,2,2,57.64,2,9640635.00,181800.00,True,flat
+125288,https://zhcom.ru/ulyanovsk/flats/125288/,ЖК «Улла»,ulla,206,3,2028,4,373,3,3e,59.34,3,8057897.00,147600.00,True,flat
+125289,https://zhcom.ru/ulyanovsk/flats/125289/,ЖК «Улла»,ulla,206,3,2028,4,374,2,2,57.71,3,8059547.00,151800.00,True,flat
+125299,https://zhcom.ru/ulyanovsk/flats/125299/,ЖК «Улла»,ulla,206,3,2028,4,384,2,2,51.01,4,7245868.00,154400.00,True,flat
+125300,https://zhcom.ru/ulyanovsk/flats/125300/,ЖК «Улла»,ulla,206,3,2028,4,385,1,1,34.28,4,5216319.00,165400.00,True,flat
+125699,https://zhcom.ru/ulyanovsk/flats/125699/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,5,1,1,31.00,1,3635370.00,130300.00,True,flat
+125702,https://zhcom.ru/ulyanovsk/flats/125702/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,8,1,1,36.30,1,6161562.00,188600.00,True,flat
+125708,https://zhcom.ru/ulyanovsk/flats/125708/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,14,1,1,30.50,2,4636305.00,168900.00,True,flat
+125709,https://zhcom.ru/ulyanovsk/flats/125709/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,15,1,1,32.60,2,5718366.00,194900.00,True,flat
+125716,https://zhcom.ru/ulyanovsk/flats/125716/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,22,0,0,26.00,3,4071600.00,174000.00,True,flat
+125717,https://zhcom.ru/ulyanovsk/flats/125717/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,23,1,1,30.50,3,3785355.00,137900.00,True,flat
+125731,https://zhcom.ru/ulyanovsk/flats/125731/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,37,0,0,23.30,5,3782988.00,180400.00,True,flat
+125732,https://zhcom.ru/ulyanovsk/flats/125732/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,38,2,2e,43.80,5,6855138.00,173900.00,True,flat
+125734,https://zhcom.ru/ulyanovsk/flats/125734/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,40,0,0,26.00,5,4102020.00,175300.00,True,flat
+125736,https://zhcom.ru/ulyanovsk/flats/125736/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,42,1,1,32.60,5,5072886.00,172900.00,True,flat
+125738,https://zhcom.ru/ulyanovsk/flats/125738/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,44,1,1,36.00,5,5546880.00,171200.00,True,flat
+125741,https://zhcom.ru/ulyanovsk/flats/125741/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,47,2,2e,43.80,6,6914268.00,175400.00,True,flat
+125744,https://zhcom.ru/ulyanovsk/flats/125744/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,50,1,1,30.50,6,3749670.00,136600.00,True,flat
+125745,https://zhcom.ru/ulyanovsk/flats/125745/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,51,1,1,32.60,6,5116896.00,174400.00,True,flat
+125750,https://zhcom.ru/ulyanovsk/flats/125750/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,56,2,2e,43.80,7,6914268.00,175400.00,True,flat
+125751,https://zhcom.ru/ulyanovsk/flats/125751/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,57,2,2e,37.60,7,5671584.00,167600.00,True,flat
+125753,https://zhcom.ru/ulyanovsk/flats/125753/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,59,1,1,30.50,7,4677480.00,170400.00,True,flat
+125754,https://zhcom.ru/ulyanovsk/flats/125754/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,60,1,1,32.60,7,5116896.00,174400.00,True,flat
+125755,https://zhcom.ru/ulyanovsk/flats/125755/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,61,2,2e,43.30,7,6667767.00,171100.00,True,flat
+125756,https://zhcom.ru/ulyanovsk/flats/125756/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,62,1,1,36.00,7,5601960.00,172900.00,True,flat
+125765,https://zhcom.ru/ulyanovsk/flats/125765/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,66,1,1,31.20,2,3762720.00,134000.00,True,flat
+125776,https://zhcom.ru/ulyanovsk/flats/125776/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,77,1,1,30.70,3,3702420.00,134000.00,True,flat
+125784,https://zhcom.ru/ulyanovsk/flats/125784/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,85,1,1,29.20,4,3602988.00,137100.00,True,flat
+125787,https://zhcom.ru/ulyanovsk/flats/125787/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,88,1,1,30.70,4,3727287.00,134900.00,True,flat
+125790,https://zhcom.ru/ulyanovsk/flats/125790/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,91,2,2e,40.70,4,4886442.00,133400.00,True,flat
+125791,https://zhcom.ru/ulyanovsk/flats/125791/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,92,2,2e,40.60,4,4874436.00,133400.00,True,flat
+125797,https://zhcom.ru/ulyanovsk/flats/125797/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,98,1,1,33.20,5,4030812.00,134900.00,True,flat
+125798,https://zhcom.ru/ulyanovsk/flats/125798/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,99,1,1,30.70,5,3835044.00,138800.00,True,flat
+125801,https://zhcom.ru/ulyanovsk/flats/125801/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,102,2,2e,40.70,5,4886442.00,133400.00,True,flat
+125808,https://zhcom.ru/ulyanovsk/flats/125808/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,109,1,1,33.20,6,4081608.00,136600.00,True,flat
+125812,https://zhcom.ru/ulyanovsk/flats/125812/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,113,2,2e,40.70,6,4945050.00,135000.00,True,flat
+125813,https://zhcom.ru/ulyanovsk/flats/125813/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,114,2,2e,40.60,6,4932900.00,135000.00,True,flat
+125817,https://zhcom.ru/ulyanovsk/flats/125817/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,118,1,1,29.20,7,3642408.00,138600.00,True,flat
+125818,https://zhcom.ru/ulyanovsk/flats/125818/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,119,4,4e,80.00,7,10893600.00,151300.00,True,flat
+125819,https://zhcom.ru/ulyanovsk/flats/125819/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,120,1,1,33.20,7,4081608.00,136600.00,True,flat
+125823,https://zhcom.ru/ulyanovsk/flats/125823/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,124,2,2e,40.70,7,5970690.00,163000.00,True,flat
+125824,https://zhcom.ru/ulyanovsk/flats/125824/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,125,2,2e,40.60,7,4932900.00,135000.00,True,flat
+125825,https://zhcom.ru/ulyanovsk/flats/125825/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,126,3,3e,63.70,7,9683037.00,168900.00,True,flat
+125827,https://zhcom.ru/ulyanovsk/flats/125827/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,128,2,2e,43.20,7,5400432.00,138900.00,True,flat
+125828,https://zhcom.ru/ulyanovsk/flats/125828/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,129,1,1,29.20,8,3642408.00,138600.00,True,flat
+125830,https://zhcom.ru/ulyanovsk/flats/125830/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,131,1,1,33.20,8,4081608.00,136600.00,True,flat
+125831,https://zhcom.ru/ulyanovsk/flats/125831/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,132,1,1,30.70,8,3882015.00,140500.00,True,flat
+125834,https://zhcom.ru/ulyanovsk/flats/125834/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,135,2,2e,40.70,8,4945050.00,135000.00,True,flat
+125835,https://zhcom.ru/ulyanovsk/flats/125835/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,136,2,2e,40.60,8,4932900.00,135000.00,True,flat
+125837,https://zhcom.ru/ulyanovsk/flats/125837/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,138,0,0,27.40,8,3521448.00,142800.00,True,flat
+125838,https://zhcom.ru/ulyanovsk/flats/125838/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,139,2,2e,43.20,8,5400432.00,138900.00,True,flat
+125845,https://zhcom.ru/ulyanovsk/flats/125845/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,146,1,1,34.30,1,4216842.00,136600.00,True,flat
+125853,https://zhcom.ru/ulyanovsk/flats/125853/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,154,1,1,34.80,2,4225068.00,134900.00,True,flat
+125854,https://zhcom.ru/ulyanovsk/flats/125854/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,155,2,2e,41.30,2,4962195.00,133500.00,True,flat
+125856,https://zhcom.ru/ulyanovsk/flats/125856/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,157,0,0,28.10,2,3563361.00,140900.00,True,flat
+125859,https://zhcom.ru/ulyanovsk/flats/125859/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,160,3,3e,58.10,3,7383348.00,141200.00,True,flat
+125861,https://zhcom.ru/ulyanovsk/flats/125861/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,162,1,1,30.90,3,3751569.00,134900.00,True,flat
+125863,https://zhcom.ru/ulyanovsk/flats/125863/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,164,1,1,34.80,3,4350348.00,138900.00,True,flat
+125864,https://zhcom.ru/ulyanovsk/flats/125864/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,165,2,2e,41.30,3,5110875.00,137500.00,True,flat
+125865,https://zhcom.ru/ulyanovsk/flats/125865/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,166,1,1,34.00,3,4284000.00,140000.00,True,flat
+125866,https://zhcom.ru/ulyanovsk/flats/125866/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,167,0,0,28.10,3,3563361.00,140900.00,True,flat
+125868,https://zhcom.ru/ulyanovsk/flats/125868/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,169,3,3e,63.80,4,11145222.00,194100.00,True,flat
+125873,https://zhcom.ru/ulyanovsk/flats/125873/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,174,1,1,34.80,4,4381668.00,139900.00,True,flat
+125874,https://zhcom.ru/ulyanovsk/flats/125874/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,175,2,2e,41.30,4,5144328.00,138400.00,True,flat
+125876,https://zhcom.ru/ulyanovsk/flats/125876/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,177,0,0,28.10,4,3689811.00,145900.00,True,flat
+125877,https://zhcom.ru/ulyanovsk/flats/125877/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,178,3,3e,69.20,5,11777148.00,189100.00,True,flat
+125878,https://zhcom.ru/ulyanovsk/flats/125878/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,179,3,3e,63.80,5,9606366.00,167300.00,True,flat
+125880,https://zhcom.ru/ulyanovsk/flats/125880/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,181,2,2e,37.90,5,5611095.00,164500.00,True,flat
+125883,https://zhcom.ru/ulyanovsk/flats/125883/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,184,1,1,34.80,5,5352588.00,170900.00,True,flat
+125884,https://zhcom.ru/ulyanovsk/flats/125884/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,185,2,2e,41.30,5,5144328.00,138400.00,True,flat
+125886,https://zhcom.ru/ulyanovsk/flats/125886/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,187,0,0,28.10,5,3689811.00,145900.00,True,flat
+125887,https://zhcom.ru/ulyanovsk/flats/125887/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,188,3,3e,69.20,6,11347416.00,182200.00,True,flat
+125890,https://zhcom.ru/ulyanovsk/flats/125890/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,191,2,2e,37.90,6,4707180.00,138000.00,True,flat
+125893,https://zhcom.ru/ulyanovsk/flats/125893/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,194,1,1,34.80,6,4438044.00,141700.00,True,flat
+125894,https://zhcom.ru/ulyanovsk/flats/125894/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,195,2,2e,41.30,6,6237126.00,167800.00,True,flat
+125895,https://zhcom.ru/ulyanovsk/flats/125895/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,196,1,1,34.00,6,4495140.00,146900.00,True,flat
+125900,https://zhcom.ru/ulyanovsk/flats/125900/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,201,2,2e,37.90,7,4707180.00,138000.00,True,flat
+125901,https://zhcom.ru/ulyanovsk/flats/125901/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,202,1,1,30.90,7,3940677.00,141700.00,True,flat
+125903,https://zhcom.ru/ulyanovsk/flats/125903/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,204,1,1,34.80,7,4438044.00,141700.00,True,flat
+125904,https://zhcom.ru/ulyanovsk/flats/125904/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,205,2,2e,41.30,7,5196366.00,139800.00,True,flat
+125906,https://zhcom.ru/ulyanovsk/flats/125906/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,207,0,0,28.10,7,3727746.00,147400.00,True,flat
+125907,https://zhcom.ru/ulyanovsk/flats/125907/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,208,3,3e,69.20,8,8108856.00,130200.00,True,flat
+125910,https://zhcom.ru/ulyanovsk/flats/125910/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,211,2,2e,37.90,8,4707180.00,138000.00,True,flat
+125911,https://zhcom.ru/ulyanovsk/flats/125911/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,212,1,1,30.90,8,3940677.00,141700.00,True,flat
+125913,https://zhcom.ru/ulyanovsk/flats/125913/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,214,1,1,34.80,8,4438044.00,141700.00,True,flat
+125914,https://zhcom.ru/ulyanovsk/flats/125914/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,215,2,2e,41.30,8,5196366.00,139800.00,True,flat
+125915,https://zhcom.ru/ulyanovsk/flats/125915/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,216,1,1,34.00,8,4495140.00,146900.00,True,flat
+125916,https://zhcom.ru/ulyanovsk/flats/125916/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,217,0,0,28.10,8,3727746.00,147400.00,True,flat
+125973,https://zhcom.ru/ulyanovsk/flats/125973/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,219,2,2e,43.70,1,6324264.00,160800.00,True,flat
+125977,https://zhcom.ru/ulyanovsk/flats/125977/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,223,1,1,36.00,1,5268240.00,162600.00,True,flat
+125978,https://zhcom.ru/ulyanovsk/flats/125978/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,224,3,3e,61.20,1,9038628.00,164100.00,True,flat
+125979,https://zhcom.ru/ulyanovsk/flats/125979/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,225,0,0,26.40,1,4086720.00,172000.00,True,flat
+125984,https://zhcom.ru/ulyanovsk/flats/125984/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,230,2,2e,38.00,2,4914540.00,143700.00,True,flat
+125997,https://zhcom.ru/ulyanovsk/flats/125997/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,243,2,2e,37.60,3,5624208.00,166200.00,True,flat
+125998,https://zhcom.ru/ulyanovsk/flats/125998/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,244,1,1,35.60,3,5453208.00,170200.00,True,flat
+125999,https://zhcom.ru/ulyanovsk/flats/125999/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,245,3,3e,60.70,3,8664318.00,158600.00,True,flat
+126000,https://zhcom.ru/ulyanovsk/flats/126000/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,246,0,0,26.00,3,4087980.00,174700.00,True,flat
+126006,https://zhcom.ru/ulyanovsk/flats/126006/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,252,2,2e,38.00,4,5707980.00,166900.00,True,flat
+126007,https://zhcom.ru/ulyanovsk/flats/126007/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,253,0,0,26.00,4,4120740.00,176100.00,True,flat
+126009,https://zhcom.ru/ulyanovsk/flats/126009/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,255,1,1,35.60,4,5485248.00,171200.00,True,flat
+126011,https://zhcom.ru/ulyanovsk/flats/126011/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,257,0,0,26.00,4,4204980.00,179700.00,True,flat
+126012,https://zhcom.ru/ulyanovsk/flats/126012/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,258,3,3e,56.20,4,8765514.00,173300.00,True,flat
+126014,https://zhcom.ru/ulyanovsk/flats/126014/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,260,2,2e,45.00,4,6585300.00,162600.00,True,flat
+126018,https://zhcom.ru/ulyanovsk/flats/126018/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,264,0,0,26.00,5,4120740.00,176100.00,True,flat
+126020,https://zhcom.ru/ulyanovsk/flats/126020/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,266,1,1,35.60,5,5485248.00,171200.00,True,flat
+126022,https://zhcom.ru/ulyanovsk/flats/126022/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,268,0,0,26.00,5,4204980.00,179700.00,True,flat
+126025,https://zhcom.ru/ulyanovsk/flats/126025/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,271,2,2e,45.00,5,6585300.00,162600.00,True,flat
+126027,https://zhcom.ru/ulyanovsk/flats/126027/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,273,2,2e,43.20,6,5901984.00,151800.00,True,flat
+126028,https://zhcom.ru/ulyanovsk/flats/126028/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,274,2,2e,38.00,6,5126580.00,149900.00,True,flat
+126030,https://zhcom.ru/ulyanovsk/flats/126030/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,276,2,2e,37.60,6,5072616.00,149900.00,True,flat
+126031,https://zhcom.ru/ulyanovsk/flats/126031/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,277,1,1,35.60,6,4838040.00,151000.00,True,flat
+126032,https://zhcom.ru/ulyanovsk/flats/126032/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,278,3,3e,60.70,6,7599033.00,139100.00,True,flat
+126036,https://zhcom.ru/ulyanovsk/flats/126036/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,282,2,2e,45.00,6,5896800.00,145600.00,True,flat
+126038,https://zhcom.ru/ulyanovsk/flats/126038/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,284,2,2e,43.20,7,6625152.00,170400.00,True,flat
+126039,https://zhcom.ru/ulyanovsk/flats/126039/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,285,2,2e,38.00,7,5762700.00,168500.00,True,flat
+126040,https://zhcom.ru/ulyanovsk/flats/126040/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,286,0,0,26.00,7,4162860.00,177900.00,True,flat
+126041,https://zhcom.ru/ulyanovsk/flats/126041/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,287,2,2e,37.60,7,5702040.00,168500.00,True,flat
+126042,https://zhcom.ru/ulyanovsk/flats/126042/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,288,1,1,35.60,7,5539716.00,172900.00,True,flat
+126043,https://zhcom.ru/ulyanovsk/flats/126043/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,289,3,3e,60.70,7,9292563.00,170100.00,True,flat
+126044,https://zhcom.ru/ulyanovsk/flats/126044/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,290,0,0,26.00,7,4244760.00,181400.00,True,flat
+126047,https://zhcom.ru/ulyanovsk/flats/126047/,ЖК «Город новаторов»,gorod_novatorov,207,4,2027,2,293,2,2e,45.00,7,6646050.00,164100.00,True,flat
+126317,https://zhcom.ru/ulyanovsk/flats/126317/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,1,3,3e,67.26,2,10934592.00,167600.00,True,flat
+126319,https://zhcom.ru/ulyanovsk/flats/126319/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,3,2,2e,46.25,2,7460633.00,166300.00,True,flat
+126321,https://zhcom.ru/ulyanovsk/flats/126321/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,5,1,1,39.97,2,6435969.00,166000.00,True,flat
+126323,https://zhcom.ru/ulyanovsk/flats/126323/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,7,2,2e,45.76,2,7430417.00,167400.00,True,flat
+126327,https://zhcom.ru/ulyanovsk/flats/126327/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,11,3,3e,59.08,3,9604753.00,167600.00,True,flat
+126328,https://zhcom.ru/ulyanovsk/flats/126328/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,12,1,1,35.71,3,5833157.00,168400.00,True,flat
+126329,https://zhcom.ru/ulyanovsk/flats/126329/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,13,3,3e,67.62,3,10927527.00,166600.00,True,flat
+126337,https://zhcom.ru/ulyanovsk/flats/126337/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,21,2,2e,46.95,4,7673742.00,168500.00,True,flat
+126362,https://zhcom.ru/ulyanovsk/flats/126362/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,43,2,2,48.01,2,6631525.00,142400.00,True,flat
+126365,https://zhcom.ru/ulyanovsk/flats/126365/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,46,2,2e,40.09,2,5444222.00,140000.00,True,flat
+126367,https://zhcom.ru/ulyanovsk/flats/126367/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,48,3,3e,66.69,2,8752462.00,135300.00,True,flat
+126371,https://zhcom.ru/ulyanovsk/flats/126371/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,52,2,2e,40.09,3,5603659.00,144100.00,True,flat
+126374,https://zhcom.ru/ulyanovsk/flats/126374/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,55,2,2,49.27,4,6872475.00,143800.00,True,flat
+126439,https://zhcom.ru/ulyanovsk/flats/126439/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,85,1,1,34.81,1,4490838.00,133000.00,True,flat
+126440,https://zhcom.ru/ulyanovsk/flats/126440/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,86,4,4e,83.12,1,10263740.00,127300.00,True,flat
+126441,https://zhcom.ru/ulyanovsk/flats/126441/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,87,2,2,51.19,1,6445128.00,129800.00,True,flat
+126444,https://zhcom.ru/ulyanovsk/flats/126444/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,90,2,2e,45.93,1,6174921.00,138600.00,True,flat
+126446,https://zhcom.ru/ulyanovsk/flats/126446/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,92,4,4e,83.12,2,10360492.00,128500.00,True,flat
+126451,https://zhcom.ru/ulyanovsk/flats/126451/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,97,2,2e,42.36,2,5694963.00,138600.00,True,flat
+126457,https://zhcom.ru/ulyanovsk/flats/126457/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,103,2,2e,46.08,3,6257664.00,140000.00,True,flat
+126466,https://zhcom.ru/ulyanovsk/flats/126466/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,112,1,1,35.66,5,4856464.00,140400.00,True,flat
+126474,https://zhcom.ru/ulyanovsk/flats/126474/,ЖК «Город новаторов»,gorod_novatorov,208,6,2028,1,120,4,4e,84.96,6,11290334.00,137000.00,True,flat
+588963,https://zhcom.ru/ulyanovsk/flats/588963/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,72,1,1,33.70,3,5106392.00,159500.00,True,flat
+588966,https://zhcom.ru/ulyanovsk/flats/588966/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,86,1,1,34.81,5,5215060.00,157700.00,True,flat
+593539,https://zhcom.ru/ulyanovsk/flats/593539/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,36,1,1,35.66,2,5444033.00,160700.00,True,flat
+594911,https://zhcom.ru/ulyanovsk/flats/594911/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,166,2,2e,42.15,4,6326715.00,158000.00,True,flat
+624903,https://zhcom.ru/ulyanovsk/flats/624903/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,153,1,1,43.50,2,6202882.00,150100.00,True,flat
+636991,https://zhcom.ru/ulyanovsk/flats/636991/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,71,3,3e,58.41,3,8057075.00,145200.00,True,flat
+640059,https://zhcom.ru/ulyanovsk/flats/640059/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,1,3,3e,70.65,1,9745461.00,145200.00,True,flat
+640064,https://zhcom.ru/ulyanovsk/flats/640064/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,2,3,3e,61.38,2,8466757.00,145200.00,True,flat
+640065,https://zhcom.ru/ulyanovsk/flats/640065/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,3,3,3e,55.55,2,9414614.00,178400.00,True,flat
+640067,https://zhcom.ru/ulyanovsk/flats/640067/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,5,2,2e,48.41,2,6622488.00,144000.00,True,flat
+640068,https://zhcom.ru/ulyanovsk/flats/640068/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,6,3,3e,73.53,2,9465149.00,135500.00,True,flat
+640069,https://zhcom.ru/ulyanovsk/flats/640069/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,7,3,3e,72.19,2,10047043.00,146500.00,True,flat
+640070,https://zhcom.ru/ulyanovsk/flats/640070/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,8,3,3e,61.38,3,8723325.00,149600.00,True,flat
+640073,https://zhcom.ru/ulyanovsk/flats/640073/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,11,2,2e,48.41,3,6650081.00,144600.00,True,flat
+640075,https://zhcom.ru/ulyanovsk/flats/640075/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,13,3,3e,72.19,3,10328223.00,150600.00,True,flat
+640080,https://zhcom.ru/ulyanovsk/flats/640080/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,18,3,3e,73.53,4,9807431.00,140400.00,True,flat
+640091,https://zhcom.ru/ulyanovsk/flats/640091/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,29,2,2e,48.41,6,7059388.00,153500.00,True,flat
+640094,https://zhcom.ru/ulyanovsk/flats/640094/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,32,2,2,53.20,1,7540568.00,149200.00,True,flat
+640095,https://zhcom.ru/ulyanovsk/flats/640095/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,33,1,1,34.43,1,5367464.00,164100.00,True,flat
+640096,https://zhcom.ru/ulyanovsk/flats/640096/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,34,2,2,57.56,1,8349941.00,152700.00,True,flat
+640102,https://zhcom.ru/ulyanovsk/flats/640102/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,40,1,1,36.81,3,5626592.00,160900.00,True,flat
+640104,https://zhcom.ru/ulyanovsk/flats/640104/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,42,2,2,58.99,3,8630237.00,154000.00,True,flat
+640105,https://zhcom.ru/ulyanovsk/flats/640105/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,43,3,3e,66.45,4,8951479.00,141800.00,True,flat
+640106,https://zhcom.ru/ulyanovsk/flats/640106/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,44,1,1,36.81,4,5672052.00,162200.00,True,flat
+640113,https://zhcom.ru/ulyanovsk/flats/640113/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,51,3,3e,66.45,6,9166113.00,145200.00,True,flat
+640116,https://zhcom.ru/ulyanovsk/flats/640116/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,54,2,2,58.99,6,8921647.00,159200.00,True,flat
+640121,https://zhcom.ru/ulyanovsk/flats/640121/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,59,3,3e,57.42,1,7816871.00,143300.00,True,flat
+640124,https://zhcom.ru/ulyanovsk/flats/640124/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,62,4,4e,80.93,1,9810334.00,127600.00,True,flat
+640125,https://zhcom.ru/ulyanovsk/flats/640125/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,63,2,2,52.27,1,7155501.00,144100.00,True,flat
+640138,https://zhcom.ru/ulyanovsk/flats/640138/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,76,4,4e,82.06,3,10087635.00,129400.00,True,flat
+640143,https://zhcom.ru/ulyanovsk/flats/640143/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,81,2,2e,39.35,4,5891482.00,157600.00,True,flat
+640175,https://zhcom.ru/ulyanovsk/flats/640175/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,113,4,4e,84.80,1,10472800.00,130000.00,True,flat
+640176,https://zhcom.ru/ulyanovsk/flats/640176/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,114,2,2,50.26,1,6947188.00,145500.00,True,flat
+640177,https://zhcom.ru/ulyanovsk/flats/640177/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,115,4,4e,76.61,1,9636005.00,132400.00,True,flat
+640181,https://zhcom.ru/ulyanovsk/flats/640181/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,119,3,3e,61.66,2,8581530.00,146500.00,True,flat
+640189,https://zhcom.ru/ulyanovsk/flats/640189/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,127,3,3e,63.33,4,9132819.00,151800.00,True,flat
+640193,https://zhcom.ru/ulyanovsk/flats/640193/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,131,3,3e,63.33,5,8934279.00,148500.00,True,flat
+640206,https://zhcom.ru/ulyanovsk/flats/640206/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,144,3,3e,70.37,1,9325784.00,139500.00,True,flat
+640207,https://zhcom.ru/ulyanovsk/flats/640207/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,145,3,3e,68.78,1,8723023.00,133500.00,True,flat
+640209,https://zhcom.ru/ulyanovsk/flats/640209/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,147,1,1,29.30,1,4294940.00,154300.00,True,flat
+640210,https://zhcom.ru/ulyanovsk/flats/640210/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,148,1,1,42.27,1,5903005.00,147000.00,True,flat
+640211,https://zhcom.ru/ulyanovsk/flats/640211/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,149,3,3e,70.37,2,9660041.00,144500.00,True,flat
+640212,https://zhcom.ru/ulyanovsk/flats/640212/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,150,3,3e,70.06,2,8958572.00,134600.00,True,flat
+640216,https://zhcom.ru/ulyanovsk/flats/640216/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,154,2,2e,40.68,2,6063557.00,156900.00,True,flat
+640217,https://zhcom.ru/ulyanovsk/flats/640217/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,155,3,3e,71.77,3,9572682.00,140400.00,True,flat
+640218,https://zhcom.ru/ulyanovsk/flats/640218/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,156,3,3e,72.22,3,9234771.00,134600.00,True,flat
+640219,https://zhcom.ru/ulyanovsk/flats/640219/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,157,3,3,76.15,3,9375588.00,129600.00,True,flat
+640221,https://zhcom.ru/ulyanovsk/flats/640221/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,159,1,1,44.09,3,6287013.00,150100.00,True,flat
+640227,https://zhcom.ru/ulyanovsk/flats/640227/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,165,1,1,44.09,4,6345653.00,151500.00,True,flat
+640230,https://zhcom.ru/ulyanovsk/flats/640230/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,168,3,3e,72.22,5,9392572.00,136900.00,True,flat
+640266,https://zhcom.ru/ulyanovsk/flats/640266/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,185,2,2e,44.97,1,7869300.00,184200.00,True,flat
+640267,https://zhcom.ru/ulyanovsk/flats/640267/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,186,3,3e,62.82,1,10795931.00,180900.00,True,flat
+640268,https://zhcom.ru/ulyanovsk/flats/640268/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,187,2,2e,40.26,1,7045097.00,184200.00,True,flat
+640272,https://zhcom.ru/ulyanovsk/flats/640272/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,189,2,2e,44.99,2,7919814.00,185300.00,True,flat
+640273,https://zhcom.ru/ulyanovsk/flats/640273/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,190,3,3e,62.82,2,10873513.00,182200.00,True,flat
+640275,https://zhcom.ru/ulyanovsk/flats/640275/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,192,3,3e,62.53,2,11066872.00,186300.00,True,flat
+640276,https://zhcom.ru/ulyanovsk/flats/640276/,ЖК «Центрополис 2.0»,cntrp2,218,10,2028,3,193,2,2,50.87,2,9211030.00,190600.00,True,flat
+8581774,https://zhcom.ru/ulyanovsk/flats/8581774/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,1,2,2e,39.65,1,6234447.00,162100.00,True,flat
+8581775,https://zhcom.ru/ulyanovsk/flats/8581775/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,2,2,2,50.19,1,7692119.00,158000.00,True,flat
+8581776,https://zhcom.ru/ulyanovsk/flats/8581776/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,3,2,2,52.06,1,7801971.00,154500.00,True,flat
+8581779,https://zhcom.ru/ulyanovsk/flats/8581779/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,6,2,2,51.89,2,7836894.00,155700.00,True,flat
+8581780,https://zhcom.ru/ulyanovsk/flats/8581780/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,7,2,2e,41.58,2,6691178.00,165900.00,True,flat
+8581782,https://zhcom.ru/ulyanovsk/flats/8581782/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,9,2,2,49.91,3,7968730.00,164600.00,True,flat
+8581787,https://zhcom.ru/ulyanovsk/flats/8581787/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,14,2,2,51.89,4,7897294.00,156900.00,True,flat
+8581794,https://zhcom.ru/ulyanovsk/flats/8581794/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,21,2,2,49.91,6,8191428.00,169200.00,True,flat
+8581828,https://zhcom.ru/ulyanovsk/flats/8581828/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,28,3,3e,65.34,1,8207684.00,129500.00,True,flat
+8581829,https://zhcom.ru/ulyanovsk/flats/8581829/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,29,2,2e,45.07,1,5805737.00,132800.00,True,flat
+8581835,https://zhcom.ru/ulyanovsk/flats/8581835/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,35,2,2e,43.71,2,5677185.00,133900.00,True,flat
+8581836,https://zhcom.ru/ulyanovsk/flats/8581836/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,36,3,3e,69.85,2,8415108.00,124200.00,True,flat
+8581838,https://zhcom.ru/ulyanovsk/flats/8581838/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,38,4,4e,85.97,2,10182028.00,122100.00,True,flat
+8581843,https://zhcom.ru/ulyanovsk/flats/8581843/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,43,3,3e,60.82,3,7704799.00,130600.00,True,flat
+8581846,https://zhcom.ru/ulyanovsk/flats/8581846/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,46,2,2e,44.73,4,6052639.00,139500.00,True,flat
+8581854,https://zhcom.ru/ulyanovsk/flats/8581854/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,54,3,3e,69.49,5,8513289.00,126300.00,True,flat
+8581857,https://zhcom.ru/ulyanovsk/flats/8581857/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,57,3,3e,65.01,6,8506753.00,134900.00,True,flat
+8581861,https://zhcom.ru/ulyanovsk/flats/8581861/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,61,3,3e,60.82,6,7958479.00,134900.00,True,flat
+8581864,https://zhcom.ru/ulyanovsk/flats/8581864/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,64,2,2e,44.73,7,6295613.00,145100.00,True,flat
+8581868,https://zhcom.ru/ulyanovsk/flats/8581868/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,68,4,4e,85.97,7,10715730.00,128500.00,True,flat
+8581872,https://zhcom.ru/ulyanovsk/flats/8581872/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,72,3,3e,69.49,8,8877278.00,131700.00,True,flat
+8581900,https://zhcom.ru/ulyanovsk/flats/8581900/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,75,3,3e,58.80,1,7511641.00,131700.00,True,flat
+8581901,https://zhcom.ru/ulyanovsk/flats/8581901/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,76,1,1,38.08,1,4945944.00,133900.00,True,flat
+8581903,https://zhcom.ru/ulyanovsk/flats/8581903/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,78,3,3e,74.64,1,9455544.00,130600.00,True,flat
+8581906,https://zhcom.ru/ulyanovsk/flats/8581906/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,81,2,2e,39.10,2,5146693.00,135700.00,True,flat
+8581908,https://zhcom.ru/ulyanovsk/flats/8581908/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,83,1,1,37.63,2,5055402.00,138500.00,True,flat
+8581910,https://zhcom.ru/ulyanovsk/flats/8581910/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,85,4,4e,84.28,2,10161723.00,124300.00,True,flat
+8581915,https://zhcom.ru/ulyanovsk/flats/8581915/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,90,3,3e,74.14,3,9471310.00,131700.00,True,flat
+8581917,https://zhcom.ru/ulyanovsk/flats/8581917/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,92,3,3e,64.88,4,8823290.00,140200.00,True,flat
+8581919,https://zhcom.ru/ulyanovsk/flats/8581919/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,94,1,1,37.71,4,5110044.00,139700.00,True,flat
+8581922,https://zhcom.ru/ulyanovsk/flats/8581922/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,97,4,4e,84.28,4,10251650.00,125400.00,True,flat
+8581924,https://zhcom.ru/ulyanovsk/flats/8581924/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,99,2,2e,39.10,5,5226340.00,137800.00,True,flat
+8581927,https://zhcom.ru/ulyanovsk/flats/8581927/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,102,3,3e,74.14,5,9622334.00,133800.00,True,flat
+8581929,https://zhcom.ru/ulyanovsk/flats/8581929/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,104,3,3e,64.88,6,9030971.00,143500.00,True,flat
+8581941,https://zhcom.ru/ulyanovsk/flats/8581941/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,116,3,3,74.24,1,8922385.00,123900.00,True,flat
+8581944,https://zhcom.ru/ulyanovsk/flats/8581944/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,119,3,3e,68.41,1,8520328.00,128400.00,True,flat
+8581948,https://zhcom.ru/ulyanovsk/flats/8581948/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,123,2,2e,42.35,2,5364982.00,130600.00,True,flat
+8581951,https://zhcom.ru/ulyanovsk/flats/8581951/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,126,2,2,51.27,3,6499959.00,130700.00,True,flat
+8581952,https://zhcom.ru/ulyanovsk/flats/8581952/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,127,1,1,36.76,3,4813722.00,135000.00,True,flat
+8581954,https://zhcom.ru/ulyanovsk/flats/8581954/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,129,3,3e,66.82,3,8393594.00,129500.00,True,flat
+8581958,https://zhcom.ru/ulyanovsk/flats/8581958/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,133,2,2e,42.35,4,5406062.00,131600.00,True,flat
+8581962,https://zhcom.ru/ulyanovsk/flats/8581962/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,137,1,1,36.76,5,4899299.00,137400.00,True,flat
+8581964,https://zhcom.ru/ulyanovsk/flats/8581964/,ЖК «Город новаторов»,gorod_novatorov,259,7,2028,2,139,3,3e,66.82,5,8536188.00,131700.00,True,flat
+8924613,https://zhcom.ru/ulyanovsk/flats/8924613/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,14,1,1,36.66,4,5891262.00,160700.00,True,flat
+8924616,https://zhcom.ru/ulyanovsk/flats/8924616/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,9,2,2,53.63,3,8323376.00,155200.00,True,flat
+8924618,https://zhcom.ru/ulyanovsk/flats/8924618/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,11,2,2,56.59,3,8426251.00,148900.00,True,flat
+8924619,https://zhcom.ru/ulyanovsk/flats/8924619/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,4,2,2e,43.22,2,6789862.00,157100.00,True,flat
+8924621,https://zhcom.ru/ulyanovsk/flats/8924621/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,6,1,1,35.83,2,5714885.00,159500.00,True,flat
+8924623,https://zhcom.ru/ulyanovsk/flats/8924623/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,1,2,2,51.81,1,7978740.00,154000.00,True,flat
+8924624,https://zhcom.ru/ulyanovsk/flats/8924624/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,2,1,1,35.83,1,5671889.00,158300.00,True,flat
+8924625,https://zhcom.ru/ulyanovsk/flats/8924625/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,3,2,2,54.83,1,8103874.00,147800.00,True,flat
+8924657,https://zhcom.ru/ulyanovsk/flats/8924657/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,46,3,3e,65.80,4,9988440.00,151800.00,True,flat
+8924659,https://zhcom.ru/ulyanovsk/flats/8924659/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,48,1,1,30.68,4,5074472.00,165400.00,True,flat
+8924661,https://zhcom.ru/ulyanovsk/flats/8924661/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,50,3,3e,71.83,4,11176748.00,155600.00,True,flat
+8924662,https://zhcom.ru/ulyanovsk/flats/8924662/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,39,3,3e,75.07,3,11042797.00,147100.00,True,flat
+8924664,https://zhcom.ru/ulyanovsk/flats/8924664/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,41,2,2e,42.86,3,6707590.00,156500.00,True,flat
+8924666,https://zhcom.ru/ulyanovsk/flats/8924666/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,43,1,1,38.32,3,6112040.00,159500.00,True,flat
+8924668,https://zhcom.ru/ulyanovsk/flats/8924668/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,33,3,3e,75.07,2,11042797.00,147100.00,True,flat
+8924669,https://zhcom.ru/ulyanovsk/flats/8924669/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,34,3,3e,65.80,2,9916060.00,150700.00,True,flat
+8924671,https://zhcom.ru/ulyanovsk/flats/8924671/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,36,1,1,30.68,2,5421156.00,176700.00,True,flat
+8924673,https://zhcom.ru/ulyanovsk/flats/8924673/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,38,3,3e,71.83,2,11097735.00,154500.00,True,flat
+8924674,https://zhcom.ru/ulyanovsk/flats/8924674/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,28,3,3e,75.07,1,10967727.00,146100.00,True,flat
+8924676,https://zhcom.ru/ulyanovsk/flats/8924676/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,30,2,2e,42.86,1,6660444.00,155400.00,True,flat
+8924677,https://zhcom.ru/ulyanovsk/flats/8924677/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,31,1,1,30.70,1,5004100.00,163000.00,True,flat
+8924678,https://zhcom.ru/ulyanovsk/flats/8924678/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,32,1,1,38.32,1,6066056.00,158300.00,True,flat
+8924696,https://zhcom.ru/ulyanovsk/flats/8924696/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,93,2,2e,35.50,4,5012600.00,141200.00,True,flat
+8924698,https://zhcom.ru/ulyanovsk/flats/8924698/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,95,2,2,58.05,4,7842555.00,135100.00,True,flat
+8924699,https://zhcom.ru/ulyanovsk/flats/8924699/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,88,3,3e,63.99,3,8632251.00,134900.00,True,flat
+8924704,https://zhcom.ru/ulyanovsk/flats/8924704/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,85,2,2e,34.40,2,4816000.00,140000.00,True,flat
+8924706,https://zhcom.ru/ulyanovsk/flats/8924706/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,87,2,2,56.63,2,7582757.00,133900.00,True,flat
+8924707,https://zhcom.ru/ulyanovsk/flats/8924707/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,81,3,3e,63.26,1,7958108.00,125800.00,True,flat
+8924708,https://zhcom.ru/ulyanovsk/flats/8924708/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,82,2,2e,37.24,1,5172636.00,138900.00,True,flat
+8924709,https://zhcom.ru/ulyanovsk/flats/8924709/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,83,2,2,56.63,1,7520464.00,132800.00,True,flat
+8924916,https://zhcom.ru/ulyanovsk/flats/8924916/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,130,3,3,72.25,4,9038475.00,125100.00,True,flat
+8924918,https://zhcom.ru/ulyanovsk/flats/8924918/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,132,1,1,44.73,4,6051969.00,135300.00,True,flat
+8924921,https://zhcom.ru/ulyanovsk/flats/8924921/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,123,2,2e,40.64,3,5437632.00,133800.00,True,flat
+8924922,https://zhcom.ru/ulyanovsk/flats/8924922/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,124,3,3,72.25,3,8959000.00,124000.00,True,flat
+8924923,https://zhcom.ru/ulyanovsk/flats/8924923/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,125,1,1,32.39,3,4631770.00,143000.00,True,flat
+8924924,https://zhcom.ru/ulyanovsk/flats/8924924/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,126,1,1,44.73,3,5998293.00,134100.00,True,flat
+8924925,https://zhcom.ru/ulyanovsk/flats/8924925/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,127,3,3e,68.25,3,8585850.00,125800.00,True,flat
+8924926,https://zhcom.ru/ulyanovsk/flats/8924926/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,128,3,3e,70.23,3,9101808.00,129600.00,True,flat
+8924927,https://zhcom.ru/ulyanovsk/flats/8924927/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,117,2,2e,40.64,2,5437632.00,133800.00,True,flat
+8924929,https://zhcom.ru/ulyanovsk/flats/8924929/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,119,1,1,32.39,2,4631770.00,143000.00,True,flat
+8924931,https://zhcom.ru/ulyanovsk/flats/8924931/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,121,3,3e,68.25,2,8585850.00,125800.00,True,flat
+8924932,https://zhcom.ru/ulyanovsk/flats/8924932/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,122,3,3e,70.23,2,9101808.00,129600.00,True,flat
+8924933,https://zhcom.ru/ulyanovsk/flats/8924933/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,112,3,3,72.25,1,8879525.00,122900.00,True,flat
+8924935,https://zhcom.ru/ulyanovsk/flats/8924935/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,114,1,1,44.73,1,5944617.00,132900.00,True,flat
+8924937,https://zhcom.ru/ulyanovsk/flats/8924937/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,116,3,3e,70.23,1,9024555.00,128500.00,True,flat
+8924959,https://zhcom.ru/ulyanovsk/flats/8924959/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,180,2,2,57.13,4,7649707.00,133900.00,True,flat
+8924960,https://zhcom.ru/ulyanovsk/flats/8924960/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,181,2,2,52.47,4,7025733.00,133900.00,True,flat
+8924961,https://zhcom.ru/ulyanovsk/flats/8924961/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,182,3,3e,65.45,4,8829205.00,134900.00,True,flat
+8924966,https://zhcom.ru/ulyanovsk/flats/8924966/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,177,3,3e,62.58,3,8379462.00,133900.00,True,flat
+8924969,https://zhcom.ru/ulyanovsk/flats/8924969/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,170,2,2,55.24,2,7335872.00,132800.00,True,flat
+8924973,https://zhcom.ru/ulyanovsk/flats/8924973/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,165,2,2e,38.46,1,5407476.00,140600.00,True,flat
+8924974,https://zhcom.ru/ulyanovsk/flats/8924974/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,166,2,2,55.24,1,7269584.00,131600.00,True,flat
+8924975,https://zhcom.ru/ulyanovsk/flats/8924975/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,167,2,2,50.10,1,6593160.00,131600.00,True,flat
+8924976,https://zhcom.ru/ulyanovsk/flats/8924976/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,168,2,2e,46.17,1,6071355.00,131500.00,True,flat
+8924995,https://zhcom.ru/ulyanovsk/flats/8924995/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,221,3,3e,71.66,4,9365962.00,130700.00,True,flat
+8924997,https://zhcom.ru/ulyanovsk/flats/8924997/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,223,1,1,46.50,4,6235650.00,134100.00,True,flat
+8924999,https://zhcom.ru/ulyanovsk/flats/8924999/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,225,3,3,73.74,4,9224874.00,125100.00,True,flat
+8925002,https://zhcom.ru/ulyanovsk/flats/8925002/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,216,3,3e,70.33,3,8474765.00,120500.00,True,flat
+8925004,https://zhcom.ru/ulyanovsk/flats/8925004/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,218,1,1,32.77,3,4686110.00,143000.00,True,flat
+8925006,https://zhcom.ru/ulyanovsk/flats/8925006/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,220,2,2e,42.36,3,5523744.00,130400.00,True,flat
+8925007,https://zhcom.ru/ulyanovsk/flats/8925007/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,209,3,3e,70.18,2,9095328.00,129600.00,True,flat
+8925008,https://zhcom.ru/ulyanovsk/flats/8925008/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,210,3,3e,68.25,2,8224125.00,120500.00,True,flat
+8925009,https://zhcom.ru/ulyanovsk/flats/8925009/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,211,1,1,45.56,2,6054924.00,132900.00,True,flat
+8925010,https://zhcom.ru/ulyanovsk/flats/8925010/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,212,1,1,32.39,2,4631770.00,143000.00,True,flat
+8925011,https://zhcom.ru/ulyanovsk/flats/8925011/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,213,3,3,72.25,2,8959000.00,124000.00,True,flat
+8925012,https://zhcom.ru/ulyanovsk/flats/8925012/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,214,2,2e,40.64,2,5299456.00,130400.00,True,flat
+8925034,https://zhcom.ru/ulyanovsk/flats/8925034/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,248,2,2,56.51,2,7323696.00,129600.00,True,flat
+8925035,https://zhcom.ru/ulyanovsk/flats/8925035/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,249,1,1,36.59,2,5276278.00,144200.00,True,flat
+8925036,https://zhcom.ru/ulyanovsk/flats/8925036/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,250,2,2,53.61,2,7516122.00,140200.00,True,flat
+8925037,https://zhcom.ru/ulyanovsk/flats/8925037/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,251,2,2e,44.06,2,6194836.00,140600.00,True,flat
+8925038,https://zhcom.ru/ulyanovsk/flats/8925038/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,245,2,2,54.83,1,7105968.00,129600.00,True,flat
+8925039,https://zhcom.ru/ulyanovsk/flats/8925039/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,246,1,1,35.81,1,5120830.00,143000.00,True,flat
+8925040,https://zhcom.ru/ulyanovsk/flats/8925040/,ЖК «Центрополис 2.0»,cntrp2,262,8,2029,3,247,2,2,51.78,1,7202598.00,139100.00,True,flat
+8956575,https://zhcom.ru/ulyanovsk/flats/8956575/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,3,2,2e,38.89,2,5436822.00,139800.00,True,flat
+8956576,https://zhcom.ru/ulyanovsk/flats/8956576/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,4,2,2,49.81,2,6828951.00,137100.00,True,flat
+8956577,https://zhcom.ru/ulyanovsk/flats/8956577/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,5,3,3,76.23,2,10390149.00,136300.00,True,flat
+8956579,https://zhcom.ru/ulyanovsk/flats/8956579/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,1,4,4e,81.50,2,11247000.00,138000.00,True,flat
+8956580,https://zhcom.ru/ulyanovsk/flats/8956580/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,2,3,3e,65.34,2,9376290.00,143500.00,True,flat
+8956582,https://zhcom.ru/ulyanovsk/flats/8956582/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,8,3,3e,66.86,3,9667956.00,144600.00,True,flat
+8957070,https://zhcom.ru/ulyanovsk/flats/8957070/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,38,3,3e,65.17,2,8100631.00,124300.00,True,flat
+8957071,https://zhcom.ru/ulyanovsk/flats/8957071/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,39,2,2e,40.06,2,5111656.00,127600.00,True,flat
+8957075,https://zhcom.ru/ulyanovsk/flats/8957075/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,43,3,3e,66.65,3,8284595.00,124300.00,True,flat
+8957078,https://zhcom.ru/ulyanovsk/flats/8957078/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,46,1,1,35.41,3,4518316.00,127600.00,True,flat
+8957079,https://zhcom.ru/ulyanovsk/flats/8957079/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,47,2,2,52.89,3,6410268.00,121200.00,True,flat
+8957082,https://zhcom.ru/ulyanovsk/flats/8957082/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,50,3,3e,65.17,4,8165801.00,125300.00,True,flat
+8957083,https://zhcom.ru/ulyanovsk/flats/8957083/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,51,2,2e,40.06,4,5155722.00,128700.00,True,flat
+8957090,https://zhcom.ru/ulyanovsk/flats/8957090/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,58,1,1,37.09,5,4814282.00,129800.00,True,flat
+8957119,https://zhcom.ru/ulyanovsk/flats/8957119/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,87,1,1,33.97,2,4334572.00,127600.00,True,flat
+8957121,https://zhcom.ru/ulyanovsk/flats/8957121/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,89,2,2e,46.12,2,5935644.00,128700.00,True,flat
+8957123,https://zhcom.ru/ulyanovsk/flats/8957123/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,91,3,3e,66.96,2,8457048.00,126300.00,True,flat
+8957125,https://zhcom.ru/ulyanovsk/flats/8957125/,ЖК «Город новаторов»,gorod_novatorov,264,8,2028,3,93,3,3e,67.60,3,8402680.00,124300.00,True,flat

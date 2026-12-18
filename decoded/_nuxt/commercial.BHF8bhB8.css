@@ -1,0 +1,165 @@
+._CityFilter_1xyfl_15 {
+  position: relative
+}
+
+._CityFilter_1xyfl_15.__isDropdown_1xyfl_18 {
+  flex-shrink: 0;
+  width: 21rem
+}
+
+._CityFilter_1xyfl_15.__fullWidth_1xyfl_22 {
+  max-width: 100%;
+  min-width: 100%
+}
+
+._CommercialGenPlan_1npt8_15 {
+  border-radius: var(--radius-40);
+  min-height: 65rem;
+  position: relative;
+  width: 100%
+}
+
+._switch_1npt8_22 {
+  background-color: var(--base-0);
+  left: 3.2rem;
+  padding: 1.2rem 1.6rem;
+  position: absolute;
+  top: 3.2rem;
+  z-index: 3
+}
+
+._visual_1npt8_31 {
+  height: 100%;
+  width: 100%
+}
+
+._visual_1npt8_31,
+._visual_1npt8_31 img {
+  border-radius: var(--radius-40)
+}
+
+._CommercialPage_1fs3p_15 {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden
+}
+
+._CommercialPage_1fs3p_15 ._title_1fs3p_20 {
+  margin-bottom: 6.4rem
+}
+
+@media(max-width:1279.98px) {
+  ._CommercialPage_1fs3p_15 ._title_1fs3p_20 {
+    margin-bottom: 4rem
+  }
+}
+
+._CommercialPage_1fs3p_15 ._stories_1fs3p_28.__adaptive_1fs3p_28 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._CommercialPage_1fs3p_15 ._stories_1fs3p_28 {
+    display: none
+  }
+
+  ._CommercialPage_1fs3p_15 ._stories_1fs3p_28.__adaptive_1fs3p_28 {
+    display: flex;
+    flex-direction: column;
+    padding: 0 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._CommercialPage_1fs3p_15 ._stories_1fs3p_28 {
+    padding: 0 2rem
+  }
+}
+
+._CommercialPage_1fs3p_15 ._filter_1fs3p_46 {
+  padding: 0
+}
+
+@media(max-width:1279.98px) {
+  ._CommercialPage_1fs3p_15 ._filter_1fs3p_46 {
+    padding: 0 calc(2.4rem - var(--aside-padding))
+  }
+
+  ._CommercialPage_1fs3p_15 ._top_1fs3p_55 {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    padding-top: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._CommercialPage_1fs3p_15 ._top_1fs3p_55 {
+    gap: 3rem;
+    padding-top: 1.6rem
+  }
+}
+
+._CommercialPage_1fs3p_15 ._main_1fs3p_68 {
+  background-color: var(--base-100);
+  border-radius: 4rem;
+  margin-top: 4.8rem;
+  min-height: 50vh;
+  padding: 4rem 0
+}
+
+@media(max-width:1279.98px) {
+  ._CommercialPage_1fs3p_15 ._main_1fs3p_68 {
+    border-radius: 0;
+    margin-top: 4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._CommercialPage_1fs3p_15 ._main_1fs3p_68 {
+    margin-top: 3.2rem;
+    padding: 3.2rem 0
+  }
+}
+
+._CommercialPage_1fs3p_15 ._list_1fs3p_87 {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem
+}
+
+@media(max-width:1279.98px) {
+  ._CommercialPage_1fs3p_15 ._list_1fs3p_87 {
+    gap: 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._CommercialPage_1fs3p_15 ._list_1fs3p_87 {
+    gap: 2.4rem
+  }
+}
+
+._CommercialPage_1fs3p_15 ._empty_1fs3p_102 {
+  margin-top: 4.8rem
+}
+
+@media(max-width:1279.98px) {
+  ._CommercialPage_1fs3p_15 ._empty_1fs3p_102 {
+    margin-top: 4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._CommercialPage_1fs3p_15 ._empty_1fs3p_102 {
+    margin-top: 3.2rem
+  }
+}
+
+._loader_1fs3p_116 {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 50vh;
+  width: 100%
+}

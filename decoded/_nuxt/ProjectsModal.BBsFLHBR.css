@@ -1,0 +1,80 @@
+._ProjectsFlatMap_d7cpt_15 {
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%
+}
+
+._button_d7cpt_22 {
+  left: 3.2rem;
+  position: absolute;
+  top: 3.4rem;
+  z-index: 2
+}
+
+._close_d7cpt_29 {
+  right: 4rem;
+  top: 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._close_d7cpt_29 {
+    right: 3.2rem;
+    top: 1.6rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._close_d7cpt_29 {
+    right: 2.4rem;
+    top: 1.2rem
+  }
+}
+
+._filter_d7cpt_46 {
+  bottom: 2.4rem;
+  display: flex;
+  gap: .8rem;
+  left: 50%;
+  transform: translate(-50%)
+}
+
+@media(max-width:1279.98px) {
+  ._filter_d7cpt_46 {
+    bottom: 3.2rem;
+    padding: 0 3.2rem;
+    width: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._filter_d7cpt_46 {
+    bottom: 2.4rem;
+    padding: 0 2.4rem
+  }
+}
+
+._close_d7cpt_29,
+._filter_d7cpt_46 {
+  position: absolute;
+  z-index: 3
+}
+
+._map_d7cpt_73 {
+  height: 100%;
+  width: 100%
+}
+
+._ProjectsModal_1dgws_15 {
+  background-color: var(--base-0);
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  height: 100%;
+  justify-content: flex-start;
+  overflow: hidden;
+  position: relative;
+  transition: all var(--default-transition);
+  width: 100%;
+  z-index: 10
+}

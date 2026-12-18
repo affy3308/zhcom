@@ -1,0 +1,46 @@
+._VChips_zd1q1_15.__noWrap_zd1q1_15 {
+  overflow: hidden
+}
+
+._VChips_zd1q1_15.__noWrap_zd1q1_15 ._options_zd1q1_18 {
+  flex-wrap: nowrap;
+  overflow-x: auto
+}
+
+@media(max-width:767.98px) {
+  ._VChips_zd1q1_15:not(.__noWrap_zd1q1_15) ._option_zd1q1_18 {
+    max-width: calc(100vw - 4rem)
+  }
+}
+
+._options_zd1q1_18 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem
+}
+
+._button_zd1q1_34 {
+  width: 100%
+}
+
+._button_zd1q1_34 .vbutton__label {
+  display: inline-flex;
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+._button_zd1q1_34 ._icon_zd1q1_42 {
+  height: 1.4rem;
+  margin-right: .6rem;
+  width: 1.4rem
+}
+
+._button_zd1q1_34 ._icon_zd1q1_42 svg {
+  height: 1.4rem;
+  width: 1.4rem
+}
+
+._postfix_zd1q1_52 {
+  color: var(--base-500);
+  margin-left: .4rem
+}

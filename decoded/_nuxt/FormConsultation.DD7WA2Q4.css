@@ -1,0 +1,57 @@
+._FormConsultation_12jlh_15 {
+  --height: 37.6rem;
+  --width-video: 160rem;
+  --height-video: 64.6rem;
+  --radius-block: var(--radius-40);
+  --padding: 0;
+  align-items: center;
+  border-radius: var(--radius-block);
+  display: flex;
+  height: var(--height);
+  justify-content: center;
+  position: relative;
+  width: 100%
+}
+
+._FormConsultation_12jlh_15 ._wrapperVideo_12jlh_29 {
+  border-radius: var(--radius-block);
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  z-index: 1
+}
+
+._FormConsultation_12jlh_15 ._wrapperVideo_12jlh_29 ._video_12jlh_37 {
+  height: var(--height-video);
+  left: -10%;
+  position: absolute;
+  top: -25%;
+  width: var(--width-video)
+}
+
+._FormConsultation_12jlh_15 ._content_12jlh_44 {
+  padding: var(--padding);
+  position: absolute;
+  width: 100%;
+  z-index: 2
+}
+
+@media(max-width:1279.98px) {
+  ._FormConsultation_12jlh_15 {
+    --height: 24.4rem;
+    --width-video: 98.8rem;
+    --height-video: 51.4rem;
+    --padding: 0rem 2.4rem;
+    --radius-block: var(--radius-32)
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FormConsultation_12jlh_15 {
+    --height: 44.7rem;
+    --height-video: 65.8rem;
+    --padding: 3.2rem 2rem;
+    --radius-block: var(--radius-24)
+  }
+}

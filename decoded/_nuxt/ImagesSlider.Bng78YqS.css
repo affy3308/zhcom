@@ -1,0 +1,157 @@
+._ImagesSlider_1usra_15 {
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  z-index: 0
+}
+
+._ImagesSlider_1usra_15.__top_1usra_22 ._controls_1usra_22 {
+  left: 0;
+  padding: 3.2rem;
+  top: 0
+}
+
+@media(max-width:1279.98px) {
+  ._ImagesSlider_1usra_15.__top_1usra_22 ._controls_1usra_22 {
+    padding: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ImagesSlider_1usra_15.__top_1usra_22 ._controls_1usra_22 {
+    padding: 2rem
+  }
+}
+
+._ImagesSlider_1usra_15.__bottom_1usra_37 ._controls_1usra_22 {
+  bottom: 3.2rem;
+  right: 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._ImagesSlider_1usra_15.__bottom_1usra_37 ._controls_1usra_22 {
+    bottom: 2.4rem;
+    right: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ImagesSlider_1usra_15.__bottom_1usra_37 ._controls_1usra_22 {
+    bottom: 2rem;
+    right: 2rem
+  }
+}
+
+._ImagesSlider_1usra_15.__bullets_1usra_53 ._bullets_1usra_53 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._ImagesSlider_1usra_15.__bullets_1usra_53 ._bullets_1usra_53 {
+    bottom: 2.4rem;
+    display: flex;
+    left: 50%;
+    position: absolute;
+    right: 2.4rem;
+    transform: translate(-50%);
+    z-index: 2
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ImagesSlider_1usra_15.__bullets_1usra_53 ._bullets_1usra_53 {
+    bottom: 2rem
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._ImagesSlider_1usra_15.__bullets_1usra_53 ._navigation_1usra_73 {
+    display: none
+  }
+}
+
+._ImagesSlider_1usra_15.__navCircle_1usra_77 ._navigationCircle_1usra_77 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._ImagesSlider_1usra_15.__navCircle_1usra_77 ._navigationCircle_1usra_77 {
+    display: block;
+    left: 0;
+    pointer-events: none;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ImagesSlider_1usra_15.__navCircle_1usra_77 ._navigationCircle_1usra_77 {
+    top: 45%
+  }
+}
+
+._ImagesSlider_1usra_15.__minWidth_1usra_97 ._navigation_1usra_73 {
+  min-width: 12.8rem
+}
+
+@media(max-width:767.98px) {
+  ._ImagesSlider_1usra_15.__minWidth_1usra_97 ._navigation_1usra_73 {
+    min-width: 10.6rem
+  }
+}
+
+._ImagesSlider_1usra_15.__shadow_1usra_105 ._controls_1usra_22 {
+  position: absolute;
+  z-index: 2
+}
+
+._ImagesSlider_1usra_15.__shadow_1usra_105 ._controls_1usra_22:before {
+  background: radial-gradient(49.02% 38.05% at 50% 50.2%, #1f1f204d 0, #1f1f2000);
+  border-radius: 48.3rem;
+  content: "";
+  height: 48.3rem;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  top: 0;
+  transform: rotate(-30deg);
+  transform-origin: -140% -10%;
+  width: 29.2rem;
+  z-index: -1
+}
+
+._slider_1usra_124 {
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%
+}
+
+._controls_1usra_22 {
+  display: flex;
+  gap: .4rem;
+  justify-content: space-between;
+  pointer-events: auto;
+  position: absolute;
+  width: 100%;
+  z-index: 2
+}
+
+._buttonsNav_1usra_147,
+._buttons_1usra_141 {
+  align-items: center;
+  display: flex;
+  gap: .4rem
+}
+
+._buttonsNav_1usra_147 {
+  margin-left: auto
+}
+
+._slide_1usra_124 {
+  height: 100%
+}

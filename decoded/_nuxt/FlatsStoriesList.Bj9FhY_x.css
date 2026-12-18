@@ -1,0 +1,44 @@
+._FlatsStoriesList_m69g1_15 {
+  display: flex
+}
+
+._FlatsStoriesList_m69g1_15 ._slider_m69g1_18 {
+  width: 100%
+}
+
+._FlatsStoriesList_m69g1_15 ._slide_m69g1_18 {
+  height: 7rem;
+  width: 7rem
+}
+
+._FlatsStoriesList_m69g1_15 ._item_m69g1_25 {
+  align-items: center;
+  border: 2px solid var(--base-200);
+  border-radius: var(--radius-full);
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  width: 100%
+}
+
+._FlatsStoriesList_m69g1_15 ._image_m69g1_34 {
+  border-radius: var(--radius-full);
+  height: 5.8rem;
+  overflow: hidden;
+  width: 5.8rem
+}
+
+._FlatsStoriesList_m69g1_15 ._titleMobile_m69g1_40 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._FlatsStoriesList_m69g1_15 ._titleMobile_m69g1_40 {
+    display: block;
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%;
+    margin-bottom: 2rem
+  }
+}

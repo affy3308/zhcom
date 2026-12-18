@@ -1,0 +1,156 @@
+._ProjectInteractiveTourBanner_st06i_15 {
+  background-color: var(--primary-500);
+  border-radius: var(--radius-40);
+  color: var(--base-0);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-bottom: 9.6rem;
+  min-height: 32.4rem;
+  overflow: hidden;
+  padding: 3.2rem;
+  position: relative
+}
+
+._ProjectInteractiveTourBanner_st06i_15:after {
+  background: linear-gradient(1turn, #0000, #0000004d 94.66%);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 0
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._ProjectInteractiveTourBanner_st06i_15:hover ._image_st06i_37 {
+    transform: scale(1.05)
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._ProjectInteractiveTourBanner_st06i_15 {
+    border-radius: var(--radius-32);
+    flex-direction: column-reverse;
+    gap: 1.6rem;
+    height: 36.7rem;
+    justify-content: flex-end;
+    padding: 2rem
+  }
+}
+
+._image_st06i_37 {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  transition: transform var(--default-transition);
+  width: 100%;
+  z-index: 0
+}
+
+._top_st06i_62 {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  position: relative;
+  z-index: 1
+}
+
+@media(max-width:1279.98px) {
+  ._top_st06i_62 {
+    gap: 1.6rem
+  }
+}
+
+._title_st06i_75 {
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._title_st06i_75 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%
+  }
+}
+
+._description_st06i_90 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -.04rem;
+  line-height: 130%
+}
+
+@media(max-width:1279.98px) {
+  ._description_st06i_90 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: -.0195rem;
+    line-height: 130%
+  }
+}
+
+._bottom_st06i_105 {
+  align-items: flex-end;
+  display: flex;
+  gap: 1.6rem;
+  justify-content: space-between;
+  width: 100%
+}
+
+._tags_st06i_113 {
+  position: relative;
+  z-index: 1
+}
+
+._btn_st06i_118 {
+  flex: 0 0 auto;
+  margin-left: auto;
+  z-index: 1
+}
+
+@media(max-width:1279.98px) {
+  ._btn_st06i_118 {
+    display: none
+  }
+}
+
+._btn_st06i_118.__mobile_st06i_128 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._btn_st06i_118.__mobile_st06i_128 {
+    display: flex;
+    margin-left: 0;
+    margin-top: auto
+  }
+}
+
+._heading_1iju9_15 {
+  margin-bottom: 4.8rem
+}
+
+@media(max-width:1279.98px) {
+  ._heading_1iju9_15 {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%;
+    margin-bottom: 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._heading_1iju9_15 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%;
+    margin-bottom: 2.4rem
+  }
+}

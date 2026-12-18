@@ -1,0 +1,474 @@
+id,url,project,project_slug,building_id,building_number,completion_year,completion_quarter,number,rooms,custom_rooms,area,floor,price,price_per_meter,finishing_options,type
+33785,https://zhcom.ru/kirov/flats/33785/,ЖК «Зарядное»,zaryadnoe,128,4/1,2027,2,44,3,3e,81.83,2,12685286.00,168500.00,True,flat
+33786,https://zhcom.ru/kirov/flats/33786/,ЖК «Зарядное»,zaryadnoe,128,4/1,2027,2,45,3,3e,90.57,2,14406788.00,172900.00,True,flat
+33819,https://zhcom.ru/kirov/flats/33819/,ЖК «Зарядное»,zaryadnoe,128,4/1,2027,2,79,3,3e,76.51,7,13141663.00,186700.00,True,flat
+33820,https://zhcom.ru/kirov/flats/33820/,ЖК «Зарядное»,zaryadnoe,128,4/1,2027,2,80,3,3e,81.49,7,12505129.00,166800.00,True,flat
+33876,https://zhcom.ru/kirov/flats/33876/,ЖК «Зарядное»,zaryadnoe,128,4/1,2027,2,111,2,2e,40.55,5,7860374.00,210700.00,True,flat
+91022,https://zhcom.ru/kirov/flats/91022/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,1,3,3e,66.32,2,10598201.00,173700.00,True,flat
+91024,https://zhcom.ru/kirov/flats/91024/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,3,2,2e,47.83,2,9117545.00,207200.00,True,flat
+91026,https://zhcom.ru/kirov/flats/91026/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,5,2,2e,46.63,2,8888797.00,207200.00,True,flat
+91029,https://zhcom.ru/kirov/flats/91029/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,8,3,3e,72.12,3,11943072.00,180000.00,True,flat
+91039,https://zhcom.ru/kirov/flats/91039/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,18,4,4e,87.79,4,13786892.00,170700.00,True,flat
+91043,https://zhcom.ru/kirov/flats/91043/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,22,1,1,32.46,5,6546013.00,219200.00,True,flat
+91057,https://zhcom.ru/kirov/flats/91057/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,33,1,1,35.33,2,6835507.00,210300.00,True,flat
+91058,https://zhcom.ru/kirov/flats/91058/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,34,2,2e,45.14,2,8525862.00,205300.00,True,flat
+91059,https://zhcom.ru/kirov/flats/91059/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,35,4,4e,85.76,2,13420753.00,170100.00,True,flat
+91065,https://zhcom.ru/kirov/flats/91065/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,41,3,3e,69.40,4,9934748.00,155600.00,True,flat
+91067,https://zhcom.ru/kirov/flats/91067/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,43,1,1,37.34,4,6324350.00,184100.00,True,flat
+91068,https://zhcom.ru/kirov/flats/91068/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,44,2,2e,46.12,4,7599284.00,179100.00,True,flat
+91083,https://zhcom.ru/kirov/flats/91083/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,56,3,3e,68.53,2,11272910.00,178800.00,True,flat
+91087,https://zhcom.ru/kirov/flats/91087/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,60,3,3e,75.79,2,11581621.00,166100.00,True,flat
+91088,https://zhcom.ru/kirov/flats/91088/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,61,3,3e,66.86,3,11047411.00,179600.00,True,flat
+91091,https://zhcom.ru/kirov/flats/91091/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,64,2,2e,45.87,3,8549801.00,202600.00,True,flat
+91092,https://zhcom.ru/kirov/flats/91092/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,65,3,3e,75.79,3,11581621.00,166100.00,True,flat
+91096,https://zhcom.ru/kirov/flats/91096/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,69,2,2e,47.98,4,9004886.00,204000.00,True,flat
+91097,https://zhcom.ru/kirov/flats/91097/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,70,3,3e,78.23,4,12048045.00,167400.00,True,flat
+91124,https://zhcom.ru/kirov/flats/91124/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,92,2,2e,44.10,2,7806052.00,192400.00,True,flat
+91133,https://zhcom.ru/kirov/flats/91133/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,101,3,3e,72.49,3,9823554.00,147300.00,True,flat
+91135,https://zhcom.ru/kirov/flats/91135/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,103,3,3e,65.02,4,10510092.00,175700.00,True,flat
+91137,https://zhcom.ru/kirov/flats/91137/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,105,2,2e,41.83,4,7519695.00,195400.00,True,flat
+91139,https://zhcom.ru/kirov/flats/91139/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,107,3,3e,74.07,4,10133072.00,148700.00,True,flat
+91141,https://zhcom.ru/kirov/flats/91141/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,109,3,3e,65.01,5,10586228.00,177000.00,True,flat
+91146,https://zhcom.ru/kirov/flats/91146/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,114,3,3e,84.47,5,13288820.00,171000.00,True,flat
+91148,https://zhcom.ru/kirov/flats/91148/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,116,2,2e,45.98,6,8138827.00,192400.00,True,flat
+91150,https://zhcom.ru/kirov/flats/91150/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,118,4,4e,81.79,6,11791173.00,156700.00,True,flat
+91163,https://zhcom.ru/kirov/flats/91163/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,131,3,3e,74.05,8,10941035.00,160600.00,True,flat
+91216,https://zhcom.ru/kirov/flats/91216/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,135,2,2,57.87,1,10014519.00,188100.00,True,flat
+91217,https://zhcom.ru/kirov/flats/91217/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,136,2,2,56.04,1,9795792.00,190000.00,True,flat
+91218,https://zhcom.ru/kirov/flats/91218/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,137,4,4e,96.43,1,14043679.00,158300.00,True,flat
+91219,https://zhcom.ru/kirov/flats/91219/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,138,3,3e,68.56,1,11195848.00,177500.00,True,flat
+91220,https://zhcom.ru/kirov/flats/91220/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,139,2,2e,45.19,2,8576881.00,206300.00,True,flat
+91221,https://zhcom.ru/kirov/flats/91221/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,140,3,3e,68.83,2,11075297.00,174900.00,True,flat
+91223,https://zhcom.ru/kirov/flats/91223/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,142,2,2,57.86,2,10220390.00,192000.00,True,flat
+91226,https://zhcom.ru/kirov/flats/91226/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,145,3,3e,68.56,2,11567991.00,183400.00,True,flat
+91227,https://zhcom.ru/kirov/flats/91227/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,146,2,2e,45.19,3,9079936.00,218400.00,True,flat
+91229,https://zhcom.ru/kirov/flats/91229/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,148,3,3e,69.39,3,11548438.00,180900.00,True,flat
+91231,https://zhcom.ru/kirov/flats/91231/,ЖК «Зарядное»,zaryadnoe,163,5,2027,4,150,2,2,55.54,3,10413527.00,203800.00,True,flat
+121542,https://zhcom.ru/kirov/flats/121542/,Дом «Булычев»,bulychev,171,28,2024,2,35,3,3e,79.70,9,17517103.00,238900.00,True,flat
+121566,https://zhcom.ru/kirov/flats/121566/,Дом «Булычев»,bulychev,171,28,2024,2,66,3,3e,65.60,1,14894873.00,246800.00,True,flat
+121569,https://zhcom.ru/kirov/flats/121569/,Дом «Булычев»,bulychev,171,28,2024,2,106,3,3e,64.60,11,16706335.00,281100.00,True,flat
+121570,https://zhcom.ru/kirov/flats/121570/,Дом «Булычев»,bulychev,171,28,2024,2,108,3,3,78.40,11,18616236.00,258100.00,True,flat
+121571,https://zhcom.ru/kirov/flats/121571/,Дом «Булычев»,bulychev,171,28,2024,2,110,3,3e,64.20,12,16898210.00,286100.00,True,flat
+121573,https://zhcom.ru/kirov/flats/121573/,Дом «Булычев»,bulychev,171,28,2024,2,114,3,3e,64.40,13,17478160.00,295000.00,True,flat
+124074,https://zhcom.ru/kirov/flats/124074/,ЖК ZNAK,znak_kirov,179,27,2027,3,27,2,2e,48.40,5,9849593.00,221200.00,True,flat
+124084,https://zhcom.ru/kirov/flats/124084/,ЖК ZNAK,znak_kirov,179,27,2027,3,44,4,4e,95.30,2,14019392.00,159900.00,True,flat
+124097,https://zhcom.ru/kirov/flats/124097/,ЖК ZNAK,znak_kirov,179,27,2027,3,72,4,4e,96.80,6,15664950.00,175900.00,True,flat
+124194,https://zhcom.ru/kirov/flats/124194/,ЖК ZNAK,znak_kirov,180,29,2027,3,72,2,2,54.95,8,9721534.00,192300.00,True,flat
+124202,https://zhcom.ru/kirov/flats/124202/,ЖК ZNAK,znak_kirov,180,29,2027,3,85,2,2e,44.67,4,9028879.00,219700.00,True,flat
+124273,https://zhcom.ru/kirov/flats/124273/,ЖК ZNAK,znak_kirov,181,28,2026,4,88,2,2,58.70,2,11816075.00,218800.00,True,flat
+124274,https://zhcom.ru/kirov/flats/124274/,ЖК ZNAK,znak_kirov,181,28,2026,4,92,2,2,58.90,3,12159787.00,224400.00,True,flat
+124275,https://zhcom.ru/kirov/flats/124275/,ЖК ZNAK,znak_kirov,181,28,2026,4,96,2,2,59.10,4,12304383.00,226300.00,True,flat
+124379,https://zhcom.ru/kirov/flats/124379/,ЖК ZNAK,znak_kirov,191,34,2027,3,23,2,2,55.07,5,8616527.00,164700.00,True,flat
+124382,https://zhcom.ru/kirov/flats/124382/,ЖК ZNAK,znak_kirov,191,34,2027,3,26,3,3e,70.71,6,11594318.00,172600.00,True,flat
+124387,https://zhcom.ru/kirov/flats/124387/,ЖК ZNAK,znak_kirov,191,34,2027,3,31,3,3e,67.53,7,10610988.00,165400.00,True,flat
+124391,https://zhcom.ru/kirov/flats/124391/,ЖК ZNAK,znak_kirov,191,34,2027,3,35,2,2,55.07,7,9589614.00,183300.00,True,flat
+124392,https://zhcom.ru/kirov/flats/124392/,ЖК ZNAK,znak_kirov,191,34,2027,3,36,3,3e,63.20,7,12410268.00,206700.00,True,flat
+124414,https://zhcom.ru/kirov/flats/124414/,ЖК ZNAK,znak_kirov,191,34,2027,3,41,3,3e,57.78,2,11549066.00,210400.00,True,flat
+124415,https://zhcom.ru/kirov/flats/124415/,ЖК ZNAK,znak_kirov,191,34,2027,3,42,3,3e,67.96,2,13022155.00,201700.00,True,flat
+124416,https://zhcom.ru/kirov/flats/124416/,ЖК ZNAK,znak_kirov,191,34,2027,3,43,4,4e,85.38,3,14737868.00,181700.00,True,flat
+124420,https://zhcom.ru/kirov/flats/124420/,ЖК ZNAK,znak_kirov,191,34,2027,3,47,3,3e,60.53,3,11816969.00,205500.00,True,flat
+124422,https://zhcom.ru/kirov/flats/124422/,ЖК ZNAK,znak_kirov,191,34,2027,3,49,4,4e,85.38,4,14851424.00,183100.00,True,flat
+124423,https://zhcom.ru/kirov/flats/124423/,ЖК ZNAK,znak_kirov,191,34,2027,3,50,2,2e,43.34,4,8996300.00,218500.00,True,flat
+124429,https://zhcom.ru/kirov/flats/124429/,ЖК ZNAK,znak_kirov,191,34,2027,3,56,2,2e,43.34,5,9037473.00,219500.00,True,flat
+124432,https://zhcom.ru/kirov/flats/124432/,ЖК ZNAK,znak_kirov,191,34,2027,3,59,3,3e,60.53,5,11977979.00,208300.00,True,flat
+124433,https://zhcom.ru/kirov/flats/124433/,ЖК ZNAK,znak_kirov,191,34,2027,3,60,3,3e,69.44,5,13813699.00,209400.00,True,flat
+124436,https://zhcom.ru/kirov/flats/124436/,ЖК ZNAK,znak_kirov,191,34,2027,3,63,0,0,30.81,6,6518317.00,222700.00,True,flat
+124437,https://zhcom.ru/kirov/flats/124437/,ЖК ZNAK,znak_kirov,191,34,2027,3,64,2,2e,43.12,6,9036658.00,220600.00,True,flat
+126505,https://zhcom.ru/kirov/flats/126505/,ЖК ZNAK,znak_kirov,181,28,2026,4,32,3,3e,73.20,6,12512515.00,185800.00,True,flat
+126537,https://zhcom.ru/kirov/flats/126537/,ЖК ZNAK,znak_kirov,181,28,2026,4,78,4,4e,86.20,7,15297741.00,192900.00,True,flat
+126603,https://zhcom.ru/kirov/flats/126603/,ЖК ZNAK,znak_kirov,209,35,2027,3,1,3,3e,60.53,1,11922715.00,214100.00,True,flat
+126605,https://zhcom.ru/kirov/flats/126605/,ЖК ZNAK,znak_kirov,209,35,2027,3,3,2,2,54.90,1,10561222.00,209100.00,True,flat
+126607,https://zhcom.ru/kirov/flats/126607/,ЖК ZNAK,znak_kirov,209,35,2027,3,5,3,3e,63.00,2,12675852.00,218700.00,True,flat
+126609,https://zhcom.ru/kirov/flats/126609/,ЖК ZNAK,znak_kirov,209,35,2027,3,7,2,2,56.23,2,11127467.00,215100.00,True,flat
+126611,https://zhcom.ru/kirov/flats/126611/,ЖК ZNAK,znak_kirov,209,35,2027,3,9,3,3e,63.00,3,12675852.00,218700.00,True,flat
+126614,https://zhcom.ru/kirov/flats/126614/,ЖК ZNAK,znak_kirov,209,35,2027,3,12,2,2e,44.51,4,9160336.00,223700.00,True,flat
+126616,https://zhcom.ru/kirov/flats/126616/,ЖК ZNAK,znak_kirov,209,35,2027,3,14,2,2e,41.12,4,7910336.00,209100.00,True,flat
+126617,https://zhcom.ru/kirov/flats/126617/,ЖК ZNAK,znak_kirov,209,35,2027,3,15,2,2,56.23,4,11179198.00,216100.00,True,flat
+126659,https://zhcom.ru/kirov/flats/126659/,ЖК ZNAK,znak_kirov,209,35,2027,3,24,3,3e,62.18,1,9192939.00,160700.00,True,flat
+126680,https://zhcom.ru/kirov/flats/126680/,ЖК ZNAK,znak_kirov,209,35,2027,3,45,3,3e,64.11,4,12161923.00,206200.00,True,flat
+126689,https://zhcom.ru/kirov/flats/126689/,ЖК ZNAK,znak_kirov,209,35,2027,3,54,2,2,48.91,5,8270485.00,183800.00,True,flat
+126691,https://zhcom.ru/kirov/flats/126691/,ЖК ZNAK,znak_kirov,209,35,2027,3,56,3,3e,67.18,5,10747993.00,173900.00,True,flat
+126692,https://zhcom.ru/kirov/flats/126692/,ЖК ZNAK,znak_kirov,209,35,2027,3,57,3,3e,70.03,5,10688538.00,165900.00,True,flat
+126694,https://zhcom.ru/kirov/flats/126694/,ЖК ZNAK,znak_kirov,209,35,2027,3,59,3,3e,64.11,6,10416079.00,176600.00,True,flat
+126696,https://zhcom.ru/kirov/flats/126696/,ЖК ZNAK,znak_kirov,209,35,2027,3,61,2,2,48.91,6,8310982.00,184700.00,True,flat
+126697,https://zhcom.ru/kirov/flats/126697/,ЖК ZNAK,znak_kirov,209,35,2027,3,62,2,2e,45.11,6,7582269.00,182700.00,True,flat
+126702,https://zhcom.ru/kirov/flats/126702/,ЖК ZNAK,znak_kirov,209,35,2027,3,67,1,1,34.46,7,6204316.00,195700.00,True,flat
+126707,https://zhcom.ru/kirov/flats/126707/,ЖК ZNAK,znak_kirov,209,35,2027,3,72,2,2e,44.36,8,7399070.00,181300.00,True,flat
+126719,https://zhcom.ru/kirov/flats/126719/,ЖК ZNAK,znak_kirov,209,35,2027,3,84,4,4e,88.61,3,12464591.00,152900.00,True,flat
+126722,https://zhcom.ru/kirov/flats/126722/,ЖК ZNAK,znak_kirov,209,35,2027,3,87,4,4e,88.61,4,12684698.00,155600.00,True,flat
+126724,https://zhcom.ru/kirov/flats/126724/,ЖК ZNAK,znak_kirov,209,35,2027,3,89,2,2e,46.75,4,7935345.00,184500.00,True,flat
+126727,https://zhcom.ru/kirov/flats/126727/,ЖК ZNAK,znak_kirov,209,35,2027,3,92,2,2e,46.75,5,9229946.00,214600.00,True,flat
+126729,https://zhcom.ru/kirov/flats/126729/,ЖК ZNAK,znak_kirov,209,35,2027,3,94,3,3e,66.04,6,12625263.00,207800.00,True,flat
+126730,https://zhcom.ru/kirov/flats/126730/,ЖК ZNAK,znak_kirov,209,35,2027,3,95,2,2e,46.75,6,9324568.00,216800.00,True,flat
+126777,https://zhcom.ru/kirov/flats/126777/,ЖК ZNAK,znak_kirov,209,35,2027,3,120,3,3e,67.63,5,10440448.00,167800.00,True,flat
+126780,https://zhcom.ru/kirov/flats/126780/,ЖК ZNAK,znak_kirov,209,35,2027,3,123,4,4e,84.94,5,12612570.00,161400.00,True,flat
+126781,https://zhcom.ru/kirov/flats/126781/,ЖК ZNAK,znak_kirov,209,35,2027,3,124,2,2e,45.93,5,7686293.00,181900.00,True,flat
+126785,https://zhcom.ru/kirov/flats/126785/,ЖК ZNAK,znak_kirov,209,35,2027,3,128,3,3e,67.19,6,10415793.00,168500.00,True,flat
+126788,https://zhcom.ru/kirov/flats/126788/,ЖК ZNAK,znak_kirov,209,35,2027,3,131,3,3e,63.54,7,11416613.00,195300.00,True,flat
+126801,https://zhcom.ru/kirov/flats/126801/,ЖК ZNAK,znak_kirov,209,35,2027,3,144,3,3e,64.33,1,12304270.00,207900.00,True,flat
+126804,https://zhcom.ru/kirov/flats/126804/,ЖК ZNAK,znak_kirov,209,35,2027,3,147,2,2e,41.85,1,8347233.00,216800.00,True,flat
+126806,https://zhcom.ru/kirov/flats/126806/,ЖК ZNAK,znak_kirov,209,35,2027,3,149,3,3e,64.33,2,12582433.00,212600.00,True,flat
+126812,https://zhcom.ru/kirov/flats/126812/,ЖК ZNAK,znak_kirov,209,35,2027,3,155,3,3e,64.33,3,12588351.00,212700.00,True,flat
+126822,https://zhcom.ru/kirov/flats/126822/,ЖК ZNAK,znak_kirov,209,35,2027,3,165,2,2e,46.20,4,9248870.00,217600.00,True,flat
+126829,https://zhcom.ru/kirov/flats/126829/,ЖК ZNAK,znak_kirov,209,35,2027,3,172,1,1,36.50,6,7760338.00,231100.00,True,flat
+126837,https://zhcom.ru/kirov/flats/126837/,ЖК ZNAK,znak_kirov,209,35,2027,3,180,2,2,48.45,7,9632441.00,216100.00,True,flat
+129174,https://zhcom.ru/kirov/flats/129174/,Инноград,innograd,213,1,2027,4,55,2,2,56.54,8,8307082.00,159700.00,True,flat
+129198,https://zhcom.ru/kirov/flats/129198/,Инноград,innograd,213,1,2027,4,98,2,2e,47.42,6,7224531.00,165600.00,True,flat
+129252,https://zhcom.ru/kirov/flats/129252/,Инноград,innograd,213,1,2027,4,241,4,4e,96.12,10,14352253.00,162300.00,True,flat
+181679,https://zhcom.ru/kirov/flats/181679/,Инноград,innograd,213,1,2027,4,46,3,3e,66.83,7,9499216.00,154500.00,True,flat
+181695,https://zhcom.ru/kirov/flats/181695/,Инноград,innograd,213,1,2027,4,62,3,3e,66.83,9,9818930.00,159700.00,True,flat
+181707,https://zhcom.ru/kirov/flats/181707/,Инноград,innograd,213,1,2027,4,69,4,4e,93.77,2,11232145.00,130200.00,True,flat
+181721,https://zhcom.ru/kirov/flats/181721/,Инноград,innograd,213,1,2027,4,83,4,4e,93.77,4,11421936.00,132400.00,True,flat
+181728,https://zhcom.ru/kirov/flats/181728/,Инноград,innograd,213,1,2027,4,90,4,4e,95.69,5,11655807.00,132400.00,True,flat
+181735,https://zhcom.ru/kirov/flats/181735/,Инноград,innograd,213,1,2027,4,97,4,4e,95.69,6,11796663.00,134000.00,True,flat
+181742,https://zhcom.ru/kirov/flats/181742/,Инноград,innograd,213,1,2027,4,104,4,4e,95.69,7,11796663.00,134000.00,True,flat
+181749,https://zhcom.ru/kirov/flats/181749/,Инноград,innograd,213,1,2027,4,111,4,4e,95.69,8,11796663.00,134000.00,True,flat
+181756,https://zhcom.ru/kirov/flats/181756/,Инноград,innograd,213,1,2027,4,118,4,4e,95.69,9,12139998.00,137900.00,True,flat
+181767,https://zhcom.ru/kirov/flats/181767/,Инноград,innograd,213,1,2027,4,127,3,3e,65.44,2,11198092.00,186000.00,True,flat
+181769,https://zhcom.ru/kirov/flats/181769/,Инноград,innograd,213,1,2027,4,129,2,2,56.55,3,10275135.00,197500.00,True,flat
+181773,https://zhcom.ru/kirov/flats/181773/,Инноград,innograd,213,1,2027,4,133,2,2,56.55,4,10405200.00,200000.00,True,flat
+181777,https://zhcom.ru/kirov/flats/181777/,Инноград,innograd,213,1,2027,4,137,2,2,56.55,5,10405200.00,200000.00,True,flat
+181779,https://zhcom.ru/kirov/flats/181779/,Инноград,innograd,213,1,2027,4,139,3,3e,60.72,5,10887581.00,194900.00,True,flat
+181781,https://zhcom.ru/kirov/flats/181781/,Инноград,innograd,213,1,2027,4,141,2,2,56.55,6,10472833.00,201300.00,True,flat
+181785,https://zhcom.ru/kirov/flats/181785/,Инноград,innograd,213,1,2027,4,145,2,2,56.55,7,10472833.00,201300.00,True,flat
+181787,https://zhcom.ru/kirov/flats/181787/,Инноград,innograd,213,1,2027,4,147,3,3e,60.72,7,10943444.00,195900.00,True,flat
+181788,https://zhcom.ru/kirov/flats/181788/,Инноград,innograd,213,1,2027,4,148,2,2e,43.29,7,8562762.00,215000.00,True,flat
+181811,https://zhcom.ru/kirov/flats/181811/,Инноград,innograd,213,1,2027,4,170,2,2e,40.44,5,8039957.00,216100.00,True,flat
+181814,https://zhcom.ru/kirov/flats/181814/,Инноград,innograd,213,1,2027,4,173,4,4e,86.81,6,10973478.00,137400.00,True,flat
+181824,https://zhcom.ru/kirov/flats/181824/,Инноград,innograd,213,1,2027,4,183,3,3e,64.91,7,9710016.00,162600.00,True,flat
+181826,https://zhcom.ru/kirov/flats/181826/,Инноград,innograd,213,1,2027,4,185,4,4e,86.81,8,10973478.00,137400.00,True,flat
+181830,https://zhcom.ru/kirov/flats/181830/,Инноград,innograd,213,1,2027,4,189,3,3e,64.91,8,9853338.00,165000.00,True,flat
+181831,https://zhcom.ru/kirov/flats/181831/,Инноград,innograd,213,1,2027,4,190,3,3e,68.45,8,9723185.00,154400.00,True,flat
+181833,https://zhcom.ru/kirov/flats/181833/,Инноград,innograd,213,1,2027,4,192,2,2e,46.45,9,7559644.00,176900.00,True,flat
+181836,https://zhcom.ru/kirov/flats/181836/,Инноград,innograd,213,1,2027,4,195,3,3e,64.91,9,9853338.00,165000.00,True,flat
+181842,https://zhcom.ru/kirov/flats/181842/,Инноград,innograd,213,1,2027,4,197,3,3e,72.89,2,12197995.00,181900.00,True,flat
+181847,https://zhcom.ru/kirov/flats/181847/,Инноград,innograd,213,1,2027,4,202,3,3e,72.79,3,12181260.00,181900.00,True,flat
+181857,https://zhcom.ru/kirov/flats/181857/,Инноград,innograd,213,1,2027,4,212,3,3e,72.79,5,12341981.00,184300.00,True,flat
+181862,https://zhcom.ru/kirov/flats/181862/,Инноград,innograd,213,1,2027,4,217,3,3e,72.79,6,12348677.00,184400.00,True,flat
+181865,https://zhcom.ru/kirov/flats/181865/,Инноград,innograd,213,1,2027,4,220,2,2e,46.41,6,8902366.00,208500.00,True,flat
+181867,https://zhcom.ru/kirov/flats/181867/,Инноград,innograd,213,1,2027,4,222,3,3e,72.79,7,12462521.00,186100.00,True,flat
+181872,https://zhcom.ru/kirov/flats/181872/,Инноград,innograd,213,1,2027,4,227,3,3e,74.31,8,12722763.00,186100.00,True,flat
+181876,https://zhcom.ru/kirov/flats/181876/,Инноград,innograd,213,1,2027,4,231,4,4e,96.12,8,14157707.00,160100.00,True,flat
+181880,https://zhcom.ru/kirov/flats/181880/,Инноград,innograd,213,1,2027,4,235,2,2e,47.29,9,9071167.00,208500.00,True,flat
+181883,https://zhcom.ru/kirov/flats/181883/,Инноград,innograd,213,1,2027,4,238,2,2,53.10,10,9384469.00,192100.00,True,flat
+181887,https://zhcom.ru/kirov/flats/181887/,Инноград,innograd,213,1,2027,4,242,3,3e,74.31,11,12305736.00,180000.00,True,flat
+181890,https://zhcom.ru/kirov/flats/181890/,Инноград,innograd,213,1,2027,4,245,2,2e,47.29,11,9071167.00,208500.00,True,flat
+637194,https://zhcom.ru/kirov/flats/637194/,Инноград,innograd,214,2,2027,3,8,4,4e,92.74,2,13114177.00,147300.00,True,flat
+637195,https://zhcom.ru/kirov/flats/637195/,Инноград,innograd,214,2,2027,3,16,4,4e,92.74,3,13114177.00,147300.00,True,flat
+642463,https://zhcom.ru/kirov/flats/642463/,Инноград,innograd,214,2,2027,3,18,3,3e,65.01,4,10634595.00,170400.00,True,flat
+642468,https://zhcom.ru/kirov/flats/642468/,Инноград,innograd,214,2,2027,3,23,3,3e,61.19,4,9915717.00,168800.00,True,flat
+642469,https://zhcom.ru/kirov/flats/642469/,Инноград,innograd,214,2,2027,3,24,4,4e,92.74,4,13755196.00,154500.00,True,flat
+642471,https://zhcom.ru/kirov/flats/642471/,Инноград,innograd,214,2,2027,3,26,3,3e,66.52,5,10958238.00,171600.00,True,flat
+642472,https://zhcom.ru/kirov/flats/642472/,Инноград,innograd,214,2,2027,3,27,2,2,53.79,5,9413680.00,182300.00,True,flat
+642475,https://zhcom.ru/kirov/flats/642475/,Инноград,innograd,214,2,2027,3,30,2,2e,45.28,5,8658984.00,199200.00,True,flat
+642476,https://zhcom.ru/kirov/flats/642476/,Инноград,innograd,214,2,2027,3,31,3,3e,61.37,5,11064274.00,187800.00,True,flat
+642477,https://zhcom.ru/kirov/flats/642477/,Инноград,innograd,214,2,2027,3,32,4,4e,95.14,5,14576970.00,159600.00,True,flat
+642479,https://zhcom.ru/kirov/flats/642479/,Инноград,innograd,214,2,2027,3,34,3,3e,66.52,6,11124272.00,174200.00,True,flat
+642480,https://zhcom.ru/kirov/flats/642480/,Инноград,innograd,214,2,2027,3,35,2,2,53.61,6,9515989.00,184900.00,True,flat
+642484,https://zhcom.ru/kirov/flats/642484/,Инноград,innograd,214,2,2027,3,39,3,3e,61.19,6,10303416.00,175400.00,True,flat
+642485,https://zhcom.ru/kirov/flats/642485/,Инноград,innograd,214,2,2027,3,40,4,4e,95.14,6,14668304.00,160600.00,True,flat
+642486,https://zhcom.ru/kirov/flats/642486/,Инноград,innograd,214,2,2027,3,41,2,2e,44.65,7,8731396.00,203700.00,True,flat
+642489,https://zhcom.ru/kirov/flats/642489/,Инноград,innograd,214,2,2027,3,44,2,2e,41.40,7,7849440.00,197500.00,True,flat
+642492,https://zhcom.ru/kirov/flats/642492/,Инноград,innograd,214,2,2027,3,47,3,3e,61.19,7,10550135.00,179600.00,True,flat
+642493,https://zhcom.ru/kirov/flats/642493/,Инноград,innograd,214,2,2027,3,48,4,4e,95.14,7,14987975.00,164100.00,True,flat
+642496,https://zhcom.ru/kirov/flats/642496/,Инноград,innograd,214,2,2027,3,51,2,2,53.61,8,9737291.00,189200.00,True,flat
+642497,https://zhcom.ru/kirov/flats/642497/,Инноград,innograd,214,2,2027,3,52,2,2e,41.40,8,7905081.00,198900.00,True,flat
+642499,https://zhcom.ru/kirov/flats/642499/,Инноград,innograd,214,2,2027,3,54,2,2e,44.10,8,8700048.00,205500.00,True,flat
+6697570,https://zhcom.ru/kirov/flats/6697570/,Инноград,innograd,255,10,2027,4,15,2,2,55.16,4,9033001.00,178000.00,True,flat
+6697576,https://zhcom.ru/kirov/flats/6697576/,Инноград,innograd,255,10,2027,4,21,3,3e,58.50,6,8654256.00,160800.00,True,flat
+6697578,https://zhcom.ru/kirov/flats/6697578/,Инноград,innograd,255,10,2027,4,23,2,2,55.16,6,8352989.00,164600.00,True,flat
+6697579,https://zhcom.ru/kirov/flats/6697579/,Инноград,innograd,255,10,2027,4,24,2,2e,43.25,7,7114452.00,178800.00,True,flat
+6697581,https://zhcom.ru/kirov/flats/6697581/,Инноград,innograd,255,10,2027,4,26,2,2e,39.79,7,6695383.00,182900.00,True,flat
+6697617,https://zhcom.ru/kirov/flats/6697617/,Инноград,innograd,255,10,2027,4,46,3,3e,56.27,5,8350242.00,161300.00,True,flat
+6697618,https://zhcom.ru/kirov/flats/6697618/,Инноград,innograd,255,10,2027,4,47,3,3e,66.93,6,9236340.00,150000.00,True,flat
+6697621,https://zhcom.ru/kirov/flats/6697621/,Инноград,innograd,255,10,2027,4,50,3,3e,56.27,6,8484840.00,163900.00,True,flat
+6697633,https://zhcom.ru/kirov/flats/6697633/,Инноград,innograd,255,10,2027,4,62,3,3e,65.82,2,10251859.00,169300.00,True,flat
+6697641,https://zhcom.ru/kirov/flats/6697641/,Инноград,innograd,255,10,2027,4,70,2,2e,43.56,4,7594250.00,189500.00,True,flat
+6697649,https://zhcom.ru/kirov/flats/6697649/,Инноград,innograd,255,10,2027,4,78,2,2e,42.28,5,7833976.00,201400.00,True,flat
+6697651,https://zhcom.ru/kirov/flats/6697651/,Инноград,innograd,255,10,2027,4,80,3,3e,67.73,5,11209856.00,179900.00,True,flat
+6697652,https://zhcom.ru/kirov/flats/6697652/,Инноград,innograd,255,10,2027,4,81,4,4e,88.43,6,12081306.00,148500.00,True,flat
+6697653,https://zhcom.ru/kirov/flats/6697653/,Инноград,innograd,255,10,2027,4,82,2,2e,44.35,6,7695257.00,188600.00,True,flat
+6697655,https://zhcom.ru/kirov/flats/6697655/,Инноград,innograd,255,10,2027,4,84,2,2e,42.28,6,7876764.00,202500.00,True,flat
+6697657,https://zhcom.ru/kirov/flats/6697657/,Инноград,innograd,255,10,2027,4,86,3,3e,66.57,6,11134231.00,181800.00,True,flat
+6697658,https://zhcom.ru/kirov/flats/6697658/,Инноград,innograd,255,10,2027,4,87,4,4e,88.43,7,12244017.00,150500.00,True,flat
+6697659,https://zhcom.ru/kirov/flats/6697659/,Инноград,innograd,255,10,2027,4,88,2,2e,44.35,7,7809502.00,191400.00,True,flat
+6697662,https://zhcom.ru/kirov/flats/6697662/,Инноград,innograd,255,10,2027,4,91,3,3e,60.42,7,10116724.00,182000.00,True,flat
+6697667,https://zhcom.ru/kirov/flats/6697667/,Инноград,innograd,255,10,2027,4,96,2,2e,42.28,8,7966228.00,204800.00,True,flat
+8125581,https://zhcom.ru/kirov/flats/8125581/,ЖК ZNAK,znak_kirov,256,36,2027,4,4,4,4e,87.45,1,11947419.00,148500.00,True,flat
+8125589,https://zhcom.ru/kirov/flats/8125589/,ЖК ZNAK,znak_kirov,256,36,2027,4,12,0,0,30.68,3,5997940.00,212500.00,True,flat
+8125598,https://zhcom.ru/kirov/flats/8125598/,ЖК ZNAK,znak_kirov,256,36,2027,4,21,2,2e,44.56,5,8018661.00,195600.00,True,flat
+8125599,https://zhcom.ru/kirov/flats/8125599/,ЖК ZNAK,znak_kirov,256,36,2027,4,22,0,0,31.98,5,5825476.00,198000.00,True,flat
+8125607,https://zhcom.ru/kirov/flats/8125607/,ЖК ZNAK,znak_kirov,256,36,2027,4,30,3,3e,58.49,7,9745135.00,181100.00,True,flat
+8125615,https://zhcom.ru/kirov/flats/8125615/,ЖК ZNAK,znak_kirov,256,36,2027,4,38,3,3e,60.73,8,11509549.00,206000.00,True,flat
+8125617,https://zhcom.ru/kirov/flats/8125617/,ЖК ZNAK,znak_kirov,256,36,2027,4,40,3,3e,62.18,1,11406796.00,199400.00,True,flat
+8125618,https://zhcom.ru/kirov/flats/8125618/,ЖК ZNAK,znak_kirov,256,36,2027,4,41,1,1,33.52,1,6818370.00,221100.00,True,flat
+8125619,https://zhcom.ru/kirov/flats/8125619/,ЖК ZNAK,znak_kirov,256,36,2027,4,42,1,1,32.50,1,7032480.00,235200.00,True,flat
+8125631,https://zhcom.ru/kirov/flats/8125631/,ЖК ZNAK,znak_kirov,256,36,2027,4,54,3,3e,62.18,3,11755750.00,205500.00,True,flat
+8125637,https://zhcom.ru/kirov/flats/8125637/,ЖК ZNAK,znak_kirov,256,36,2027,4,60,2,2e,44.22,4,8856558.00,217700.00,True,flat
+8125638,https://zhcom.ru/kirov/flats/8125638/,ЖК ZNAK,znak_kirov,256,36,2027,4,61,3,3e,64.11,4,11023586.00,186900.00,True,flat
+8125639,https://zhcom.ru/kirov/flats/8125639/,ЖК ZNAK,znak_kirov,256,36,2027,4,62,1,1,34.41,4,7334973.00,231700.00,True,flat
+8125641,https://zhcom.ru/kirov/flats/8125641/,ЖК ZNAK,znak_kirov,256,36,2027,4,64,2,2e,41.05,4,8338732.00,220800.00,True,flat
+8125642,https://zhcom.ru/kirov/flats/8125642/,ЖК ZNAK,znak_kirov,256,36,2027,4,65,3,3e,74.25,4,11653686.00,170600.00,True,flat
+8125643,https://zhcom.ru/kirov/flats/8125643/,ЖК ZNAK,znak_kirov,256,36,2027,4,66,3,3e,70.09,4,11735869.00,182000.00,True,flat
+8125646,https://zhcom.ru/kirov/flats/8125646/,ЖК ZNAK,znak_kirov,256,36,2027,4,69,1,1,34.41,5,7135532.00,225400.00,True,flat
+8125647,https://zhcom.ru/kirov/flats/8125647/,ЖК ZNAK,znak_kirov,256,36,2027,4,70,2,2,48.59,5,9235598.00,206600.00,True,flat
+8125654,https://zhcom.ru/kirov/flats/8125654/,ЖК ZNAK,znak_kirov,256,36,2027,4,77,2,2,48.59,6,9588750.00,214500.00,True,flat
+8125674,https://zhcom.ru/kirov/flats/8125674/,ЖК ZNAK,znak_kirov,256,36,2027,4,97,4,4e,86.00,2,13853912.00,175100.00,True,flat
+8125676,https://zhcom.ru/kirov/flats/8125676/,ЖК ZNAK,znak_kirov,256,36,2027,4,99,2,2e,44.95,2,8423809.00,203700.00,True,flat
+8125677,https://zhcom.ru/kirov/flats/8125677/,ЖК ZNAK,znak_kirov,256,36,2027,4,100,4,4e,88.61,3,14274362.00,175100.00,True,flat
+8125678,https://zhcom.ru/kirov/flats/8125678/,ЖК ZNAK,znak_kirov,256,36,2027,4,101,3,3e,66.04,3,12236419.00,201400.00,True,flat
+8125679,https://zhcom.ru/kirov/flats/8125679/,ЖК ZNAK,znak_kirov,256,36,2027,4,102,2,2e,46.75,3,8997692.00,209200.00,True,flat
+8125691,https://zhcom.ru/kirov/flats/8125691/,ЖК ZNAK,znak_kirov,256,36,2027,4,114,2,2e,46.75,7,9401986.00,218600.00,True,flat
+8125693,https://zhcom.ru/kirov/flats/8125693/,ЖК ZNAK,znak_kirov,256,36,2027,4,116,3,3e,66.27,1,11602286.00,190300.00,True,flat
+8125695,https://zhcom.ru/kirov/flats/8125695/,ЖК ZNAK,znak_kirov,256,36,2027,4,118,2,2,54.89,1,11044087.00,218700.00,True,flat
+8125696,https://zhcom.ru/kirov/flats/8125696/,ЖК ZNAK,znak_kirov,256,36,2027,4,119,3,3e,65.13,1,12091775.00,201800.00,True,flat
+8125698,https://zhcom.ru/kirov/flats/8125698/,ЖК ZNAK,znak_kirov,256,36,2027,4,121,3,3e,66.27,2,11968096.00,196300.00,True,flat
+8125700,https://zhcom.ru/kirov/flats/8125700/,ЖК ZNAK,znak_kirov,256,36,2027,4,123,3,3e,63.62,2,11442693.00,195500.00,True,flat
+8125701,https://zhcom.ru/kirov/flats/8125701/,ЖК ZNAK,znak_kirov,256,36,2027,4,124,4,4e,82.66,2,13369097.00,175800.00,True,flat
+8125702,https://zhcom.ru/kirov/flats/8125702/,ЖК ZNAK,znak_kirov,256,36,2027,4,125,2,2e,44.58,2,8875343.00,216400.00,True,flat
+8125709,https://zhcom.ru/kirov/flats/8125709/,ЖК ZNAK,znak_kirov,256,36,2027,4,132,3,3e,57.86,4,11093382.00,208400.00,True,flat
+8125710,https://zhcom.ru/kirov/flats/8125710/,ЖК ZNAK,znak_kirov,256,36,2027,4,133,3,3e,67.65,4,12310676.00,197800.00,True,flat
+8125713,https://zhcom.ru/kirov/flats/8125713/,ЖК ZNAK,znak_kirov,256,36,2027,4,136,4,4e,84.95,4,13848888.00,177200.00,True,flat
+8125718,https://zhcom.ru/kirov/flats/8125718/,ЖК ZNAK,znak_kirov,256,36,2027,4,141,3,3e,67.22,5,12547822.00,202900.00,True,flat
+8125722,https://zhcom.ru/kirov/flats/8125722/,ЖК ZNAK,znak_kirov,256,36,2027,4,145,3,3e,67.65,6,12254662.00,196900.00,True,flat
+8125723,https://zhcom.ru/kirov/flats/8125723/,ЖК ZNAK,znak_kirov,256,36,2027,4,146,2,2e,38.12,6,8160882.00,232700.00,True,flat
+8125733,https://zhcom.ru/kirov/flats/8125733/,ЖК ZNAK,znak_kirov,256,36,2027,4,156,3,3e,57.86,8,11503262.00,216100.00,True,flat
+8125744,https://zhcom.ru/kirov/flats/8125744/,ЖК ZNAK,znak_kirov,256,36,2027,4,167,3,3e,65.31,1,9853972.00,164000.00,True,flat
+8125760,https://zhcom.ru/kirov/flats/8125760/,ЖК ZNAK,znak_kirov,256,36,2027,4,183,0,0,33.37,3,5903686.00,192300.00,True,flat
+8125767,https://zhcom.ru/kirov/flats/8125767/,ЖК ZNAK,znak_kirov,256,36,2027,4,190,3,3e,68.22,4,10161232.00,161900.00,True,flat
+8125771,https://zhcom.ru/kirov/flats/8125771/,ЖК ZNAK,znak_kirov,256,36,2027,4,194,1,1,33.71,5,6001054.00,193500.00,True,flat
+8125772,https://zhcom.ru/kirov/flats/8125772/,ЖК ZNAK,znak_kirov,256,36,2027,4,195,4,4e,80.83,5,11132230.00,149700.00,True,flat
+8125778,https://zhcom.ru/kirov/flats/8125778/,ЖК ZNAK,znak_kirov,256,36,2027,4,201,1,1,35.23,6,6122551.00,188900.00,True,flat
+8125779,https://zhcom.ru/kirov/flats/8125779/,ЖК ZNAK,znak_kirov,256,36,2027,4,202,1,1,33.71,6,6090992.00,196400.00,True,flat
+8125780,https://zhcom.ru/kirov/flats/8125780/,ЖК ZNAK,znak_kirov,256,36,2027,4,203,4,4e,80.83,6,11325576.00,152300.00,True,flat
+8125781,https://zhcom.ru/kirov/flats/8125781/,ЖК ZNAK,znak_kirov,256,36,2027,4,204,2,2e,41.86,6,7347936.00,190800.00,True,flat
+8125782,https://zhcom.ru/kirov/flats/8125782/,ЖК ZNAK,znak_kirov,256,36,2027,4,205,3,3e,65.29,6,9676761.00,161100.00,True,flat
+8125793,https://zhcom.ru/kirov/flats/8125793/,ЖК ZNAK,znak_kirov,256,36,2027,4,216,2,2e,38.61,7,8223157.00,231500.00,True,flat
+8670974,https://zhcom.ru/kirov/flats/8670974/,ЖК ZNAK,znak_kirov,260,37,2027,4,1,3,3e,66.00,2,10815552.00,170700.00,True,flat
+8670976,https://zhcom.ru/kirov/flats/8670976/,ЖК ZNAK,znak_kirov,260,37,2027,4,3,1,1,41.34,2,8032527.00,202400.00,True,flat
+8670978,https://zhcom.ru/kirov/flats/8670978/,ЖК ZNAK,znak_kirov,260,37,2027,4,5,2,2,54.00,2,9937728.00,191700.00,True,flat
+8670979,https://zhcom.ru/kirov/flats/8670979/,ЖК ZNAK,znak_kirov,260,37,2027,4,6,3,3e,60.62,2,10562428.00,181500.00,True,flat
+8670980,https://zhcom.ru/kirov/flats/8670980/,ЖК ZNAK,znak_kirov,260,37,2027,4,7,3,3e,67.53,3,11079241.00,170900.00,True,flat
+8670984,https://zhcom.ru/kirov/flats/8670984/,ЖК ZNAK,znak_kirov,260,37,2027,4,11,2,2,55.07,3,10404264.00,196800.00,True,flat
+8670988,https://zhcom.ru/kirov/flats/8670988/,ЖК ZNAK,znak_kirov,260,37,2027,4,15,1,1,43.40,4,8499456.00,204000.00,True,flat
+8670991,https://zhcom.ru/kirov/flats/8670991/,ЖК ZNAK,znak_kirov,260,37,2027,4,18,3,3e,63.20,4,11394201.00,187800.00,True,flat
+8670993,https://zhcom.ru/kirov/flats/8670993/,ЖК ZNAK,znak_kirov,260,37,2027,4,20,3,3e,70.71,5,11899644.00,175300.00,True,flat
+8671007,https://zhcom.ru/kirov/flats/8671007/,ЖК ZNAK,znak_kirov,260,37,2027,4,34,1,1,33.19,7,7261440.00,227900.00,True,flat
+8671033,https://zhcom.ru/kirov/flats/8671033/,ЖК ZNAK,znak_kirov,260,37,2027,4,42,3,3e,67.96,2,10549566.00,161700.00,True,flat
+8671034,https://zhcom.ru/kirov/flats/8671034/,ЖК ZNAK,znak_kirov,260,37,2027,4,43,4,4e,85.38,3,12466846.00,152100.00,True,flat
+8671039,https://zhcom.ru/kirov/flats/8671039/,ЖК ZNAK,znak_kirov,260,37,2027,4,48,3,3e,69.44,3,10779310.00,161700.00,True,flat
+8671041,https://zhcom.ru/kirov/flats/8671041/,ЖК ZNAK,znak_kirov,260,37,2027,4,50,2,2e,43.34,4,7622292.00,183200.00,True,flat
+8671043,https://zhcom.ru/kirov/flats/8671043/,ЖК ZNAK,znak_kirov,260,37,2027,4,52,2,2e,43.12,4,7769879.00,187700.00,True,flat
+8671044,https://zhcom.ru/kirov/flats/8671044/,ЖК ZNAK,znak_kirov,260,37,2027,4,53,3,3e,60.53,4,8971998.00,154400.00,True,flat
+8671045,https://zhcom.ru/kirov/flats/8671045/,ЖК ZNAK,znak_kirov,260,37,2027,4,54,3,3e,69.44,4,10865971.00,163000.00,True,flat
+8671046,https://zhcom.ru/kirov/flats/8671046/,ЖК ZNAK,znak_kirov,260,37,2027,4,55,4,4e,85.38,5,12679954.00,154700.00,True,flat
+8671049,https://zhcom.ru/kirov/flats/8671049/,ЖК ZNAK,znak_kirov,260,37,2027,4,58,2,2e,43.12,5,7827832.00,189100.00,True,flat
+8671050,https://zhcom.ru/kirov/flats/8671050/,ЖК ZNAK,znak_kirov,260,37,2027,4,59,3,3e,60.53,5,9303218.00,160100.00,True,flat
+8671054,https://zhcom.ru/kirov/flats/8671054/,ЖК ZNAK,znak_kirov,260,37,2027,4,63,0,0,30.81,6,6087070.00,205800.00,True,flat
+8671057,https://zhcom.ru/kirov/flats/8671057/,ЖК ZNAK,znak_kirov,260,37,2027,4,66,3,3e,69.44,6,11112622.00,166700.00,True,flat
+8774190,https://zhcom.ru/kirov/flats/8774190/,Инноград,innograd,261,11,2028,3,1,3,3e,72.13,1,11436572.00,166900.00,True,flat
+8774193,https://zhcom.ru/kirov/flats/8774193/,Инноград,innograd,261,11,2028,3,4,3,3e,67.74,1,11042974.00,171600.00,True,flat
+8774197,https://zhcom.ru/kirov/flats/8774197/,Инноград,innograd,261,11,2028,3,6,3,3e,67.04,2,10744165.00,168700.00,True,flat
+8774198,https://zhcom.ru/kirov/flats/8774198/,Инноград,innograd,261,11,2028,3,7,3,3e,69.79,2,11184894.00,168700.00,True,flat
+8774200,https://zhcom.ru/kirov/flats/8774200/,Инноград,innograd,261,11,2028,3,9,2,2e,41.35,2,7263334.00,184900.00,True,flat
+8774203,https://zhcom.ru/kirov/flats/8774203/,Инноград,innograd,261,11,2028,3,12,3,3e,68.72,3,11202734.00,171600.00,True,flat
+8774207,https://zhcom.ru/kirov/flats/8774207/,Инноград,innograd,261,11,2028,3,16,2,2e,42.26,3,7423180.00,184900.00,True,flat
+8774208,https://zhcom.ru/kirov/flats/8774208/,Инноград,innograd,261,11,2028,3,17,2,2,52.77,3,9028683.00,180100.00,True,flat
+8774210,https://zhcom.ru/kirov/flats/8774210/,Инноград,innograd,261,11,2028,3,19,3,3e,67.47,4,11172019.00,174300.00,True,flat
+8774211,https://zhcom.ru/kirov/flats/8774211/,Инноград,innograd,261,11,2028,3,20,3,3e,71.10,4,11138170.00,164900.00,True,flat
+8774214,https://zhcom.ru/kirov/flats/8774214/,Инноград,innograd,261,11,2028,3,23,2,2e,43.18,4,7982686.00,194600.00,True,flat
+8774217,https://zhcom.ru/kirov/flats/8774217/,Инноград,innograd,261,11,2028,3,26,3,3e,68.42,5,11725819.00,180400.00,True,flat
+8774218,https://zhcom.ru/kirov/flats/8774218/,Инноград,innograd,261,11,2028,3,27,3,3e,71.20,5,11532620.00,170500.00,True,flat
+8774220,https://zhcom.ru/kirov/flats/8774220/,Инноград,innograd,261,11,2028,3,29,2,2e,36.88,5,7883100.00,225000.00,True,flat
+8774224,https://zhcom.ru/kirov/flats/8774224/,Инноград,innograd,261,11,2028,3,33,3,3e,59.46,6,10207200.00,180700.00,True,flat
+8774226,https://zhcom.ru/kirov/flats/8774226/,Инноград,innograd,261,11,2028,3,35,2,2e,36.88,6,6965156.00,198800.00,True,flat
+8774229,https://zhcom.ru/kirov/flats/8774229/,Инноград,innograd,261,11,2028,3,38,4,4e,80.83,7,13384235.00,174300.00,True,flat
+8774230,https://zhcom.ru/kirov/flats/8774230/,Инноград,innograd,261,11,2028,3,39,3,3e,65.76,7,11850938.00,189700.00,True,flat
+8774231,https://zhcom.ru/kirov/flats/8774231/,Инноград,innograd,261,11,2028,3,40,4,4e,89.88,7,15822025.00,185300.00,True,flat
+8774252,https://zhcom.ru/kirov/flats/8774252/,Инноград,innograd,261,11,2028,3,44,4,4e,87.24,1,11180242.00,134900.00,True,flat
+8774253,https://zhcom.ru/kirov/flats/8774253/,Инноград,innograd,261,11,2028,3,45,2,2e,38.99,1,6256140.00,168900.00,True,flat
+8774257,https://zhcom.ru/kirov/flats/8774257/,Инноград,innograd,261,11,2028,3,47,4,4e,87.24,2,11611207.00,140100.00,True,flat
+8774261,https://zhcom.ru/kirov/flats/8774261/,Инноград,innograd,261,11,2028,3,51,3,3e,63.77,2,8978178.00,148200.00,True,flat
+8774262,https://zhcom.ru/kirov/flats/8774262/,Инноград,innograd,261,11,2028,3,52,3,3e,72.30,2,9966193.00,145100.00,True,flat
+8774264,https://zhcom.ru/kirov/flats/8774264/,Инноград,innograd,261,11,2028,3,54,2,2e,38.99,3,6493199.00,175300.00,True,flat
+8774268,https://zhcom.ru/kirov/flats/8774268/,Инноград,innograd,261,11,2028,3,58,3,3e,72.30,3,9966193.00,145100.00,True,flat
+8774273,https://zhcom.ru/kirov/flats/8774273/,Инноград,innograd,261,11,2028,3,63,3,3e,63.77,4,9044817.00,149300.00,True,flat
+8774285,https://zhcom.ru/kirov/flats/8774285/,Инноград,innograd,261,11,2028,3,75,3,3e,65.58,6,9525822.00,152900.00,True,flat
+8774286,https://zhcom.ru/kirov/flats/8774286/,Инноград,innograd,261,11,2028,3,76,3,3e,72.90,6,10090453.00,145700.00,True,flat
+8774287,https://zhcom.ru/kirov/flats/8774287/,Инноград,innograd,261,11,2028,3,77,4,4e,89.16,7,12137796.00,143300.00,True,flat
+8774288,https://zhcom.ru/kirov/flats/8774288/,Инноград,innograd,261,11,2028,3,78,2,2e,39.89,7,8204375.00,216500.00,True,flat
+8774290,https://zhcom.ru/kirov/flats/8774290/,Инноград,innograd,261,11,2028,3,80,2,2e,38.79,7,6776806.00,183900.00,True,flat
+8774297,https://zhcom.ru/kirov/flats/8774297/,Инноград,innograd,261,11,2028,3,87,3,3e,65.58,8,9743876.00,156400.00,True,flat
+8774298,https://zhcom.ru/kirov/flats/8774298/,Инноград,innograd,261,11,2028,3,88,3,3e,78.34,8,11379276.00,152900.00,True,flat
+8774301,https://zhcom.ru/kirov/flats/8774301/,Инноград,innograd,261,11,2028,3,91,2,2e,36.93,9,6553597.00,186800.00,True,flat
+8774307,https://zhcom.ru/kirov/flats/8774307/,Инноград,innograd,261,11,2028,3,95,2,2,54.14,2,7951541.00,154600.00,True,flat
+8774310,https://zhcom.ru/kirov/flats/8774310/,Инноград,innograd,261,11,2028,3,98,3,3e,58.61,2,8557939.00,153700.00,True,flat
+8774322,https://zhcom.ru/kirov/flats/8774322/,Инноград,innograd,261,11,2028,3,110,3,3e,60.16,5,8921427.00,156100.00,True,flat
+8774326,https://zhcom.ru/kirov/flats/8774326/,Инноград,innograd,261,11,2028,3,114,3,3e,60.16,6,8978579.00,157100.00,True,flat
+8774334,https://zhcom.ru/kirov/flats/8774334/,Инноград,innograd,261,11,2028,3,119,2,2,54.83,2,8506052.00,163300.00,True,flat
+8774336,https://zhcom.ru/kirov/flats/8774336/,Инноград,innograd,261,11,2028,3,121,3,3e,64.16,2,9813272.00,161000.00,True,flat
+8774337,https://zhcom.ru/kirov/flats/8774337/,Инноград,innograd,261,11,2028,3,122,2,2e,46.99,2,8093322.00,181300.00,True,flat
+8774344,https://zhcom.ru/kirov/flats/8774344/,Инноград,innograd,261,11,2028,3,129,3,3e,58.46,4,9757850.00,175700.00,True,flat
+8774345,https://zhcom.ru/kirov/flats/8774345/,Инноград,innograd,261,11,2028,3,130,2,2e,42.08,4,8654804.00,216500.00,True,flat
+8774346,https://zhcom.ru/kirov/flats/8774346/,Инноград,innograd,261,11,2028,3,131,2,2,56.52,5,8666211.00,161400.00,True,flat
+8774352,https://zhcom.ru/kirov/flats/8774352/,Инноград,innograd,261,11,2028,3,137,3,3e,58.46,6,8724862.00,157100.00,True,flat
+8774357,https://zhcom.ru/kirov/flats/8774357/,Инноград,innograd,261,11,2028,3,142,2,2e,42.08,7,8782727.00,219700.00,True,flat
+8774358,https://zhcom.ru/kirov/flats/8774358/,Инноград,innograd,261,11,2028,3,143,2,2,62.16,8,10162849.00,172100.00,True,flat
+8774359,https://zhcom.ru/kirov/flats/8774359/,Инноград,innograd,261,11,2028,3,144,2,2e,37.01,8,6497475.00,184800.00,True,flat
+8774368,https://zhcom.ru/kirov/flats/8774368/,Инноград,innograd,261,11,2028,3,147,2,2,54.14,2,7951541.00,154600.00,True,flat
+8774372,https://zhcom.ru/kirov/flats/8774372/,Инноград,innograd,261,11,2028,3,151,2,2,55.57,3,8515268.00,161300.00,True,flat
+8774375,https://zhcom.ru/kirov/flats/8774375/,Инноград,innograd,261,11,2028,3,154,3,3e,60.16,3,8532793.00,149300.00,True,flat
+8774383,https://zhcom.ru/kirov/flats/8774383/,Инноград,innograd,261,11,2028,3,162,3,3e,60.16,5,8669958.00,151700.00,True,flat
+8774384,https://zhcom.ru/kirov/flats/8774384/,Инноград,innograd,261,11,2028,3,163,2,2,55.57,6,8800343.00,166700.00,True,flat
+8774394,https://zhcom.ru/kirov/flats/8774394/,Инноград,innograd,261,11,2028,3,171,3,3e,58.61,2,9298476.00,167000.00,True,flat
+8774395,https://zhcom.ru/kirov/flats/8774395/,Инноград,innograd,261,11,2028,3,172,2,2e,34.56,2,6435072.00,196000.00,True,flat
+8774396,https://zhcom.ru/kirov/flats/8774396/,Инноград,innograd,261,11,2028,3,173,2,2e,36.02,2,6566626.00,191900.00,True,flat
+8774397,https://zhcom.ru/kirov/flats/8774397/,Инноград,innograd,261,11,2028,3,174,2,2,54.14,2,8882479.00,172700.00,True,flat
+8774398,https://zhcom.ru/kirov/flats/8774398/,Инноград,innograd,261,11,2028,3,175,3,3e,60.16,3,9795852.00,171400.00,True,flat
+8774401,https://zhcom.ru/kirov/flats/8774401/,Инноград,innograd,261,11,2028,3,178,2,2,55.57,3,9476074.00,179500.00,True,flat
+8774409,https://zhcom.ru/kirov/flats/8774409/,Инноград,innograd,261,11,2028,3,186,2,2,55.57,5,9370491.00,177500.00,True,flat
+8774415,https://zhcom.ru/kirov/flats/8774415/,Инноград,innograd,261,11,2028,3,192,2,2e,36.32,7,7083671.00,205300.00,True,flat
+8774416,https://zhcom.ru/kirov/flats/8774416/,Инноград,innograd,261,11,2028,3,193,2,2e,37.85,7,7784798.00,216500.00,True,flat
+8774417,https://zhcom.ru/kirov/flats/8774417/,Инноград,innograd,261,11,2028,3,194,2,2,55.57,7,9655565.00,182900.00,True,flat
+8774459,https://zhcom.ru/kirov/flats/8774459/,Инноград,innograd,261,11,2028,3,195,3,3e,71.36,2,11470406.00,169200.00,True,flat
+8774461,https://zhcom.ru/kirov/flats/8774461/,Инноград,innograd,261,11,2028,3,197,4,4e,87.24,2,13003558.00,156900.00,True,flat
+8774465,https://zhcom.ru/kirov/flats/8774465/,Инноград,innograd,261,11,2028,3,201,3,3e,71.36,3,11775470.00,173700.00,True,flat
+8774467,https://zhcom.ru/kirov/flats/8774467/,Инноград,innograd,261,11,2028,3,203,4,4e,87.20,3,13337240.00,161000.00,True,flat
+8774471,https://zhcom.ru/kirov/flats/8774471/,Инноград,innograd,261,11,2028,3,207,3,3e,71.36,4,11551756.00,170400.00,True,flat
+8774478,https://zhcom.ru/kirov/flats/8774478/,Инноград,innograd,261,11,2028,3,214,3,3e,58.24,5,8952070.00,161800.00,True,flat
+8774481,https://zhcom.ru/kirov/flats/8774481/,Инноград,innograd,261,11,2028,3,217,3,3e,71.33,5,11065779.00,163300.00,True,flat
+8774483,https://zhcom.ru/kirov/flats/8774483/,Инноград,innograd,261,11,2028,3,219,3,3e,73.52,6,12159840.00,174100.00,True,flat
+8774485,https://zhcom.ru/kirov/flats/8774485/,Инноград,innograd,261,11,2028,3,221,4,4e,89.14,6,13693241.00,161700.00,True,flat
+8774487,https://zhcom.ru/kirov/flats/8774487/,Инноград,innograd,261,11,2028,3,223,3,3e,69.32,6,11531035.00,175100.00,True,flat
+8924808,https://zhcom.ru/kirov/flats/8924808/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,1,3,3e,63.83,1,9988884.00,170100.00,True,flat
+8924809,https://zhcom.ru/kirov/flats/8924809/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,2,3,3e,84.89,1,13690719.00,175300.00,True,flat
+8924811,https://zhcom.ru/kirov/flats/8924811/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,4,3,3e,69.09,1,10729400.00,168800.00,True,flat
+8924812,https://zhcom.ru/kirov/flats/8924812/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,5,2,2e,39.91,1,7376485.00,200900.00,True,flat
+8924816,https://zhcom.ru/kirov/flats/8924816/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,9,3,3e,57.56,2,8801154.00,166200.00,True,flat
+8924822,https://zhcom.ru/kirov/flats/8924822/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,15,4,4e,85.26,2,13507230.00,172200.00,True,flat
+8924823,https://zhcom.ru/kirov/flats/8924823/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,16,3,3e,72.15,2,11178055.00,168400.00,True,flat
+8924826,https://zhcom.ru/kirov/flats/8924826/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,19,4,4e,94.22,3,14224581.00,164100.00,True,flat
+8924837,https://zhcom.ru/kirov/flats/8924837/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,30,2,2e,42.25,4,7517458.00,193400.00,True,flat
+8924840,https://zhcom.ru/kirov/flats/8924840/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,33,4,4e,83.77,4,12939784.00,167900.00,True,flat
+8924841,https://zhcom.ru/kirov/flats/8924841/,ЖК «Зарядное»,zaryadnoe,263,6,2027,4,34,3,3e,70.38,4,11506003.00,177700.00,True,flat
+9175504,https://zhcom.ru/kirov/flats/9175504/,ЖК ZNAK,znak_kirov,265,38,2029,2,2,2,2e,42.71,1,9063062.00,212200.00,True,flat
+9175505,https://zhcom.ru/kirov/flats/9175505/,ЖК ZNAK,znak_kirov,265,38,2029,2,3,2,2e,46.29,1,9720900.00,210000.00,True,flat
+9175506,https://zhcom.ru/kirov/flats/9175506/,ЖК ZNAK,znak_kirov,265,38,2029,2,4,4,4e,87.45,1,13834590.00,158200.00,True,flat
+9175508,https://zhcom.ru/kirov/flats/9175508/,ЖК ZNAK,znak_kirov,265,38,2029,2,6,2,2e,42.71,2,9122856.00,213600.00,True,flat
+9175511,https://zhcom.ru/kirov/flats/9175511/,ЖК ZNAK,znak_kirov,265,38,2029,2,9,4,4e,85.16,2,13361604.00,156900.00,True,flat
+9175512,https://zhcom.ru/kirov/flats/9175512/,ЖК ZNAK,znak_kirov,265,38,2029,2,10,3,3e,57.23,3,10026696.00,175200.00,True,flat
+9175516,https://zhcom.ru/kirov/flats/9175516/,ЖК ZNAK,znak_kirov,265,38,2029,2,14,4,4e,85.16,3,13361604.00,156900.00,True,flat
+9175517,https://zhcom.ru/kirov/flats/9175517/,ЖК ZNAK,znak_kirov,265,38,2029,2,15,3,3e,58.49,4,10282542.00,175800.00,True,flat
+9175520,https://zhcom.ru/kirov/flats/9175520/,ЖК ZNAK,znak_kirov,265,38,2029,2,18,3,3e,60.73,4,10384830.00,171000.00,True,flat
+9175580,https://zhcom.ru/kirov/flats/9175580/,ЖК ZNAK,znak_kirov,265,38,2029,2,40,3,3e,62.18,1,9376744.00,150800.00,True,flat
+9175582,https://zhcom.ru/kirov/flats/9175582/,ЖК ZNAK,znak_kirov,265,38,2029,2,42,1,1,32.50,1,6129500.00,188600.00,True,flat
+9175583,https://zhcom.ru/kirov/flats/9175583/,ЖК ZNAK,znak_kirov,265,38,2029,2,43,2,2e,40.30,1,7427290.00,184300.00,True,flat
+9175584,https://zhcom.ru/kirov/flats/9175584/,ЖК ZNAK,znak_kirov,265,38,2029,2,44,3,3e,71.87,1,10068987.00,140100.00,True,flat
+9175585,https://zhcom.ru/kirov/flats/9175585/,ЖК ZNAK,znak_kirov,265,38,2029,2,45,3,3e,68.49,1,10163916.00,148400.00,True,flat
+9175586,https://zhcom.ru/kirov/flats/9175586/,ЖК ZNAK,znak_kirov,265,38,2029,2,46,2,2e,42.34,2,7743986.00,182900.00,True,flat
+9175587,https://zhcom.ru/kirov/flats/9175587/,ЖК ZNAK,znak_kirov,265,38,2029,2,47,3,3e,62.18,2,9724952.00,156400.00,True,flat
+9175588,https://zhcom.ru/kirov/flats/9175588/,ЖК ZNAK,znak_kirov,265,38,2029,2,48,1,1,33.52,2,6268240.00,187000.00,True,flat
+9175591,https://zhcom.ru/kirov/flats/9175591/,ЖК ZNAK,znak_kirov,265,38,2029,2,51,3,3e,71.87,2,10155231.00,141300.00,True,flat
+9175592,https://zhcom.ru/kirov/flats/9175592/,ЖК ZNAK,znak_kirov,265,38,2029,2,52,3,3e,68.49,2,10246104.00,149600.00,True,flat
+9175602,https://zhcom.ru/kirov/flats/9175602/,ЖК ZNAK,znak_kirov,265,38,2029,2,62,1,1,34.41,4,6489726.00,188600.00,True,flat
+9175603,https://zhcom.ru/kirov/flats/9175603/,ЖК ZNAK,znak_kirov,265,38,2029,2,63,2,2,48.59,4,8605289.00,177100.00,True,flat
+9175605,https://zhcom.ru/kirov/flats/9175605/,ЖК ZNAK,znak_kirov,265,38,2029,2,65,3,3e,74.25,4,10580625.00,142500.00,True,flat
+9175606,https://zhcom.ru/kirov/flats/9175606/,ЖК ZNAK,znak_kirov,265,38,2029,2,66,3,3e,70.09,4,10569572.00,150800.00,True,flat
+9175608,https://zhcom.ru/kirov/flats/9175608/,ЖК ZNAK,znak_kirov,265,38,2029,2,68,3,3e,64.11,5,10187079.00,158900.00,True,flat
+9175618,https://zhcom.ru/kirov/flats/9175618/,ЖК ZNAK,znak_kirov,265,38,2029,2,78,2,2e,41.05,6,7881600.00,192000.00,True,flat
+9175635,https://zhcom.ru/kirov/flats/9175635/,ЖК ZNAK,znak_kirov,265,38,2029,2,95,4,4e,86.00,1,13493400.00,156900.00,True,flat
+9175636,https://zhcom.ru/kirov/flats/9175636/,ЖК ZNAK,znak_kirov,265,38,2029,2,96,2,2,48.95,1,9496300.00,194000.00,True,flat
+9175637,https://zhcom.ru/kirov/flats/9175637/,ЖК ZNAK,znak_kirov,265,38,2029,2,97,4,4e,86.00,2,13588000.00,158000.00,True,flat
+9175639,https://zhcom.ru/kirov/flats/9175639/,ЖК ZNAK,znak_kirov,265,38,2029,2,99,2,2e,44.95,2,9205760.00,204800.00,True,flat
+9175641,https://zhcom.ru/kirov/flats/9175641/,ЖК ZNAK,znak_kirov,265,38,2029,2,101,3,3e,66.04,3,12613640.00,191000.00,True,flat
+9175679,https://zhcom.ru/kirov/flats/9175679/,ЖК ZNAK,znak_kirov,265,38,2029,2,115,3,3e,56.60,1,9078640.00,160400.00,True,flat
+9175680,https://zhcom.ru/kirov/flats/9175680/,ЖК ZNAK,znak_kirov,265,38,2029,2,116,3,3e,66.27,1,10470660.00,158000.00,True,flat
+9175682,https://zhcom.ru/kirov/flats/9175682/,ЖК ZNAK,znak_kirov,265,38,2029,2,118,2,2,54.89,1,10220518.00,186200.00,True,flat
+9175683,https://zhcom.ru/kirov/flats/9175683/,ЖК ZNAK,znak_kirov,265,38,2029,2,119,3,3e,65.13,1,10525008.00,161600.00,True,flat
+9175684,https://zhcom.ru/kirov/flats/9175684/,ЖК ZNAK,znak_kirov,265,38,2029,2,120,3,3e,56.60,2,9146560.00,161600.00,True,flat
+9175685,https://zhcom.ru/kirov/flats/9175685/,ЖК ZNAK,znak_kirov,265,38,2029,2,121,3,3e,66.27,2,10550184.00,159200.00,True,flat
+9175687,https://zhcom.ru/kirov/flats/9175687/,ЖК ZNAK,znak_kirov,265,38,2029,2,123,3,3e,63.62,2,10051960.00,158000.00,True,flat
+9175688,https://zhcom.ru/kirov/flats/9175688/,ЖК ZNAK,znak_kirov,265,38,2029,2,124,4,4e,82.66,2,12622182.00,152700.00,True,flat
+9175689,https://zhcom.ru/kirov/flats/9175689/,ЖК ZNAK,znak_kirov,265,38,2029,2,125,2,2e,44.58,2,8510322.00,190900.00,True,flat
+9175693,https://zhcom.ru/kirov/flats/9175693/,ЖК ZNAK,znak_kirov,265,38,2029,2,129,3,3e,63.62,3,10051960.00,158000.00,True,flat
+9175700,https://zhcom.ru/kirov/flats/9175700/,ЖК ZNAK,znak_kirov,265,38,2029,2,136,4,4e,84.95,4,13065310.00,153800.00,True,flat
+9175704,https://zhcom.ru/kirov/flats/9175704/,ЖК ZNAK,znak_kirov,265,38,2029,2,140,2,2e,38.12,5,7646872.00,200600.00,True,flat
+9175778,https://zhcom.ru/kirov/flats/9175778/,ЖК ZNAK,znak_kirov,265,38,2029,2,163,1,1,32.89,1,5926778.00,180200.00,True,flat
+9175781,https://zhcom.ru/kirov/flats/9175781/,ЖК ZNAK,znak_kirov,265,38,2029,2,166,2,2e,51.15,1,8715960.00,170400.00,True,flat
+9175782,https://zhcom.ru/kirov/flats/9175782/,ЖК ZNAK,znak_kirov,265,38,2029,2,167,3,3e,65.31,1,9620163.00,147300.00,True,flat
+9175786,https://zhcom.ru/kirov/flats/9175786/,ЖК ZNAK,znak_kirov,265,38,2029,2,171,4,4e,78.44,2,12526868.00,159700.00,True,flat
+9175788,https://zhcom.ru/kirov/flats/9175788/,ЖК ZNAK,znak_kirov,265,38,2029,2,173,3,3e,62.30,2,8877750.00,142500.00,True,flat
+9175789,https://zhcom.ru/kirov/flats/9175789/,ЖК ZNAK,znak_kirov,265,38,2029,2,174,3,3e,65.31,2,9692004.00,148400.00,True,flat
+9175795,https://zhcom.ru/kirov/flats/9175795/,ЖК ZNAK,znak_kirov,265,38,2029,2,180,2,2e,41.86,3,7656194.00,182900.00,True,flat
+9175796,https://zhcom.ru/kirov/flats/9175796/,ЖК ZNAK,znak_kirov,265,38,2029,2,181,3,3e,65.29,3,9303825.00,142500.00,True,flat
+9175798,https://zhcom.ru/kirov/flats/9175798/,ЖК ZNAK,znak_kirov,265,38,2029,2,183,0,0,33.37,3,6366996.00,190800.00,True,flat
+9175813,https://zhcom.ru/kirov/flats/9175813/,ЖК ZNAK,znak_kirov,265,38,2029,2,198,3,3e,68.22,5,10587744.00,155200.00,True,flat
+9175823,https://zhcom.ru/kirov/flats/9175823/,ЖК ZNAK,znak_kirov,265,38,2029,2,208,2,2e,38.61,6,7525089.00,194900.00,True,flat
+9175873,https://zhcom.ru/kirov/flats/9175873/,ЖК ZNAK,znak_kirov,265,38,2029,2,217,2,2e,49.03,2,9830515.00,200500.00,True,flat
+9175881,https://zhcom.ru/kirov/flats/9175881/,ЖК ZNAK,znak_kirov,265,38,2029,2,225,3,3e,64.95,3,11489655.00,176900.00,True,flat
+9175883,https://zhcom.ru/kirov/flats/9175883/,ЖК ZNAK,znak_kirov,265,38,2029,2,227,2,2,58.10,3,10951850.00,188500.00,True,flat
+9175885,https://zhcom.ru/kirov/flats/9175885/,ЖК ZNAK,znak_kirov,265,38,2029,2,229,4,4e,92.30,3,15663310.00,169700.00,True,flat
+9175889,https://zhcom.ru/kirov/flats/9175889/,ЖК ZNAK,znak_kirov,265,38,2029,2,233,2,2e,49.23,4,10298916.00,209200.00,True,flat
+9175891,https://zhcom.ru/kirov/flats/9175891/,ЖК ZNAK,znak_kirov,265,38,2029,2,235,0,0,32.24,4,7163728.00,222200.00,True,flat
+9175900,https://zhcom.ru/kirov/flats/9175900/,ЖК ZNAK,znak_kirov,265,38,2029,2,244,2,2e,42.12,5,9165312.00,217600.00,True,flat
+9175954,https://zhcom.ru/kirov/flats/9175954/,ЖК ZNAK,znak_kirov,265,38,2029,2,259,3,3e,60.45,2,10554570.00,174600.00,True,flat
+9175955,https://zhcom.ru/kirov/flats/9175955/,ЖК ZNAK,znak_kirov,265,38,2029,2,260,3,3e,64.30,2,10847410.00,168700.00,True,flat
+9175956,https://zhcom.ru/kirov/flats/9175956/,ЖК ZNAK,znak_kirov,265,38,2029,2,261,4,4e,88.89,2,13884618.00,156200.00,True,flat
+9175958,https://zhcom.ru/kirov/flats/9175958/,ЖК ZNAK,znak_kirov,265,38,2029,2,263,1,1,35.78,2,7012880.00,196000.00,True,flat
+9175959,https://zhcom.ru/kirov/flats/9175959/,ЖК ZNAK,znak_kirov,265,38,2029,2,264,3,3e,59.80,2,9591920.00,160400.00,True,flat
+9175962,https://zhcom.ru/kirov/flats/9175962/,ЖК ZNAK,znak_kirov,265,38,2029,2,267,4,4e,91.05,3,14222010.00,156200.00,True,flat
+9175963,https://zhcom.ru/kirov/flats/9175963/,ЖК ZNAK,znak_kirov,265,38,2029,2,268,2,2e,44.68,3,8529412.00,190900.00,True,flat
+9429723,https://zhcom.ru/kirov/flats/9429723/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,1,4,4e,83.93,1,12883255.00,153500.00,True,flat
+9429724,https://zhcom.ru/kirov/flats/9429724/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,2,3,3e,69.75,1,11236725.00,161100.00,True,flat
+9429725,https://zhcom.ru/kirov/flats/9429725/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,3,3,3e,64.27,1,10122525.00,157500.00,True,flat
+9429726,https://zhcom.ru/kirov/flats/9429726/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,4,4,4e,91.68,1,13779504.00,150300.00,True,flat
+9429727,https://zhcom.ru/kirov/flats/9429727/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,5,4,4e,83.93,2,12983971.00,154700.00,True,flat
+9429728,https://zhcom.ru/kirov/flats/9429728/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,6,3,3e,69.75,2,11320425.00,162300.00,True,flat
+9429730,https://zhcom.ru/kirov/flats/9429730/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,8,4,4e,91.68,2,13898688.00,151600.00,True,flat
+9429731,https://zhcom.ru/kirov/flats/9429731/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,9,2,2e,40.81,2,7513121.00,184100.00,True,flat
+9429734,https://zhcom.ru/kirov/flats/9429734/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,12,3,3e,65.89,3,10726892.00,162800.00,True,flat
+9429735,https://zhcom.ru/kirov/flats/9429735/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,13,4,4e,94.00,3,14250400.00,151600.00,True,flat
+9429771,https://zhcom.ru/kirov/flats/9429771/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,35,4,4e,92.62,1,14152336.00,152800.00,True,flat
+9429773,https://zhcom.ru/kirov/flats/9429773/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,37,2,2e,42.68,1,7917140.00,185500.00,True,flat
+9429776,https://zhcom.ru/kirov/flats/9429776/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,38,4,4e,87.47,2,13863995.00,158500.00,True,flat
+9429777,https://zhcom.ru/kirov/flats/9429777/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,39,2,2e,44.25,2,8279175.00,187100.00,True,flat
+9429779,https://zhcom.ru/kirov/flats/9429779/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,41,2,2e,44.69,2,8361499.00,187100.00,True,flat
+9429780,https://zhcom.ru/kirov/flats/9429780/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,42,3,3e,77.03,2,13434032.00,174400.00,True,flat
+9429781,https://zhcom.ru/kirov/flats/9429781/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,43,3,3e,69.09,2,11717664.00,169600.00,True,flat
+9429785,https://zhcom.ru/kirov/flats/9429785/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,47,2,2e,44.69,3,8361499.00,187100.00,True,flat
+9429788,https://zhcom.ru/kirov/flats/9429788/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,50,4,4e,87.47,4,14336333.00,163900.00,True,flat
+9429796,https://zhcom.ru/kirov/flats/9429796/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,58,1,1,31.69,5,6594689.00,208100.00,True,flat
+9429808,https://zhcom.ru/kirov/flats/9429808/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,68,3,3,58.19,2,10119241.00,173900.00,True,flat
+9429809,https://zhcom.ru/kirov/flats/9429809/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,69,1,1,40.04,2,7383376.00,184400.00,True,flat
+9429810,https://zhcom.ru/kirov/flats/9429810/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,70,3,3e,66.64,2,11721976.00,175900.00,True,flat
+9429811,https://zhcom.ru/kirov/flats/9429811/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,71,3,3e,66.43,2,11479104.00,172800.00,True,flat
+9429812,https://zhcom.ru/kirov/flats/9429812/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,72,3,3,57.17,3,10067637.00,176100.00,True,flat
+9429813,https://zhcom.ru/kirov/flats/9429813/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,73,1,1,37.67,3,6803202.00,180600.00,True,flat
+9429814,https://zhcom.ru/kirov/flats/9429814/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,74,3,3e,64.02,3,10902606.00,170300.00,True,flat
+9429818,https://zhcom.ru/kirov/flats/9429818/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,78,3,3e,64.02,4,11299530.00,176500.00,True,flat
+9429832,https://zhcom.ru/kirov/flats/9429832/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,87,4,4e,85.54,2,12146680.00,142000.00,True,flat
+9429833,https://zhcom.ru/kirov/flats/9429833/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,88,2,2e,45.86,2,7883334.00,171900.00,True,flat
+9429834,https://zhcom.ru/kirov/flats/9429834/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,89,1,1,33.12,2,6302736.00,190300.00,True,flat
+9429835,https://zhcom.ru/kirov/flats/9429835/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,90,2,2e,46.30,2,8190470.00,176900.00,True,flat
+9429836,https://zhcom.ru/kirov/flats/9429836/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,91,3,3e,71.07,2,11563089.00,162700.00,True,flat
+9429837,https://zhcom.ru/kirov/flats/9429837/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,92,3,3e,63.60,2,9202920.00,144700.00,True,flat
+9429838,https://zhcom.ru/kirov/flats/9429838/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,93,4,4e,84.31,3,11761245.00,139500.00,True,flat
+9429839,https://zhcom.ru/kirov/flats/9429839/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,94,2,2e,44.20,3,7403500.00,167500.00,True,flat
+9429841,https://zhcom.ru/kirov/flats/9429841/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,96,2,2e,44.38,3,7433650.00,167500.00,True,flat
+9429842,https://zhcom.ru/kirov/flats/9429842/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,97,3,3e,69.44,3,10721536.00,154400.00,True,flat
+9429843,https://zhcom.ru/kirov/flats/9429843/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,98,3,3e,63.60,3,9470040.00,148900.00,True,flat
+9429847,https://zhcom.ru/kirov/flats/9429847/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,102,2,2e,45.45,4,7681050.00,169000.00,True,flat
+9429854,https://zhcom.ru/kirov/flats/9429854/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,109,3,3e,72.38,5,11356422.00,156900.00,True,flat
+9429855,https://zhcom.ru/kirov/flats/9429855/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,110,3,3e,65.72,5,9673984.00,147200.00,True,flat
+9429917,https://zhcom.ru/kirov/flats/9429917/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,129,3,3,76.25,1,11254500.00,147600.00,True,flat
+9429921,https://zhcom.ru/kirov/flats/9429921/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,133,3,3e,54.36,1,8838936.00,162600.00,True,flat
+9429922,https://zhcom.ru/kirov/flats/9429922/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,134,2,2,52.76,1,8879508.00,168300.00,True,flat
+9429923,https://zhcom.ru/kirov/flats/9429923/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,135,2,2e,38.33,1,6811241.00,177700.00,True,flat
+9429924,https://zhcom.ru/kirov/flats/9429924/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,136,3,3e,75.01,2,11716562.00,156200.00,True,flat
+9429925,https://zhcom.ru/kirov/flats/9429925/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,137,3,3,76.25,2,11353625.00,148900.00,True,flat
+9429930,https://zhcom.ru/kirov/flats/9429930/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,142,2,2,52.59,2,8924523.00,169700.00,True,flat
+9429931,https://zhcom.ru/kirov/flats/9429931/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,143,2,2e,38.33,2,7068052.00,184400.00,True,flat
+9429937,https://zhcom.ru/kirov/flats/9429937/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,149,2,2,52.59,3,8924523.00,169700.00,True,flat
+9429941,https://zhcom.ru/kirov/flats/9429941/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,153,2,2,47.34,4,8402850.00,177500.00,True,flat
+9429943,https://zhcom.ru/kirov/flats/9429943/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,155,2,2e,39.04,4,7374656.00,188900.00,True,flat
+9429944,https://zhcom.ru/kirov/flats/9429944/,ЖК «Зарядное»,zaryadnoe,266,7,2028,4,156,3,3e,55.36,4,8387040.00,151500.00,True,flat

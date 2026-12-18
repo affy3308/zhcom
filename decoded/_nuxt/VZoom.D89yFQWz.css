@@ -1,0 +1,32 @@
+._VZoom_124j0_15 {
+  background-color: var(--base-0);
+  border-radius: var(--radius-full);
+  box-shadow: var(--box-shadow-default);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._VZoom_124j0_15.__border_124j0_25 {
+  border: 1px solid var(--base-200);
+  box-shadow: none
+}
+
+._button_124j0_30 {
+  color: var(--base-800);
+  height: 4rem;
+  width: 4rem
+}
+
+._button_124j0_30:disabled {
+  color: var(--base-500)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._button_124j0_30:not(:disabled):hover {
+    color: var(--base-700)
+  }
+}

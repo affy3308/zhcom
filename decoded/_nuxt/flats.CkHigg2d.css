@@ -1,0 +1,125 @@
+._FlatsPage_kn3ah_15 {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden
+}
+
+._FlatsPage_kn3ah_15 ._title_kn3ah_20 {
+  margin-bottom: 6.4rem
+}
+
+@media(max-width:1279.98px) {
+  ._FlatsPage_kn3ah_15 ._title_kn3ah_20 {
+    margin-bottom: 4rem
+  }
+}
+
+._FlatsPage_kn3ah_15 ._stories_kn3ah_28.__adaptive_kn3ah_28 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._FlatsPage_kn3ah_15 ._stories_kn3ah_28 {
+    display: none
+  }
+
+  ._FlatsPage_kn3ah_15 ._stories_kn3ah_28.__adaptive_kn3ah_28 {
+    display: flex;
+    flex-direction: column;
+    padding: 0 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FlatsPage_kn3ah_15 ._stories_kn3ah_28 {
+    padding: 0 2rem
+  }
+}
+
+._FlatsPage_kn3ah_15 ._filter_kn3ah_46 {
+  padding: 0
+}
+
+@media(max-width:1279.98px) {
+  ._FlatsPage_kn3ah_15 ._filter_kn3ah_46 {
+    padding: 0 calc(2.4rem - var(--aside-padding))
+  }
+
+  ._FlatsPage_kn3ah_15 ._top_kn3ah_55 {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    padding-top: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FlatsPage_kn3ah_15 ._top_kn3ah_55 {
+    gap: 3rem;
+    padding-top: 1.6rem
+  }
+}
+
+._FlatsPage_kn3ah_15 ._main_kn3ah_68 {
+  background-color: var(--base-100);
+  border-radius: 4rem;
+  margin-top: 4.8rem;
+  min-height: 50vh;
+  padding: 4rem 0
+}
+
+@media(max-width:1279.98px) {
+  ._FlatsPage_kn3ah_15 ._main_kn3ah_68 {
+    border-radius: 0;
+    margin-top: 4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FlatsPage_kn3ah_15 ._main_kn3ah_68 {
+    margin-top: 3.2rem;
+    padding: 3.2rem 0
+  }
+}
+
+._FlatsPage_kn3ah_15 ._list_kn3ah_87 {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem
+}
+
+@media(max-width:1279.98px) {
+  ._FlatsPage_kn3ah_15 ._list_kn3ah_87 {
+    gap: 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FlatsPage_kn3ah_15 ._list_kn3ah_87 {
+    gap: 2.4rem
+  }
+}
+
+._FlatsPage_kn3ah_15 ._empty_kn3ah_102 {
+  margin-top: 4.8rem
+}
+
+@media(max-width:1279.98px) {
+  ._FlatsPage_kn3ah_15 ._empty_kn3ah_102 {
+    margin-top: 4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FlatsPage_kn3ah_15 ._empty_kn3ah_102 {
+    margin-top: 3.2rem
+  }
+}
+
+._FlatsPage_kn3ah_15 ._loader_kn3ah_115 {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 50vh;
+  width: 100%
+}

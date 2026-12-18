@@ -1,0 +1,349 @@
+._ProgressListItemCard_o3ktw_15 {
+  position: relative;
+  z-index: 1
+}
+
+@media(max-width:767.98px) {
+  ._ProgressListItemCard_o3ktw_15 {
+    height: auto;
+    margin-top: 2.4rem;
+    width: 100%
+  }
+}
+
+._ProgressListItemCard_o3ktw_15 ._cardContentWrapper_o3ktw_26 {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  transition: opacity var(--default-transition)
+}
+
+._ProgressListItemCard_o3ktw_15 ._cardContentWrapper_o3ktw_26:hover ._cardContent_o3ktw_26 {
+  opacity: 1
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._cardContentWrapper_o3ktw_26 {
+    gap: 1.6rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._cardContentWrapper_o3ktw_26 {
+    gap: 1.2rem
+  }
+}
+
+._ProgressListItemCard_o3ktw_15 ._cardContentWrapper_o3ktw_26 ._cardContent_o3ktw_26 {
+  background-color: var(--base-0);
+  border-radius: var(--radius-24);
+  bottom: .8rem;
+  cursor: pointer;
+  left: .8rem;
+  opacity: 0;
+  padding: 2.4rem;
+  position: absolute;
+  right: .8rem;
+  transition: opacity .3s ease-in-out;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._cardContentWrapper_o3ktw_26 ._cardContent_o3ktw_26 {
+    display: none
+  }
+}
+
+._ProgressListItemCard_o3ktw_15 ._content_o3ktw_63 {
+  background-color: var(--base-100);
+  border-radius: var(--radius-32);
+  height: 41.8rem;
+  overflow: hidden;
+  position: relative
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._content_o3ktw_63 {
+    border-radius: var(--radius-24);
+    height: 23rem
+  }
+}
+
+._ProgressListItemCard_o3ktw_15 ._shadow_o3ktw_76 {
+  background: var(--radial-blue-200);
+  border-radius: 53.8rem;
+  bottom: 6rem;
+  height: 53rem;
+  pointer-events: none;
+  position: absolute;
+  right: -7rem;
+  transform: rotate(90deg);
+  width: 25rem;
+  z-index: 2
+}
+
+._ProgressListItemCard_o3ktw_15 ._cardBtn_o3ktw_88 {
+  display: flex;
+  gap: .4rem;
+  position: absolute;
+  right: 3.2rem;
+  top: 3.2rem;
+  z-index: 3
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._cardBtn_o3ktw_88 {
+    right: 2.4rem;
+    top: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._cardBtn_o3ktw_88 {
+    right: 2.2rem;
+    top: 2rem
+  }
+}
+
+._ProgressListItemCard_o3ktw_15 ._reportBtn_o3ktw_108 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._reportBtn_o3ktw_108 {
+    display: flex
+  }
+}
+
+._ProgressListItemCard_o3ktw_15 ._infoImage_o3ktw_116 {
+  cursor: pointer;
+  height: 100%;
+  margin-bottom: 2.8rem;
+  -webkit-user-select: none;
+  user-select: none;
+  width: 100%;
+  z-index: 0
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._infoImage_o3ktw_116 {
+    margin-bottom: 1.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._infoImage_o3ktw_116 {
+    width: 100%
+  }
+}
+
+._ProgressListItemCard_o3ktw_15 ._cardInfo_o3ktw_134 {
+  align-items: center;
+  display: flex;
+  justify-content: space-between
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._cardInfo_o3ktw_134 {
+    display: block;
+    padding-left: 2.4rem;
+    padding-right: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._cardInfo_o3ktw_134 {
+    display: block;
+    padding-left: 2rem
+  }
+}
+
+._ProgressListItemCard_o3ktw_15 ._cardInfo_o3ktw_134 ._infoTitle_o3ktw_152 {
+  color: var(--base-800);
+  font-size: 2.4rem;
+  font-weight: 500;
+  letter-spacing: -.06rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._cardInfo_o3ktw_134 ._infoTitle_o3ktw_152 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%;
+    margin-bottom: .8rem
+  }
+}
+
+._ProgressListItemCard_o3ktw_15 ._cardInfo_o3ktw_134 ._infoTime_o3ktw_168 {
+  color: var(--base-700);
+  font-family: var(--additional-font);
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -.024rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItemCard_o3ktw_15 ._cardInfo_o3ktw_134 ._infoTime_o3ktw_168 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: -.0195rem;
+    line-height: 110%
+  }
+}
+
+._promoFullWidth_o3ktw_186 {
+  grid-column: 1/-1;
+  height: auto;
+  width: 100%
+}
+
+._promoCard_o3ktw_195 ._cardContentWrapper_o3ktw_26,
+._promoFullWidth_o3ktw_186 ._cardContentWrapper_o3ktw_26 {
+  display: none
+}
+
+._promoCard_o3ktw_195 ._promoWrapper_o3ktw_198 {
+  height: 100%
+}
+
+._adaptiveCardWrapper_o3ktw_202 {
+  align-items: center;
+  display: flex;
+  justify-content: space-between
+}
+
+._ProgressListItem_9q7qd_15 {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 5.6rem
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressListItem_9q7qd_15 {
+    gap: 1.2rem;
+    margin-bottom: 1rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ProgressListItem_9q7qd_15 {
+    display: block
+  }
+}
+
+._loading_9q7qd_33 {
+  display: grid;
+  grid-column: 1/-1;
+  place-items: center
+}
+
+._ProgressFilter_p5ozc_15 {
+  align-items: center;
+  display: flex;
+  gap: .8rem;
+  margin-top: 4rem
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressFilter_p5ozc_15 {
+    flex-direction: column;
+    margin-top: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._filter_p5ozc_29 {
+    flex-direction: column
+  }
+}
+
+._buttons_p5ozc_35,
+._filter_p5ozc_29 {
+  align-items: center;
+  display: flex;
+  gap: .8rem
+}
+
+._selectDate_p5ozc_41 {
+  width: 18.4rem
+}
+
+._selectBuilding_p5ozc_45 {
+  width: 14.8rem
+}
+
+@media(max-width:1279.98px) {
+
+  ._buttons_p5ozc_35,
+  ._filter_p5ozc_29,
+  ._selectBuilding_p5ozc_45,
+  ._selectDate_p5ozc_41,
+  ._select_p5ozc_41 {
+    width: 100%
+  }
+}
+
+._camera_p5ozc_59 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._camera_p5ozc_59 {
+    display: flex
+  }
+}
+
+._cameraMobile_p5ozc_68 {
+  display: flex
+}
+
+@media(max-width:1279.98px) {
+  ._cameraMobile_p5ozc_68 {
+    display: none
+  }
+}
+
+._ProgressPageItem_1qzv2_15 ._headerWrapper_1qzv2_15 {
+  margin-bottom: 4.8rem;
+  margin-top: 6.4rem
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressPageItem_1qzv2_15 ._headerWrapper_1qzv2_15 {
+    margin: 2.4rem 2.4rem 4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ProgressPageItem_1qzv2_15 ._headerWrapper_1qzv2_15 {
+    margin: 1.6rem 2rem 3.2rem
+  }
+}
+
+._ProgressPageItem_1qzv2_15 ._headerWrapper_1qzv2_15 ._title_1qzv2_29 {
+  color: var(--base-800);
+  font-size: 4rem;
+  font-weight: 500;
+  letter-spacing: -.12rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._ProgressPageItem_1qzv2_15 ._headerWrapper_1qzv2_15 ._title_1qzv2_29 {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%
+  }
+}
+
+._ProgressPageItem_1qzv2_15 ._wrapperCards_1qzv2_44 {
+  display: grid;
+  width: 100%
+}

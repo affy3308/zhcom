@@ -1,0 +1,116 @@
+._ChessboardSectionVisual_g110a_15 {
+  align-items: center;
+  aspect-ratio: 1;
+  border-radius: .8rem;
+  cursor: pointer;
+  display: flex;
+  font-size: 1.3rem;
+  font-weight: 500;
+  justify-content: center;
+  letter-spacing: -.0195rem;
+  line-height: 110%;
+  min-height: 3.2rem;
+  min-width: 3.2rem;
+  position: relative;
+  transition: background-color color var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._ChessboardSectionVisual_g110a_15.__negativeIndex_g110a_32 {
+  z-index: 1
+}
+
+._ChessboardSectionVisual_g110a_15.__isLegend_g110a_35 {
+  pointer-events: none
+}
+
+._ChessboardSectionVisual_g110a_15.__free_g110a_38 {
+  background-color: var(--base-100);
+  color: var(--base-800)
+}
+
+._ChessboardSectionVisual_g110a_15.__sold_g110a_42 {
+  background-color: var(--base-200)
+}
+
+._ChessboardSectionVisual_g110a_15.__sold_g110a_42 ._icon_g110a_46,
+._ChessboardSectionVisual_g110a_15.__sold_g110a_42 span {
+  display: none
+}
+
+._ChessboardSectionVisual_g110a_15.__sale_soon_g110a_49 {
+  background-color: var(--opacity-primary-15)
+}
+
+._ChessboardSectionVisual_g110a_15.__discount_g110a_52 {
+  color: var(--primary-600)
+}
+
+._ChessboardSectionVisual_g110a_15.__sale_g110a_49 {
+  background-color: var(--base-200);
+  pointer-events: none
+}
+
+._ChessboardSectionVisual_g110a_15.__sale_g110a_49 ._icon_g110a_46,
+._ChessboardSectionVisual_g110a_15.__sale_g110a_49 span {
+  display: none
+}
+
+._ChessboardSectionVisual_g110a_15.__free_booked_g110a_63,
+._ChessboardSectionVisual_g110a_15.__paid_booked_g110a_63 {
+  background-color: var(--base-100);
+  color: var(--base-600);
+  pointer-events: none
+}
+
+:is(._ChessboardSectionVisual_g110a_15.__free_booked_g110a_63, ._ChessboardSectionVisual_g110a_15.__paid_booked_g110a_63) ._icon_g110a_46 {
+  color: inherit
+}
+
+._ChessboardSectionVisual_g110a_15.__isNotFilter_g110a_71 ._icon_g110a_46,
+._ChessboardSectionVisual_g110a_15.__isNotFilter_g110a_71 span {
+  opacity: 0
+}
+
+._ChessboardSectionVisual_g110a_15.__isNotFilter_g110a_71 {
+  background-color: var(--base-100);
+  pointer-events: none
+}
+
+._ChessboardSectionVisual_g110a_15.__empty_g110a_79 {
+  background: #0000;
+  color: #0000;
+  cursor: default;
+  pointer-events: none
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._ChessboardSectionVisual_g110a_15:hover {
+    background-color: var(--primary-600);
+    color: var(--base-0)
+  }
+}
+
+._ChessboardLegend_9qskz_15 {
+  align-items: center;
+  display: flex;
+  gap: 3.2rem;
+  width: 100%
+}
+
+._label_9qskz_22 {
+  color: var(--base-700);
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._legendItem_9qskz_32 {
+  align-items: center;
+  display: flex;
+  gap: 1.2rem
+}

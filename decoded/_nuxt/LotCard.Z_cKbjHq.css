@@ -1,0 +1,442 @@
+._SimilarCard_4yv10_15 {
+  background-color: var(--base-0);
+  border: 1px solid var(--base-50);
+  border-radius: var(--radius-32);
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%
+}
+
+._SimilarCard_4yv10_15.__medium_4yv10_25 ._title_4yv10_25 {
+  font-size: 2.4rem;
+  font-weight: 500;
+  letter-spacing: -.06rem;
+  line-height: 100%
+}
+
+._SimilarCard_4yv10_15.__large_4yv10_31 ._title_4yv10_25 {
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._SimilarCard_4yv10_15.__large_4yv10_31 ._title_4yv10_25 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+._SimilarCard_4yv10_15.__small_4yv10_45 ._title_4yv10_25 {
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: -.04rem;
+  line-height: 100%
+}
+
+._SimilarCard_4yv10_15.__list_4yv10_51 ._body_4yv10_51 {
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between
+}
+
+._image_4yv10_57 {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 0
+}
+
+._body_4yv10_51 {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+  padding: 3.2rem;
+  width: 100%;
+  z-index: 1
+}
+
+@media(max-width:767.98px) {
+  ._body_4yv10_51 {
+    padding: 2rem
+  }
+}
+
+._title_4yv10_25 {
+  color: var(--base-800)
+}
+
+._bottom_4yv10_85 {
+  display: flex
+}
+
+._LotCardMortgage_upb8c_15 {
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._LotCardMortgage_upb8c_15.__primary_upb8c_23,
+._LotCardMortgage_upb8c_15.__secondary_upb8c_26 {
+  color: var(--base-500)
+}
+
+._LotCardMortgage_upb8c_15 ._price_upb8c_32,
+._LotCardMortgage_upb8c_15.__secondary_upb8c_26 span {
+  color: var(--base-800)
+}
+
+._LotCardHeader_lsaky_15 {
+  align-items: flex-start;
+  display: flex;
+  justify-content: space-between
+}
+
+._LotCardHeader_lsaky_15 ._content_lsaky_20 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem
+}
+
+._LotCardHeader_lsaky_15 ._title_lsaky_25 {
+  color: var(--base-800);
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._LotCardHeader_lsaky_15 ._price_lsaky_34 {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem
+}
+
+._favorite_lsaky_40 {
+  padding: .4rem
+}
+
+@media(max-width:1279.98px) {
+  ._favorite_lsaky_40 {
+    padding: 0
+  }
+}
+
+._HoverSlider_18s20_15 {
+  position: relative
+}
+
+._HoverSlider_18s20_15.__bottomPagination_18s20_18 ._pagination_18s20_18 {
+  top: 100%
+}
+
+._HoverSlider_18s20_15.__bottomPagination_18s20_18 ._pagination_18s20_18.__medium_18s20_21 {
+  padding: 0
+}
+
+@media(max-width:1279.98px) {
+  ._HoverSlider_18s20_15.__bottomPagination_18s20_18 ._pagination_18s20_18 {
+    top: calc(100% + .6rem)
+  }
+}
+
+._pagination_18s20_18 {
+  left: 50%;
+  position: absolute;
+  transform: translate(-50%);
+  width: 100%;
+  z-index: 5
+}
+
+._pagination_18s20_18.__medium_18s20_21 {
+  max-width: 66.4rem
+}
+
+._slider_18s20_41 {
+  height: 100%;
+  max-width: 100%;
+  min-width: 0
+}
+
+._hoverControl_18s20_47 {
+  display: flex;
+  inset: 0;
+  position: absolute;
+  z-index: 10
+}
+
+@media(max-width:1279.98px) {
+  ._hoverControl_18s20_47 {
+    display: none
+  }
+}
+
+._hoverItem_18s20_59 {
+  flex: 1
+}
+
+._LotCardSlider_1w3zr_15 {
+  position: relative
+}
+
+._LotCardSlider_1w3zr_15.__list_1w3zr_18 ._image_1w3zr_18 {
+  height: 34rem
+}
+
+._LotCardSlider_1w3zr_15.__list_1w3zr_18 ._slider_1w3zr_21 {
+  padding: 5rem 4.8rem 5.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._LotCardSlider_1w3zr_15.__list_1w3zr_18 ._slider_1w3zr_21 {
+    padding: 0
+  }
+}
+
+@media(max-width:767.98px) {
+  ._LotCardSlider_1w3zr_15.__list_1w3zr_18 ._image_1w3zr_18 {
+    height: 16rem
+  }
+}
+
+._LotCardSlider_1w3zr_15.__group_1w3zr_34 {
+  padding: 5.4rem 4.8rem 7.2rem
+}
+
+._LotCardSlider_1w3zr_15.__group_1w3zr_34 ._image_1w3zr_18 {
+  height: 30rem
+}
+
+._LotCardSlider_1w3zr_15.__group_1w3zr_34 ._slider_1w3zr_21 {
+  padding: 0
+}
+
+._LotCardSlider_1w3zr_15.__group_1w3zr_34 .HoverSlider_pagination {
+  top: calc(100% + 6.4rem)
+}
+
+@media(max-width:1279.98px) {
+  ._LotCardSlider_1w3zr_15.__group_1w3zr_34 {
+    padding: 2rem 0 3.6rem
+  }
+
+  ._LotCardSlider_1w3zr_15.__group_1w3zr_34 ._image_1w3zr_18 {
+    height: 24.2rem
+  }
+
+  ._LotCardSlider_1w3zr_15.__group_1w3zr_34 .HoverSlider_pagination {
+    top: calc(100% + 2.6rem)
+  }
+}
+
+@media(max-width:767.98px) {
+  ._LotCardSlider_1w3zr_15.__group_1w3zr_34 {
+    padding: 2.4rem 0 2rem
+  }
+
+  ._LotCardSlider_1w3zr_15.__group_1w3zr_34 ._image_1w3zr_18 {
+    height: 22.2rem
+  }
+
+  ._LotCardSlider_1w3zr_15.__group_1w3zr_34 .HoverSlider_pagination {
+    top: calc(100% + 1.2rem)
+  }
+}
+
+._LotCardSlider_1w3zr_15.__empty_1w3zr_68 {
+  display: flex;
+  flex: 1;
+  justify-content: center
+}
+
+._LotCardSlider_1w3zr_15 ._slider_1w3zr_21 {
+  padding: .8rem 0 1.6rem;
+  width: 100%
+}
+
+._LotCardSlider_1w3zr_15 ._image_1w3zr_18 {
+  background-color: var(--base-0);
+  height: 22.2rem;
+  width: 100%
+}
+
+._LotCardSlider_1w3zr_15 ._empty_1w3zr_82 {
+  align-items: center;
+  color: var(--base-400);
+  display: flex;
+  flex-direction: column;
+  font-size: 1.6rem;
+  font-weight: 500;
+  gap: .4rem;
+  height: 100%;
+  justify-content: flex-start;
+  letter-spacing: -.024rem;
+  line-height: 110%;
+  min-height: 26rem;
+  padding: .8rem 2rem;
+  text-align: center;
+  width: 100%
+}
+
+._LotCardSlider_1w3zr_15 ._empty_1w3zr_82 svg {
+  color: var(--base-300)
+}
+
+._LotCardSlider_1w3zr_15 ._hover_1w3zr_102 {
+  height: 100%;
+  inset: 0;
+  position: absolute;
+  width: 100%;
+  z-index: 1
+}
+
+@media(max-width:1279.98px) {
+  ._LotCardSlider_1w3zr_15 ._hover_1w3zr_102 {
+    pointer-events: none
+  }
+
+  ._LotCardSlider_1w3zr_15 ._slider_1w3zr_21 {
+    padding: 0
+  }
+
+  ._LotCardSlider_1w3zr_15 ._image_1w3zr_18 {
+    height: 18.8rem
+  }
+}
+
+._LotCardSlider_1w3zr_15 ._imageIcon_1w3zr_122 {
+  height: 20rem;
+  width: 26rem
+}
+
+._text_1w3zr_127 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -.04rem;
+  line-height: 130%
+}
+
+._LotCard_jjuoz_15 {
+  background-color: var(--base-0);
+  border-radius: var(--radius-32);
+  cursor: pointer;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  padding: 3.2rem;
+  position: relative;
+  transition: transform var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none;
+  width: 100%
+}
+
+._LotCard_jjuoz_15.__saleSoon_jjuoz_28 {
+  cursor: default
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._LotCard_jjuoz_15:hover:not(._LotCard_jjuoz_15:hover.__isTooltip_jjuoz_32) {
+    transform: scale(1.02)
+  }
+}
+
+._LotCard_jjuoz_15.__isTooltip_jjuoz_32 {
+  display: flex;
+  flex-direction: column
+}
+
+._LotCard_jjuoz_15.__isTooltip_jjuoz_32 ._wrapper_jjuoz_40 {
+  flex: 1
+}
+
+._LotCard_jjuoz_15.__sold_jjuoz_43 {
+  cursor: default;
+  pointer-events: none
+}
+
+._LotCard_jjuoz_15.__sold_jjuoz_43 ._sold_jjuoz_47 {
+  pointer-events: all
+}
+
+._LotCard_jjuoz_15.__removed_jjuoz_50 {
+  pointer-events: none
+}
+
+._LotCard_jjuoz_15.__removed_jjuoz_50 ._wrapper_jjuoz_40 {
+  opacity: .5
+}
+
+._LotCard_jjuoz_15 ._wrapper_jjuoz_40 {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  transition: opacity var(--default-transition);
+  z-index: 1
+}
+
+._LotCard_jjuoz_15 ._header_jjuoz_64 {
+  margin-bottom: 3.2rem
+}
+
+._LotCard_jjuoz_15 ._project_jjuoz_67 {
+  margin-top: auto
+}
+
+@media(max-width:1279.98px) {
+  ._LotCard_jjuoz_15 {
+    border-radius: var(--radius-24);
+    padding: 2.4rem
+  }
+
+  ._LotCard_jjuoz_15 ._header_jjuoz_64 {
+    margin-bottom: 2.4rem
+  }
+
+  ._LotCard_jjuoz_15 ._project_jjuoz_67 {
+    margin-top: auto
+  }
+}
+
+@media(max-width:767.98px) {
+  ._LotCard_jjuoz_15 {
+    padding: 2rem
+  }
+
+  ._LotCard_jjuoz_15 ._header_jjuoz_64 {
+    margin-bottom: 2rem
+  }
+
+  ._LotCard_jjuoz_15 ._project_jjuoz_67 {
+    margin-top: auto
+  }
+}
+
+._LotCard_jjuoz_15 ._description_jjuoz_93 {
+  color: var(--base-700);
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -.04rem;
+  line-height: 130%
+}
+
+._LotCard_jjuoz_15 ._image_jjuoz_100 {
+  height: 22.2rem;
+  margin-left: auto;
+  margin-right: auto;
+  width: 28.8rem
+}

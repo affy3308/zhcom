@@ -1,0 +1,49 @@
+._VRating_ztnl7_15.__error_ztnl7_15 ._star_ztnl7_15 {
+  stroke: var(--error-500)
+}
+
+._VRating_ztnl7_15 ._stars_ztnl7_18 {
+  display: flex
+}
+
+._VRating_ztnl7_15 ._star_ztnl7_15 {
+  color: var(--base-200);
+  cursor: pointer;
+  padding: 0 .8rem;
+  transition: color var(--default-transition), opacity var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._VRating_ztnl7_15 ._star_ztnl7_15:first-of-type {
+  padding-left: 0
+}
+
+._VRating_ztnl7_15 ._star_ztnl7_15:last-of-type {
+  padding-right: 0
+}
+
+._VRating_ztnl7_15 ._star_ztnl7_15.__filled_ztnl7_34 {
+  color: var(--primary-600)
+}
+
+._VRating_ztnl7_15 ._star_ztnl7_15.__dimmed_ztnl7_37 {
+  color: var(--primary-600);
+  opacity: .64
+}
+
+._VRating_ztnl7_15 ._icon_ztnl7_41 {
+  height: 4.8rem;
+  width: 4.8rem
+}
+
+._VRating_ztnl7_15 input {
+  display: none
+}
+
+._VRating_ztnl7_15 input:checked~label,
+._VRating_ztnl7_15 label:hover,
+._VRating_ztnl7_15 label:hover~label {
+  color: gold;
+  transition: color .3s
+}

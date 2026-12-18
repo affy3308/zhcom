@@ -1,0 +1,377 @@
+._VisualFlatShield_1pg9o_15 {
+  background: var(--base-0);
+  border-radius: 1000rem;
+  color: var(--base-800);
+  font-size: 1.1rem;
+  font-weight: 500;
+  height: 3.2rem;
+  letter-spacing: -.011rem;
+  line-height: 110%;
+  padding: 1rem 1.2rem;
+  pointer-events: none;
+  position: absolute;
+  text-align: center;
+  transform: translate(-50%, -50%);
+  transition: background-color var(--default-transition)
+}
+
+._VisualFlatShield_1pg9o_15.__hide_1pg9o_31 {
+  opacity: 0
+}
+
+._VisualFlats_1n0up_15 {
+  border-radius: var(--radius-40);
+  display: flex;
+  flex-direction: column;
+  min-height: 65.4rem;
+  overflow: hidden;
+  padding: 3.2rem;
+  position: relative
+}
+
+._VisualFlats_1n0up_15,
+._empty_1n0up_27 {
+  background-color: var(--base-0);
+  width: 100%
+}
+
+._empty_1n0up_27 {
+  flex: 1;
+  height: 100%;
+  padding: 0
+}
+
+._wrapper_1n0up_35 {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  width: 100%
+}
+
+._baseImage_1n0up_42,
+._visual_1n0up_43 {
+  height: 100%;
+  width: 100%
+}
+
+._container_1n0up_48 {
+  display: flex;
+  height: 51.8rem;
+  max-height: 51.8rem
+}
+
+._tooltip_1n0up_54 {
+  flex: 1;
+  min-height: 53rem;
+  width: 44rem
+}
+
+._panZoom_1n0up_60 {
+  width: 100%
+}
+
+._floors_1n0up_64 {
+  left: 3.2rem;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4
+}
+
+._tooltipTemplate_1n0up_72 {
+  background-color: var(--base-100);
+  border-radius: var(--radius-40);
+  box-shadow: var(--box-shadow-default);
+  display: flex;
+  flex-direction: column
+}
+
+._controls_1n0up_80 {
+  position: absolute;
+  right: 3.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2
+}
+
+._hover_1n0up_88 {
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._hover_1n0up_88.__hide_1n0up_92 {
+  opacity: 0;
+  pointer-events: none
+}
+
+._compass_1n0up_97 {
+  bottom: 3.2rem;
+  height: 5.6rem;
+  position: absolute;
+  right: 3.2rem;
+  width: 5.6rem
+}
+
+._VisualTooltipFlatsList_1muj6_15 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem
+}
+
+@media(max-width:1279.98px) {
+  ._VisualTooltipFlatsList_1muj6_15 {
+    gap: 1.4rem
+  }
+}
+
+._VisualTooltipFlatsList_1muj6_15 .v-link__label,
+._VisualTooltipFlatsList_1muj6_15 .v-link__text {
+  display: flex;
+  width: 100%
+}
+
+._VisualTooltipFlatsList_1muj6_15.__isCommercial_1muj6_33 ._type_1muj6_33 {
+  color: var(--primary-600)
+}
+
+._property_1muj6_37 {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  width: 100%
+}
+
+._price_1muj6_45,
+._type_1muj6_33 {
+  font-weight: 500
+}
+
+._area_1muj6_54,
+._price_1muj6_45,
+._type_1muj6_33 {
+  font-family: var(--additional-font);
+  font-size: 1.6rem;
+  letter-spacing: -.024rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._area_1muj6_54 {
+  color: var(--base-500);
+  font-weight: 400
+}
+
+._propertyInfo_1muj6_64 {
+  align-items: center;
+  display: flex;
+  flex-grow: 1;
+  gap: .8rem
+}
+
+._wrapperInfo_1muj6_71 {
+  align-items: center;
+  display: flex;
+  gap: .8rem;
+  justify-content: space-between;
+  width: 100%
+}
+
+._price_1muj6_45 {
+  color: var(--base-600)
+}
+
+._VisualBuildingTooltip_1c1wo_15 {
+  padding: 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._VisualBuildingTooltip_1c1wo_15 {
+    margin-top: auto;
+    padding: 2.4rem 3.2rem 3.2rem;
+    width: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._VisualBuildingTooltip_1c1wo_15 {
+    padding: 2.8rem 2.4rem 2.4rem
+  }
+}
+
+._title_1c1wo_31 {
+  align-items: center;
+  display: flex;
+  gap: 2.2rem
+}
+
+._house_1c1wo_37 {
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: -.036rem;
+  line-height: 100%
+}
+
+._section_1c1wo_44 {
+  position: relative
+}
+
+._section_1c1wo_44:after {
+  background-color: var(--base-200);
+  border-radius: 50%;
+  content: "";
+  display: block;
+  height: .6rem;
+  left: -1.4rem;
+  position: absolute;
+  top: .6rem;
+  width: .6rem
+}
+
+._completion_1c1wo_59 {
+  color: var(--base-600);
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%;
+  margin-top: .8rem
+}
+
+._tags_1c1wo_70,
+._top_1c1wo_71 {
+  margin-bottom: 2.4rem
+}
+
+._list_1c1wo_75 {
+  margin-bottom: 2.8rem
+}
+
+@media(max-width:1279.98px) {
+  ._list_1c1wo_75 {
+    margin-bottom: 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._list_1c1wo_75 {
+    margin-bottom: 2.4rem
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._tags_1c1wo_70 {
+    margin-bottom: 2.4rem
+  }
+
+  ._top_1c1wo_71 {
+    margin-bottom: 2rem
+  }
+}
+
+._bottom_1c1wo_101 {
+  display: flex;
+  gap: .8rem
+}
+
+._buttonClose_1c1wo_106 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._buttonClose_1c1wo_106 {
+    display: flex
+  }
+}
+
+._Visual_1s577_15 {
+  position: relative;
+  transition: height var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._Visual_1s577_15.__fixedHeight_1s577_20 {
+  height: 100%
+}
+
+._Visual_1s577_15.__radiusOverlay_1s577_23 ._overlayDesktop_1s577_23 {
+  border-radius: var(--radius-40)
+}
+
+@media(max-width:1279.98px) {
+  ._Visual_1s577_15 {
+    height: calc(100dvh - var(--header-h) - var(--menu-h-mobile))
+  }
+
+  ._Visual_1s577_15.__fixedHeight_1s577_20 {
+    height: 100%
+  }
+}
+
+._objects_1s577_35 {
+  height: 100%;
+  transition: opacity var(--default-transition)
+}
+
+._overlay_1s577_23 {
+  display: none;
+  pointer-events: none
+}
+
+@media(max-width:1279.98px) {
+  ._overlay_1s577_23 {
+    display: block;
+    inset: 0;
+    position: absolute;
+    z-index: 15
+  }
+}
+
+._overlayDesktop_1s577_23 {
+  display: none;
+  pointer-events: none
+}
+
+._overlayDesktop_1s577_23.__active_1s577_60 {
+  background-color: var(--opacity-black-40);
+  display: block;
+  inset: 0;
+  position: absolute;
+  z-index: 3
+}
+
+@media(max-width:1279.98px) {
+  ._overlayDesktop_1s577_23.__active_1s577_60 {
+    display: none
+  }
+}
+
+._prev_1s577_76 {
+  align-items: center;
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  height: 4.8rem;
+  justify-content: center;
+  left: 0;
+  position: absolute;
+  top: 0;
+  transition: var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none;
+  width: 4.8rem
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._prev_1s577_76:hover {
+    background-color: #fff;
+    color: #000
+  }
+}
+
+._prev_1s577_76>svg {
+  transform: rotate(180deg)
+}

@@ -1,0 +1,242 @@
+._ProjectsPromoBanner_15zsj_15 {
+  align-items: center;
+  border-radius: var(--radius-40);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  min-height: 22.6rem;
+  overflow: hidden;
+  padding: 6.4rem;
+  position: relative;
+  -webkit-user-select: none;
+  user-select: none;
+  width: 100%
+}
+
+._ProjectsPromoBanner_15zsj_15 ._button_15zsj_28 {
+  position: relative;
+  z-index: 2
+}
+
+._ProjectsPromoBanner_15zsj_15 ._button_15zsj_28.__desktop_15zsj_32 {
+  display: block
+}
+
+@media(max-width:1279.98px) {
+  ._ProjectsPromoBanner_15zsj_15 ._button_15zsj_28.__desktop_15zsj_32 {
+    display: none
+  }
+}
+
+._ProjectsPromoBanner_15zsj_15 ._button_15zsj_28.__mobile_15zsj_40 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._ProjectsPromoBanner_15zsj_15 ._button_15zsj_28.__mobile_15zsj_40 {
+    display: block
+  }
+}
+
+._ProjectsPromoBanner_15zsj_15:after,
+._ProjectsPromoBanner_15zsj_15:before {
+  background-color: var(--radial-black-30);
+  border-radius: 46rem;
+  content: "";
+  position: absolute;
+  width: 46rem;
+  z-index: 1
+}
+
+@media(max-width:767.98px) {
+  ._ProjectsPromoBanner_15zsj_15:before {
+    height: 20.2rem;
+    right: 1.4rem;
+    top: -4.6rem
+  }
+
+  ._ProjectsPromoBanner_15zsj_15:after {
+    bottom: -4rem;
+    content: "";
+    height: 14.6rem;
+    position: absolute;
+    right: 3.2rem
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._ProjectsPromoBanner_15zsj_15 {
+    align-items: flex-start;
+    border-radius: var(--radius-24);
+    flex-direction: column;
+    min-height: 22rem;
+    padding: 2.4rem
+  }
+}
+
+._image_15zsj_82 {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 0
+}
+
+._image_15zsj_82 img {
+  border-radius: var(--radius-40)
+}
+
+@media(max-width:1279.98px) {
+  ._image_15zsj_82 img {
+    border-radius: var(--radius-24)
+  }
+}
+
+._substrate_15zsj_99 {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  z-index: 1
+}
+
+@media(max-width:767.98px) {
+  ._substrate_15zsj_99 {
+    display: none
+  }
+}
+
+._title_15zsj_112 {
+  color: var(--base-0);
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%;
+  position: relative;
+  z-index: 2
+}
+
+@media(max-width:1279.98px) {
+  ._title_15zsj_112 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%
+  }
+}
+
+._subtitle_15zsj_130 {
+  color: var(--base-0);
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -.04rem;
+  line-height: 130%;
+  max-width: 20.8rem;
+  position: relative;
+  z-index: 2
+}
+
+@media(max-width:1279.98px) {
+  ._subtitle_15zsj_130 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    letter-spacing: -.0195rem;
+    line-height: 130%
+  }
+}
+
+._about_15zsj_149 {
+  align-items: center;
+  display: flex;
+  gap: 2.4rem
+}
+
+@media(max-width:1279.98px) {
+  ._about_15zsj_149 {
+    justify-content: space-between;
+    width: 100%
+  }
+}
+
+._list_h9b7l_15 {
+  display: flex;
+  flex-direction: column;
+  gap: 6.4rem;
+  margin: 0 auto;
+  max-width: 80rem;
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._list_h9b7l_15 {
+    gap: 4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._list_h9b7l_15 {
+    gap: 2rem
+  }
+}
+
+._sectionWrapper_h9b7l_34 {
+  position: relative;
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._sectionWrapper_h9b7l_34 {
+    padding: 0 .8rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._sectionWrapper_h9b7l_34 {
+    padding: 0 .4rem
+  }
+}
+
+._sectionAnchor_h9b7l_49 {
+  height: .1rem;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: .1rem
+}
+
+._cardItem_h9b7l_59 {
+  width: 100%
+}
+
+._ProjectsPage_3nzzr_15 {
+  min-height: 100vh
+}
+
+._banner_3nzzr_19 {
+  padding-bottom: 4rem;
+  padding-top: 4rem
+}
+
+@media(max-width:1279.98px) {
+  ._banner_3nzzr_19 {
+    padding-top: 0
+  }
+}
+
+@media(max-width:767.98px) {
+  ._banner_3nzzr_19 {
+    padding-bottom: 3.2rem
+  }
+}
+
+._hiddenStories_3nzzr_34 {
+  height: 0;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute;
+  width: 0
+}

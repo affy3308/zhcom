@@ -1,0 +1,170 @@
+._VScrollBox_hbl9y_15 {
+  overflow: hidden;
+  position: relative;
+  --scroll-size: 2px
+}
+
+._VScrollBox_hbl9y_15.__dark_hbl9y_21.__primary_hbl9y_21 ._scrollbar_hbl9y_21 {
+  background-color: rgb(from var(--base-0) r g b/20%)
+}
+
+._VScrollBox_hbl9y_15.__dark_hbl9y_21.__primary_hbl9y_21 ._thumb_hbl9y_24 {
+  background-color: var(--base-0)
+}
+
+._VScrollBox_hbl9y_15.__dark_hbl9y_21.__primary_hbl9y_21 ._fadeMask_hbl9y_27:before {
+  background: linear-gradient(180deg, #fff 12%, #fffc 50%, #fff0)
+}
+
+._VScrollBox_hbl9y_15.__dark_hbl9y_21.__primary_hbl9y_21 ._fadeMask_hbl9y_27:after {
+  background: linear-gradient(0deg, #fff 12%, #fffc 50%, #fff0)
+}
+
+._VScrollBox_hbl9y_15.__light_hbl9y_33.__primary_hbl9y_21 ._scrollbar_hbl9y_21 {
+  background-color: rgb(from var(--base-500) r g b/20%)
+}
+
+._VScrollBox_hbl9y_15.__light_hbl9y_33.__primary_hbl9y_21 ._thumb_hbl9y_24 {
+  background-color: var(--base-500)
+}
+
+._VScrollBox_hbl9y_15.__light_hbl9y_33.__primary_hbl9y_21 ._fadeMask_hbl9y_27:before {
+  background: linear-gradient(to bottom, var(--white) 12%, #fff0)
+}
+
+._VScrollBox_hbl9y_15.__light_hbl9y_33.__primary_hbl9y_21 ._fadeMask_hbl9y_27:after {
+  background: linear-gradient(to top, var(--white) 12%, #fff0)
+}
+
+._VScrollBox_hbl9y_15.__margin_hbl9y_45 ._wrapper_hbl9y_45.__offset_hbl9y_45 {
+  padding-right: .8rem
+}
+
+._VScrollBox_hbl9y_15.__margin_hbl9y_45 ._scrollbar_hbl9y_21 {
+  bottom: .4rem;
+  right: .4rem
+}
+
+._VScrollBox_hbl9y_15.__margin_hbl9y_45 ._scrollbar_hbl9y_21.__horizontal_hbl9y_52 {
+  left: .4rem
+}
+
+._VScrollBox_hbl9y_15.__margin_hbl9y_45 ._scrollbar_hbl9y_21.__vertical_hbl9y_55 {
+  top: .4rem
+}
+
+._VScrollBox_hbl9y_15 ._wrapper_hbl9y_45 {
+  box-sizing: border-box;
+  height: 100%;
+  inset: 0;
+  max-height: 100%;
+  max-width: 100%;
+  overflow: auto;
+  position: absolute;
+  scrollbar-width: none;
+  width: auto;
+  z-index: 0;
+  -ms-overflow-style: none
+}
+
+._VScrollBox_hbl9y_15 ._wrapper_hbl9y_45::-webkit-scrollbar {
+  height: 0;
+  width: 0
+}
+
+._VScrollBox_hbl9y_15 ._wrapper_hbl9y_45.__offset_hbl9y_45 {
+  padding-right: .4rem
+}
+
+._VScrollBox_hbl9y_15 ._placeholder_hbl9y_78 {
+  max-height: 100%;
+  max-width: 100%;
+  pointer-events: none;
+  width: 100%
+}
+
+._VScrollBox_hbl9y_15 ._fadeMask_hbl9y_27 {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  width: 100%
+}
+
+._VScrollBox_hbl9y_15 ._fadeMask_hbl9y_27._bottom:after,
+._VScrollBox_hbl9y_15 ._fadeMask_hbl9y_27._top:before {
+  min-height: 0
+}
+
+._VScrollBox_hbl9y_15 ._fadeMask_hbl9y_27._show:after,
+._VScrollBox_hbl9y_15 ._fadeMask_hbl9y_27._show:before {
+  display: block
+}
+
+._VScrollBox_hbl9y_15 ._fadeMask_hbl9y_27:after,
+._VScrollBox_hbl9y_15 ._fadeMask_hbl9y_27:before {
+  content: "";
+  display: none;
+  left: 1px;
+  min-height: 4rem;
+  pointer-events: none;
+  position: absolute;
+  transition: min-height .2s linear;
+  width: calc(100% - 1.2rem);
+  z-index: 2
+}
+
+._VScrollBox_hbl9y_15 ._fadeMask_hbl9y_27:before {
+  top: 0
+}
+
+._VScrollBox_hbl9y_15 ._fadeMask_hbl9y_27:after {
+  bottom: 0
+}
+
+._scrollbar_hbl9y_21 {
+  border-radius: .8rem;
+  bottom: 0;
+  overflow: hidden;
+  position: absolute;
+  right: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  z-index: 3
+}
+
+._scrollbar_hbl9y_21.__horizontal_hbl9y_52 {
+  height: var(--scroll-size);
+  left: 0;
+  right: auto;
+  width: 100%
+}
+
+._scrollbar_hbl9y_21.__horizontal_hbl9y_52 ._thumb_hbl9y_24 {
+  height: var(--scroll-size);
+  left: 0
+}
+
+._scrollbar_hbl9y_21.__vertical_hbl9y_55,
+._scrollbar_hbl9y_21.__vertical_hbl9y_55 ._thumb_hbl9y_24 {
+  top: 0;
+  -webkit-user-select: none;
+  user-select: none;
+  width: var(--scroll-size)
+}
+
+._scrollbar_hbl9y_21.__vertical_hbl9y_55 ._thumb_hbl9y_24 {
+  cursor: pointer;
+  right: 0;
+  transition: opacity var(--default-transition)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._scrollbar_hbl9y_21.__vertical_hbl9y_55 ._thumb_hbl9y_24:hover:hover {
+    opacity: .7
+  }
+}
+
+._scrollbar_hbl9y_21 ._thumb_hbl9y_24 {
+  border-radius: .8rem;
+  position: absolute
+}

@@ -1,0 +1,203 @@
+._VLink_1p86a_16 {
+  cursor: pointer;
+  display: inline-flex;
+  outline: none;
+  transition: color var(--default-transition), opacity var(--default-transition), background-color var(--default-transition), border-color var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._VLink_1p86a_16.__small_1p86a_24 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: -.011rem;
+  line-height: 110%
+}
+
+._VLink_1p86a_16.__small_1p86a_24 ._icon_1p86a_30 {
+  height: 1.4rem;
+  width: 1.4rem
+}
+
+._VLink_1p86a_16.__medium_1p86a_34 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  line-height: 110%
+}
+
+._VLink_1p86a_16.__medium_1p86a_34 ._icon_1p86a_30 {
+  height: 1.6rem;
+  width: 1.6rem
+}
+
+._VLink_1p86a_16.__large_1p86a_44 {
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -.024rem;
+  line-height: 110%
+}
+
+._VLink_1p86a_16.__large_1p86a_44 ._icon_1p86a_30 {
+  height: 1.8rem;
+  width: 1.8rem
+}
+
+._VLink_1p86a_16.__large_1p86a_44.__menuFlats_1p86a_54 {
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: -.04rem;
+  line-height: 100%
+}
+
+._VLink_1p86a_16.__large_1p86a_44.__menuProject_1p86a_60 {
+  font-size: 2.4rem;
+  font-weight: 500;
+  letter-spacing: -.06rem;
+  line-height: 100%
+}
+
+@media(max-width:767.98px) {
+  ._VLink_1p86a_16.__large_1p86a_44.__menuProject_1p86a_60 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%
+  }
+}
+
+:is(._VLink_1p86a_16.__dark_1p86a_77.__primary_1p86a_77, ._VLink_1p86a_16.__light_1p86a_77.__primary_1p86a_77) ._label_1p86a_77 {
+  color: var(--base-800)
+}
+
+:is(._VLink_1p86a_16.__dark_1p86a_77.__primary_1p86a_77.__active_1p86a_80, ._VLink_1p86a_16.__light_1p86a_77.__primary_1p86a_77.__active_1p86a_80) ._label_1p86a_77 {
+  color: var(--primary-900)
+}
+
+:is(._VLink_1p86a_16.__dark_1p86a_77.__primary_1p86a_77.__disabled_1p86a_83, ._VLink_1p86a_16.__light_1p86a_77.__primary_1p86a_77.__disabled_1p86a_83) ._label_1p86a_77 {
+  color: var(--base-600)
+}
+
+:is(._VLink_1p86a_16.__dark_1p86a_77.__primary_1p86a_77.__disabled_1p86a_83, ._VLink_1p86a_16.__light_1p86a_77.__primary_1p86a_77.__disabled_1p86a_83) ._icon_1p86a_30 {
+  color: var(--base-500)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  :is(._VLink_1p86a_16.__dark_1p86a_77.__primary_1p86a_77:hover:not(.__disabled_1p86a_83), ._VLink_1p86a_16.__light_1p86a_77.__primary_1p86a_77:hover:not(.__disabled_1p86a_83)) ._label_1p86a_77 {
+    color: var(--primary-600)
+  }
+
+  :is(._VLink_1p86a_16.__dark_1p86a_77.__primary_1p86a_77:hover:not(.__disabled_1p86a_83):active, ._VLink_1p86a_16.__light_1p86a_77.__primary_1p86a_77:hover:not(.__disabled_1p86a_83):active) ._label_1p86a_77 {
+    color: var(--primary-900)
+  }
+}
+
+:is(._VLink_1p86a_16.__dark_1p86a_77.__secondary_1p86a_97, ._VLink_1p86a_16.__light_1p86a_77.__secondary_1p86a_97) ._label_1p86a_77 {
+  color: var(--primary-600)
+}
+
+:is(._VLink_1p86a_16.__dark_1p86a_77.__secondary_1p86a_97.__active_1p86a_80, ._VLink_1p86a_16.__light_1p86a_77.__secondary_1p86a_97.__active_1p86a_80) ._label_1p86a_77 {
+  color: var(--primary-900)
+}
+
+:is(._VLink_1p86a_16.__dark_1p86a_77.__secondary_1p86a_97.__disabled_1p86a_83, ._VLink_1p86a_16.__light_1p86a_77.__secondary_1p86a_97.__disabled_1p86a_83) ._label_1p86a_77 {
+  color: var(--primary-400)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  :is(._VLink_1p86a_16.__dark_1p86a_77.__secondary_1p86a_97:hover:not(.__disabled_1p86a_83), ._VLink_1p86a_16.__light_1p86a_77.__secondary_1p86a_97:hover:not(.__disabled_1p86a_83)) ._label_1p86a_77 {
+    color: var(--primary-500)
+  }
+
+  :is(._VLink_1p86a_16.__dark_1p86a_77.__secondary_1p86a_97:hover:not(.__disabled_1p86a_83):active, ._VLink_1p86a_16.__light_1p86a_77.__secondary_1p86a_97:hover:not(.__disabled_1p86a_83):active) ._label_1p86a_77 {
+    color: var(--primary-900)
+  }
+}
+
+._VLink_1p86a_16.__menuItem_1p86a_117 {
+  padding: 2.6rem 0;
+  position: relative
+}
+
+._VLink_1p86a_16.__footerItem_1p86a_121.__active_1p86a_80.__dark_1p86a_77 ._label_1p86a_77 {
+  color: var(--base-0)
+}
+
+._VLink_1p86a_16.__footerItem_1p86a_121.__active_1p86a_80.__light_1p86a_77 ._label_1p86a_77 {
+  color: var(--base-500)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._VLink_1p86a_16.__footerItem_1p86a_121:hover:not(.__disabled_1p86a_83).__dark_1p86a_77 ._label_1p86a_77 {
+    color: rgb(from var(--base-white) r g b/40%)
+  }
+
+  ._VLink_1p86a_16.__footerItem_1p86a_121:hover:not(.__disabled_1p86a_83).__light_1p86a_77 ._label_1p86a_77 {
+    color: var(--base-400)
+  }
+}
+
+._VLink_1p86a_16.__footerItem_1p86a_121.__small_1p86a_24 {
+  font-weight: 400
+}
+
+._VLink_1p86a_16.__footerItem_1p86a_121.__small_1p86a_24.__dark_1p86a_77 ._label_1p86a_77 {
+  color: var(--base-0)
+}
+
+._VLink_1p86a_16.__footerItem_1p86a_121.__small_1p86a_24.__light_1p86a_77 ._label_1p86a_77 {
+  color: var(--base-500)
+}
+
+._VLink_1p86a_16.__footerItem_1p86a_121.__small_1p86a_24.__active_1p86a_80.__dark_1p86a_77 ._label_1p86a_77 {
+  color: var(--base-0)
+}
+
+._VLink_1p86a_16.__footerItem_1p86a_121.__small_1p86a_24.__active_1p86a_80.__light_1p86a_77 ._label_1p86a_77 {
+  color: var(--base-500)
+}
+
+._VLink_1p86a_16.__footerItem_1p86a_121.__small_1p86a_24.__disabled_1p86a_83.__dark_1p86a_77 ._label_1p86a_77 {
+  color: var(--base-0)
+}
+
+._VLink_1p86a_16.__footerItem_1p86a_121.__small_1p86a_24.__disabled_1p86a_83.__light_1p86a_77 ._label_1p86a_77 {
+  color: var(--base-400)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._VLink_1p86a_16.__footerItem_1p86a_121.__small_1p86a_24:hover:not(.__disabled_1p86a_83).__dark_1p86a_77 ._label_1p86a_77 {
+    color: var(--base-0)
+  }
+
+  ._VLink_1p86a_16.__footerItem_1p86a_121.__small_1p86a_24:hover:not(.__disabled_1p86a_83).__light_1p86a_77 ._label_1p86a_77 {
+    color: var(--base-400)
+  }
+}
+
+._VLink_1p86a_16.__active_1p86a_80:not(.__alwaysInteracting_1p86a_167) {
+  pointer-events: none
+}
+
+._VLink_1p86a_16.__disabled_1p86a_83 {
+  cursor: not-allowed
+}
+
+._label_1p86a_77 {
+  align-items: center;
+  display: inline-flex;
+  transition: color var(--default-transition)
+}
+
+._label_1p86a_77,
+._label_1p86a_77 ._text_1p86a_180 {
+  position: relative
+}
+
+._icon_1p86a_30 {
+  display: inline-block;
+  height: 1.4rem;
+  margin-left: .4rem;
+  vertical-align: center;
+  width: 1.4rem
+}

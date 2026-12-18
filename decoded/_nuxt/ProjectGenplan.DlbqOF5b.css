@@ -1,0 +1,415 @@
+._SpecificationsCard_p6p9y_15 {
+  background-color: var(--base-100);
+  border-radius: var(--radius-24);
+  display: flex;
+  height: 13.8rem;
+  overflow: hidden
+}
+
+@media(max-width:1279.98px) {
+  ._SpecificationsCard_p6p9y_15 {
+    border-radius: var(--radius-18)
+  }
+}
+
+@media(max-width:767.98px) {
+  ._SpecificationsCard_p6p9y_15 {
+    height: 10rem
+  }
+}
+
+._info_p6p9y_33 {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+  padding: 3.2rem 3.2rem 3.2rem 2rem
+}
+
+@media(max-width:767.98px) {
+  ._info_p6p9y_33 {
+    padding: 2rem 2rem 2rem 1rem
+  }
+}
+
+._imageWrapper_p6p9y_46 {
+  border-radius: var(--radius-24);
+  height: 100%;
+  min-width: 13.8rem;
+  overflow: hidden;
+  width: 13.8rem
+}
+
+@media(max-width:1279.98px) {
+  ._imageWrapper_p6p9y_46 {
+    border-radius: var(--radius-18)
+  }
+}
+
+@media(max-width:767.98px) {
+  ._imageWrapper_p6p9y_46 {
+    min-width: 10rem;
+    width: 10rem
+  }
+}
+
+._image_p6p9y_46 {
+  display: block;
+  height: 100%;
+  width: 100%
+}
+
+._infoTitle_p6p9y_71 {
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -.024rem;
+  line-height: 110%
+}
+
+@media(max-width:767.98px) {
+  ._infoTitle_p6p9y_71 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    letter-spacing: -.0195rem;
+    line-height: 110%
+  }
+}
+
+._desc_p6p9y_86 {
+  color: var(--base-600);
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+@media(max-width:767.98px) {
+  ._desc_p6p9y_86 {
+    font-family: var(--additional-font);
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: -.011rem;
+    letter-spacing: 0;
+    line-height: 110%
+  }
+}
+
+._ProjectGenplanSlider_ay99v_15 {
+  display: block;
+  overflow-x: visible;
+  position: relative;
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._ProjectGenplanSlider_ay99v_15 {
+    margin-right: calc(var(--aside-padding-header)*-1);
+    width: calc(100% + var(--aside-padding-header))
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ProjectGenplanSlider_ay99v_15 {
+    margin-right: calc(var(--aside-padding-header-mobile)*-1);
+    width: calc(100% + var(--aside-padding-header-mobile))
+  }
+}
+
+._slider_ay99v_34 {
+  width: 100%
+}
+
+._slide_ay99v_34 {
+  height: 13.8rem
+}
+
+@media(max-width:1279.98px)and (max-width:1279.98px) {
+  ._slide_ay99v_34:last-child {
+    padding-right: var(--aside-padding-header)
+  }
+}
+
+@media(max-width:1279.98px)and (max-width:767.98px) {
+  ._slide_ay99v_34:last-child {
+    padding-right: var(--aside-padding-header-mobile)
+  }
+}
+
+@media(max-width:767.98px) {
+  ._slide_ay99v_34 {
+    height: 10rem
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._slideCard_ay99v_58 {
+    padding: 0 var(--aside-padding-header) 0 0
+  }
+}
+
+@media(max-width:767.98px) {
+  ._slideCard_ay99v_58 {
+    padding: 0 var(--aside-padding-header-mobile) 0 0
+  }
+}
+
+._ProjectGenPlanHeader_eorqx_15 {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+  overflow: hidden
+}
+
+@media(max-width:1279.98px) {
+  ._ProjectGenPlanHeader_eorqx_15 {
+    margin-bottom: 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ProjectGenPlanHeader_eorqx_15 {
+    margin-bottom: 2.4rem
+  }
+}
+
+._top_eorqx_32 {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4.8rem;
+  padding-top: .1rem
+}
+
+@media(max-width:1279.98px) {
+  ._top_eorqx_32 {
+    margin-bottom: 3.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._top_eorqx_32 {
+    margin-bottom: 2.4rem;
+    padding-top: 0
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._title_eorqx_51 {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._title_eorqx_51 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+._left_eorqx_67 {
+  align-items: flex-end;
+  display: flex;
+  gap: 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._left_eorqx_67 {
+    gap: 1.6rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._left_eorqx_67 {
+    align-items: flex-start;
+    flex-direction: column
+  }
+
+  ._bullets_eorqx_85 {
+    display: none
+  }
+}
+
+._controls_eorqx_90 {
+  padding-right: .3rem
+}
+
+._Overlay_1msn7_15 {
+  pointer-events: none
+}
+
+._Overlay_1msn7_15.__absolute_1msn7_18 ._blind_1msn7_18 {
+  position: absolute
+}
+
+._Overlay_1msn7_15.__active_1msn7_21 {
+  pointer-events: auto
+}
+
+._blind_1msn7_18 {
+  background-color: var(--opacity-black-80);
+  display: grid;
+  height: 100%;
+  left: 0;
+  place-content: center;
+  position: fixed;
+  top: 0;
+  width: 100%
+}
+
+._prompt_1msn7_36 {
+  color: var(--white);
+  text-align: center
+}
+
+._text_1msn7_41 {
+  color: var(--base-0);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  line-height: 110%
+}
+
+@media(max-width:767.98px) {
+  ._text_1msn7_41 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: -.0195rem;
+    line-height: 110%
+  }
+}
+
+._VCompass_19ur3_15 {
+  height: 5.6rem;
+  width: 5.6rem
+}
+
+._VCompass_19ur3_15 path {
+  transform-box: fill-box;
+  transform-origin: 50% 50%
+}
+
+._ProjectGenplanMain_juwb2_15 {
+  position: relative;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+@media(max-width:1279.98px) {
+  ._ProjectGenplanMain_juwb2_15 {
+    padding: 0;
+    width: 100%
+  }
+}
+
+._visual_juwb2_26 {
+  border-radius: var(--radius-40)
+}
+
+@media(max-width:1279.98px) {
+  ._visual_juwb2_26 {
+    border-radius: var(--radius-32)
+  }
+}
+
+@media(max-width:767.98px) {
+  ._visual_juwb2_26 {
+    border-radius: unset
+  }
+}
+
+._wrapper_juwb2_40 {
+  border-radius: var(--radius-40);
+  height: auto;
+  position: relative;
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._wrapper_juwb2_40 {
+    border-radius: var(--radius-32)
+  }
+}
+
+@media(max-width:767.98px) {
+  ._wrapper_juwb2_40 {
+    border-radius: unset
+  }
+}
+
+._clip_juwb2_57 {
+  border-radius: inherit;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%
+}
+
+._buttons_juwb2_65 {
+  display: flex;
+  gap: .8rem;
+  left: 3.2rem;
+  position: absolute;
+  top: 3.2rem;
+  z-index: 1
+}
+
+@media(max-width:1279.98px) {
+  ._buttons_juwb2_65 {
+    left: 2.4rem;
+    top: 2rem
+  }
+}
+
+._overlay_juwb2_80 {
+  background: var(--gradient-black-linear-30);
+  height: 18.9rem;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 1
+}
+
+._compass_juwb2_92 {
+  -webkit-backdrop-filter: blur(3rem);
+  backdrop-filter: blur(3rem);
+  border-radius: var(--radius-full);
+  position: absolute;
+  right: 2.4rem;
+  top: 2.4rem;
+  z-index: 5
+}
+
+@media(max-width:1279.98px) {
+  ._compass_juwb2_92 {
+    bottom: 2rem;
+    top: auto
+  }
+}
+
+._ProjectGenplan_17vfk_15 {
+  padding-bottom: 12.8rem;
+  position: relative;
+  -webkit-user-select: none;
+  user-select: none;
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._ProjectGenplan_17vfk_15 {
+    padding-bottom: 8rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._ProjectGenplan_17vfk_15 {
+    padding-bottom: 6.4rem
+  }
+}

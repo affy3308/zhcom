@@ -1,0 +1,129 @@
+._AdvantageCard_z0xyx_15 {
+  width: 100%
+}
+
+._title_z0xyx_19 {
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%;
+  margin-bottom: 2.4rem
+}
+
+@media(max-width:1279.98px) {
+  ._title_z0xyx_19 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%;
+    margin-bottom: 1.6rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._title_z0xyx_19 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%
+  }
+}
+
+._description_z0xyx_44 {
+  color: var(--base-700);
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -.04rem;
+  line-height: 130%;
+  margin-bottom: 3.2rem
+}
+
+._description_z0xyx_44 p:not(._description_z0xyx_44 p:last-child) {
+  margin-bottom: 2rem
+}
+
+@media(max-width:1279.98px) {
+  ._description_z0xyx_44 p:not(._description_z0xyx_44 p:last-child) {
+    margin-bottom: 1.6rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._description_z0xyx_44 p:not(._description_z0xyx_44 p:last-child) {
+    margin-bottom: 1.2rem
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._description_z0xyx_44 {
+    margin-bottom: 2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._description_z0xyx_44 {
+    margin-bottom: 3.2rem
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._text_z0xyx_77 {
+    padding: 0 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._text_z0xyx_77 {
+    padding: 0 2.4rem
+  }
+}
+
+._images_z0xyx_87 {
+  display: flex;
+  gap: 3.2rem;
+  width: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._images_z0xyx_87 {
+    gap: 1.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._images_z0xyx_87 {
+    flex-direction: column;
+    gap: 1.6rem
+  }
+}
+
+._image_z0xyx_87 {
+  border-radius: var(--radius-32);
+  flex: 1;
+  height: 45rem
+}
+
+@media(max-width:1279.98px) {
+  ._image_z0xyx_87 {
+    border-radius: var(--radius-18);
+    height: 41.8rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._image_z0xyx_87 {
+    flex: auto;
+    height: 22rem;
+    width: 100%
+  }
+}
+
+._image_z0xyx_87 img {
+  border-radius: var(--radius-32)
+}
+
+@media(max-width:1279.98px) {
+  ._image_z0xyx_87 img {
+    border-radius: var(--radius-18)
+  }
+}

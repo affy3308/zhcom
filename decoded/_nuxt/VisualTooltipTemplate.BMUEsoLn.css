@@ -1,0 +1,29 @@
+._VisualTooltipTemplate_844e1_15 {
+  pointer-events: auto;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._VisualTooltipTemplate_844e1_15.__placement-top_844e1_19 {
+  transform-origin: center bottom
+}
+
+._VisualTooltipTemplate_844e1_15.__placement-bottom_844e1_22 {
+  transform-origin: center top
+}
+
+._VisualTooltipTemplate_844e1_15.__placement-left_844e1_25 {
+  transform-origin: right center
+}
+
+._VisualTooltipTemplate_844e1_15.__placement-right_844e1_28 {
+  transform-origin: left center
+}
+
+._VisualTooltipTemplate_844e1_15.__autoHeight_844e1_31 ._content_844e1_31 {
+  min-height: auto
+}
+
+._VisualTooltipTemplate_844e1_15 ._content_844e1_31 {
+  min-height: 53rem
+}

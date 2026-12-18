@@ -1,0 +1,61 @@
+._VTags_1m7j1_15 {
+  display: flex;
+  position: relative;
+  grid-gap: .4rem;
+  flex-wrap: wrap
+}
+
+._VTags_1m7j1_15.__auto_1m7j1_21 {
+  opacity: 1;
+  overflow: hidden
+}
+
+._VTags_1m7j1_15.__auto_1m7j1_21.__isCalculating_1m7j1_25 {
+  opacity: 0
+}
+
+._VTags_1m7j1_15.__auto_1m7j1_21.__isCalculating_1m7j1_25 ._tooltip_1m7j1_28 {
+  order: -1
+}
+
+._VTags_1m7j1_15.__auto_1m7j1_21.__hideMore_1m7j1_31 ._tooltip_1m7j1_28 {
+  position: absolute;
+  top: 0
+}
+
+._VTags_1m7j1_15.__auto_1m7j1_21.__small_1m7j1_38 {
+  height: 2.4rem
+}
+
+._VTags_1m7j1_15.__auto_1m7j1_21.__medium_1m7j1_41 {
+  height: 2.2rem
+}
+
+._VTags_1m7j1_15.__auto_1m7j1_21.__autoHeight_1m7j1_44 {
+  height: auto
+}
+
+._tooltip_1m7j1_28 {
+  transition: opacity var(--default-transition)
+}
+
+._tooltip_1m7j1_28.__hidden_1m7j1_51 {
+  opacity: 0
+}
+
+._modalContent_1m7j1_55 {
+  padding: 2.4rem 3.2rem 0
+}
+
+@media(max-width:1279.98px) {
+  ._modalContent_1m7j1_55 {
+    padding-bottom: .8rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._modalContent_1m7j1_55 {
+    max-height: calc(100dvh - 12rem);
+    padding: 1.6rem 2.4rem .4rem
+  }
+}

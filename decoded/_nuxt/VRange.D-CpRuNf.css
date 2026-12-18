@@ -1,0 +1,190 @@
+._VRange_y76cy_15 {
+  display: flex;
+  flex-direction: column;
+  position: relative
+}
+
+@media(max-width:767.98px) {
+  ._VRange_y76cy_15 {
+    font-size: 16px
+  }
+}
+
+._VRange_y76cy_15.__medium_y76cy_28 {
+  height: 5.6rem
+}
+
+._VRange_y76cy_15.__medium_y76cy_28 :is(._label_y76cy_31, ._postfix_y76cy_33, ._prefix_y76cy_32) {
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 400;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._VRange_y76cy_15.__medium_y76cy_28 :is(._postfix_y76cy_33, ._prefix_y76cy_32) {
+  font-family: var(--additional-font);
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -.024rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._VRange_y76cy_15.__medium_y76cy_28 ._inputArea_y76cy_50 {
+  padding: 0 1rem 1rem 2rem
+}
+
+._VRange_y76cy_15.__medium_y76cy_28 ._inputArea_y76cy_50.__second_y76cy_53 {
+  padding-left: 1rem;
+  padding-right: 2rem
+}
+
+._VRange_y76cy_15.__medium_y76cy_28 ._inputArea_y76cy_50.__second_y76cy_53 input {
+  text-align: right
+}
+
+._VRange_y76cy_15.__medium_y76cy_28 ._prefix_y76cy_32 {
+  margin-right: .4rem
+}
+
+._VRange_y76cy_15.__medium_y76cy_28 ._postfix_y76cy_33 {
+  margin-left: .4rem
+}
+
+._VRange_y76cy_15.__medium_y76cy_28 ._native_y76cy_66 {
+  width: 100%
+}
+
+._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72 ._label_y76cy_31 {
+  color: var(--base-500)
+}
+
+._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72 ._inputs_y76cy_75 {
+  background-color: var(--base-100);
+  border: 1px solid #0000
+}
+
+._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72 ._prefix_y76cy_32 {
+  color: var(--base-800)
+}
+
+._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72.__disabled_y76cy_82 ._label_y76cy_31 {
+  color: var(--base-300)
+}
+
+._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72.__disabled_y76cy_82 ._percent_y76cy_85 {
+  color: var(--base-500)
+}
+
+._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72.__disabled_y76cy_82 :is(._input_y76cy_50, ._postfix_y76cy_33, ._prefix_y76cy_32) {
+  color: var(--base-600)
+}
+
+._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72.__error_y76cy_93 ._inputs_y76cy_75 {
+  border-color: var(--error-500)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72:hover ._inputs_y76cy_75 {
+    border-color: var(--base-200)
+  }
+}
+
+:is(._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72.__isFirstInputFocused_y76cy_101, ._VRange_y76cy_15.__light_y76cy_72.__primary_y76cy_72.__isSecondInputFocused_y76cy_101) ._inputs_y76cy_75 {
+  background-color: initial;
+  border-color: var(--base-300)
+}
+
+._VRange_y76cy_15.__disabled_y76cy_82,
+._VRange_y76cy_15.__disabled_y76cy_82 select._nativeSelect_y76cy_111 {
+  pointer-events: none
+}
+
+._label_y76cy_31 {
+  left: 2rem;
+  position: absolute;
+  top: 1rem;
+  z-index: 1
+}
+
+._inputs_y76cy_75 {
+  border: 1px solid #0000;
+  border-radius: var(--radius-full);
+  display: flex;
+  height: 100%;
+  justify-content: space-between;
+  line-height: 1;
+  opacity: 0;
+  position: relative;
+  transition: var(--default-transition);
+  visibility: hidden
+}
+
+@media(max-width:1279.98px) {
+  ._inputs_y76cy_75 input {
+    width: 100%
+  }
+}
+
+._inputWrapper_y76cy_140 {
+  align-items: flex-end;
+  display: inline-flex;
+  flex-grow: 1;
+  height: 100%;
+  position: relative;
+  width: 50%
+}
+
+._inputWrapper_y76cy_140.__second_y76cy_53 {
+  justify-content: right
+}
+
+._inputArea_y76cy_50 {
+  align-items: center;
+  display: flex;
+  transition: var(--default-transition)
+}
+
+._percent_y76cy_85 {
+  color: var(--base-400);
+  font-size: inherit;
+  position: absolute;
+  right: 2rem;
+  top: 69%;
+  transform: translateY(-50%)
+}
+
+._postfix_y76cy_33,
+._prefix_y76cy_32 {
+  cursor: default;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._slider_y76cy_173 {
+  bottom: 1px;
+  margin-left: 2rem;
+  position: absolute;
+  transform: translateY(50%);
+  width: calc(100% - 4.4rem)
+}
+
+._bottomLabels_y76cy_181 {
+  color: var(--base-400);
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  width: 100%
+}
+
+._placeholder_y76cy_189 {
+  cursor: default;
+  font-size: inherit;
+  font-weight: 700;
+  letter-spacing: normal;
+  position: absolute;
+  visibility: hidden;
+  z-index: -1
+}

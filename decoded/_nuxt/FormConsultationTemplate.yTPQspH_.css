@@ -1,0 +1,134 @@
+._FormConsultationTemplate_ejpei_15 {
+  --gap-main: 4rem;
+  --gap-wrapper-fields: 1.2rem;
+  --gap-fields: .8rem;
+  --gap-status: 2.4rem;
+  --direction-fields: row;
+  --width-item: 24.4rem;
+  --display-button: flex;
+  --display-button-adaptive: none
+}
+
+._FormConsultationTemplate_ejpei_15 ._main_ejpei_25 {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-main)
+}
+
+._FormConsultationTemplate_ejpei_15 ._title_ejpei_31 {
+  color: var(--base-0);
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%;
+  text-align: center
+}
+
+@media(max-width:1279.98px) {
+  ._FormConsultationTemplate_ejpei_15 ._title_ejpei_31 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FormConsultationTemplate_ejpei_15 ._title_ejpei_31 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%
+  }
+}
+
+._FormConsultationTemplate_ejpei_15 ._wrapperFields_ejpei_55 {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-wrapper-fields);
+  width: 100%
+}
+
+._FormConsultationTemplate_ejpei_15 ._fields_ejpei_62 {
+  display: flex;
+  flex-direction: var(--direction-fields);
+  gap: var(--gap-fields);
+  justify-content: center;
+  width: 100%
+}
+
+._FormConsultationTemplate_ejpei_15 ._item_ejpei_69 {
+  width: var(--width-item)
+}
+
+._FormConsultationTemplate_ejpei_15 ._button_ejpei_72 {
+  display: var(--display-button);
+  flex-shrink: 0
+}
+
+._FormConsultationTemplate_ejpei_15 ._button_ejpei_72.__adaptive_ejpei_76 {
+  display: var(--display-button-adaptive)
+}
+
+._FormConsultationTemplate_ejpei_15 ._status_ejpei_79 {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-status)
+}
+
+._FormConsultationTemplate_ejpei_15 ._description_ejpei_85 {
+  color: var(--base-0);
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -.04rem;
+  line-height: 130%;
+  max-width: 52.8rem;
+  text-align: center
+}
+
+._FormConsultationTemplate_ejpei_15 ._description_ejpei_85 span {
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -.04rem;
+  line-height: 130%
+}
+
+@media(max-width:1279.98px) {
+  ._FormConsultationTemplate_ejpei_15 ._description_ejpei_85 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: -.0195rem;
+    line-height: 130%
+  }
+
+  ._FormConsultationTemplate_ejpei_15 ._description_ejpei_85 span {
+    font-size: 1.3rem;
+    font-weight: 500;
+    letter-spacing: -.0195rem;
+    line-height: 130%
+  }
+
+  ._FormConsultationTemplate_ejpei_15 {
+    --gap-main: 3.2rem;
+    --width-item: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._FormConsultationTemplate_ejpei_15 {
+    --gap-main: 2rem;
+    --direction-fields: column;
+    --width-item: 100%;
+    --display-button: none;
+    --display-button-adaptive: flex
+  }
+}
+
+._FormConsultationTemplate_ejpei_15 ._checkbox_ejpei_129 {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem
+}

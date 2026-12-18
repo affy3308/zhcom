@@ -1,0 +1,287 @@
+._BentoCard_pt0tj_15 {
+  background-color: var(--base-100);
+  border-radius: var(--radius-32);
+  isolation: isolate;
+  overflow: hidden;
+  position: relative
+}
+
+@media(max-width:1279.98px) {
+  ._BentoCard_pt0tj_15 {
+    border-radius: var(--radius-24)
+  }
+}
+
+._BentoCard_pt0tj_15.__overlay_pt0tj_27:after {
+  background: var(--gradient-black-linear-30);
+  content: "";
+  height: 22.7rem;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  transform: translateZ(0);
+  width: 100%;
+  z-index: 1
+}
+
+._BentoCard_pt0tj_15.__hover_pt0tj_39 {
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._BentoCard_pt0tj_15.__size-4_pt0tj_43 ._title_pt0tj_43 {
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._BentoCard_pt0tj_15.__size-4_pt0tj_43 ._title_pt0tj_43 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._BentoCard_pt0tj_15.__size-4_pt0tj_43 ._title_pt0tj_43 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    letter-spacing: -.036rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:1279.98px) {
+  ._BentoCard_pt0tj_15:nth-child(3).__size-4_pt0tj_43 ._title_pt0tj_43 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    letter-spacing: -.036rem;
+    line-height: 100%
+  }
+}
+
+._BentoCard_pt0tj_15.__banner_pt0tj_73 {
+  text-align: center
+}
+
+._BentoCard_pt0tj_15.__banner_pt0tj_73,
+._BentoCard_pt0tj_15.__banner_pt0tj_73 ._content_pt0tj_78 {
+  align-items: center;
+  justify-content: center
+}
+
+@media(max-width:1279.98px) {
+  ._BentoCard_pt0tj_15.__banner_pt0tj_73 ._title_pt0tj_43 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: -.04rem;
+    line-height: 100%
+  }
+}
+
+._BentoCard_pt0tj_15.__small_pt0tj_90 ._title_pt0tj_43 {
+  color: var(--primary-600);
+  font-size: 12.9rem;
+  font-weight: 500;
+  letter-spacing: -.258rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._BentoCard_pt0tj_15.__small_pt0tj_90 ._title_pt0tj_43 {
+    font-size: 7.2rem;
+    letter-spacing: -.0144rem;
+    line-height: 73%
+  }
+}
+
+._BentoCard_pt0tj_15.__small_pt0tj_90 ._description_pt0tj_104 {
+  color: var(--base-800);
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: -.04rem;
+  line-height: 100%;
+  margin-top: auto
+}
+
+@media(max-width:1279.98px) {
+  ._BentoCard_pt0tj_15.__small_pt0tj_90 ._description_pt0tj_104 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: -.024rem;
+    line-height: 100%
+  }
+}
+
+:is(._BentoCard_pt0tj_15.__project_pt0tj_120, ._BentoCard_pt0tj_15.__video_pt0tj_120) ._title_pt0tj_43 {
+  color: var(--base-0);
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%;
+  text-align: left
+}
+
+@media(max-width:1279.98px) {
+  :is(._BentoCard_pt0tj_15.__project_pt0tj_120, ._BentoCard_pt0tj_15.__video_pt0tj_120) ._title_pt0tj_43 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  :is(._BentoCard_pt0tj_15.__project_pt0tj_120, ._BentoCard_pt0tj_15.__video_pt0tj_120) ._title_pt0tj_43 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    letter-spacing: -.036rem;
+    line-height: 100%
+  }
+}
+
+:is(._BentoCard_pt0tj_15.__project_pt0tj_120, ._BentoCard_pt0tj_15.__video_pt0tj_120) ._description_pt0tj_104 {
+  color: var(--base-0);
+  text-align: left
+}
+
+@media(max-width:1279.98px) {
+  :is(._BentoCard_pt0tj_15.__project_pt0tj_120, ._BentoCard_pt0tj_15.__video_pt0tj_120) ._description_pt0tj_104 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    letter-spacing: -.0195rem;
+    line-height: 130%;
+    margin-top: 1.6rem
+  }
+}
+
+@media(max-width:767.98px) {
+  :is(._BentoCard_pt0tj_15.__project_pt0tj_120, ._BentoCard_pt0tj_15.__video_pt0tj_120) ._description_pt0tj_104 {
+    margin-top: 1.2rem
+  }
+}
+
+:is(._BentoCard_pt0tj_15.__project_pt0tj_120, ._BentoCard_pt0tj_15.__video_pt0tj_120) ._content_pt0tj_78 {
+  align-items: flex-start;
+  justify-content: flex-start
+}
+
+@media(max-width:1279.98px) {
+  :is(._BentoCard_pt0tj_15.__project_pt0tj_120, ._BentoCard_pt0tj_15.__video_pt0tj_120) ._button_pt0tj_167 {
+    bottom: 2.4rem;
+    right: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  :is(._BentoCard_pt0tj_15.__project_pt0tj_120, ._BentoCard_pt0tj_15.__video_pt0tj_120) ._button_pt0tj_167 {
+    bottom: 2rem;
+    right: 2rem
+  }
+}
+
+._background_pt0tj_179 {
+  inset: 0;
+  position: absolute;
+  z-index: 1
+}
+
+._image_pt0tj_185 {
+  height: 100%
+}
+
+._content_pt0tj_78 {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 3.2rem;
+  position: relative;
+  z-index: 2
+}
+
+@media(max-width:1279.98px) {
+  ._content_pt0tj_78 {
+    padding: 2.4rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._content_pt0tj_78 {
+    padding: 2rem
+  }
+}
+
+._title_pt0tj_43 {
+  color: var(--base-800);
+  font-size: 4rem;
+  font-weight: 500;
+  letter-spacing: -.12rem;
+  line-height: 100%
+}
+
+._title_pt0tj_43.__white_pt0tj_215 {
+  color: var(--base-0)
+}
+
+@media(max-width:1279.98px) {
+  ._title_pt0tj_43 {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._title_pt0tj_43 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+._description_pt0tj_104 {
+  color: var(--base-700);
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -.04rem;
+  line-height: 130%;
+  margin-top: 2.4rem
+}
+
+@media(max-width:767.98px) {
+  ._description_pt0tj_104 {
+    margin-top: .8rem
+  }
+}
+
+._button_pt0tj_167 {
+  bottom: 3.2rem;
+  left: 3.2rem;
+  position: absolute;
+  z-index: 2
+}
+
+._button_pt0tj_167.__right_pt0tj_255 {
+  left: unset;
+  right: 3.2rem
+}
+
+@media(max-width:1279.98px) {
+  ._button_pt0tj_167.__right_pt0tj_255 {
+    bottom: 2.4rem;
+    right: 2.4rem
+  }
+}
+
+._video_pt0tj_266 {
+  height: 0;
+  opacity: 0;
+  width: 0
+}

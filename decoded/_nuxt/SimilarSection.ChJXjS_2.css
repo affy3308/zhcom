@@ -1,0 +1,218 @@
+._SimilarSlider_148zo_15 {
+  position: relative
+}
+
+._SimilarSlider_148zo_15.__noContainer_148zo_18 {
+  min-width: 0;
+  width: 100%
+}
+
+._SimilarSlider_148zo_15.__medium_148zo_22 ._sliderWrapper_148zo_22 {
+  height: 46.3rem
+}
+
+@media(max-width:1279.98px) {
+  ._SimilarSlider_148zo_15.__medium_148zo_22 ._sliderWrapper_148zo_22 {
+    height: 42.3rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._SimilarSlider_148zo_15.__medium_148zo_22 ._sliderWrapper_148zo_22 {
+    height: 41.6rem
+  }
+}
+
+._SimilarSlider_148zo_15.__large_148zo_35 ._sliderWrapper_148zo_22 {
+  height: 53rem
+}
+
+@media(max-width:1279.98px) {
+  ._SimilarSlider_148zo_15.__large_148zo_35 ._sliderWrapper_148zo_22 {
+    height: 43.5rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._SimilarSlider_148zo_15.__large_148zo_35 ._sliderWrapper_148zo_22 {
+    height: 41.9rem
+  }
+}
+
+._slider_148zo_22 {
+  height: calc(100% + 4rem);
+  margin: -2rem;
+  overflow: hidden;
+  padding: 2rem
+}
+
+._slider_148zo_22:not(.swiper-initialized) .swiper-wrapper {
+  column-gap: var(--gap-desktop)
+}
+
+@media(max-width:1279.98px) {
+  ._slider_148zo_22:not(.swiper-initialized) .swiper-wrapper {
+    column-gap: var(--gap-tablet)
+  }
+}
+
+@media(max-width:767.98px) {
+  ._slider_148zo_22:not(.swiper-initialized) .swiper-wrapper {
+    column-gap: var(--gap-mobile)
+  }
+}
+
+._slider_148zo_22 .swiper-slide {
+  width: calc((100% - var(--gap-desktop)*(var(--slides-desktop) - 1))/var(--slides-desktop))
+}
+
+@media(max-width:1279.98px) {
+  ._slider_148zo_22 .swiper-slide {
+    width: calc((100% - var(--gap-tablet)*(var(--slides-tablet) - 1))/var(--slides-tablet))
+  }
+}
+
+@media(max-width:767.98px) {
+  ._slider_148zo_22 .swiper-slide {
+    width: calc((100% - var(--gap-mobile)*(var(--slides-mobile) - 1))/var(--slides-mobile))
+  }
+}
+
+._sliderWrapper_148zo_22 {
+  position: relative
+}
+
+._swiper-wrapper_148zo_55 {
+  align-items: stretch;
+  display: flex;
+  height: 100%
+}
+
+._slide_148zo_22,
+._swiper-slide_148zo_68 {
+  display: flex;
+  flex-direction: column
+}
+
+._bullets_148zo_98 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._bullets_148zo_98 {
+    display: flex;
+    padding-top: 3.2rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._bullets_148zo_98 {
+    padding-top: 2.4rem
+  }
+}
+
+._SimilarSection_pidhh_15 {
+  background-color: var(--base-100);
+  border-radius: var(--radius-40);
+  overflow-x: hidden;
+  padding: 6.4rem 0
+}
+
+@media(max-width:1279.98px) {
+  ._SimilarSection_pidhh_15 {
+    border-radius: unset;
+    padding: 4rem 0
+  }
+}
+
+@media(max-width:767.98px) {
+  ._SimilarSection_pidhh_15 {
+    padding: 3.2rem 0
+  }
+}
+
+._SimilarSection_pidhh_15.__light_pidhh_32 {
+  background-color: var(--base-0);
+  border-radius: unset
+}
+
+._SimilarSection_pidhh_15.__light_pidhh_32 ._top_pidhh_36 {
+  margin-bottom: 3.2rem
+}
+
+@media(max-width:767.98px) {
+  ._SimilarSection_pidhh_15.__light_pidhh_32 ._top_pidhh_36 {
+    margin-bottom: 2.4rem
+  }
+}
+
+._SimilarSection_pidhh_15.__light_pidhh_32 ._title_pidhh_44 {
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -.075rem;
+  line-height: 100%
+}
+
+@media(max-width:767.98px) {
+  ._SimilarSection_pidhh_15.__light_pidhh_32 ._title_pidhh_44 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+._sliderWrapper_pidhh_59 {
+  display: flex
+}
+
+._top_pidhh_36 {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4.8rem
+}
+
+@media(max-width:1279.98px) {
+  ._top_pidhh_36 {
+    margin-bottom: 3.2rem;
+    padding: 0 2.5rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._top_pidhh_36 {
+    margin-bottom: 2.4rem;
+    padding: 0 2rem
+  }
+
+  ._navigation_pidhh_83 {
+    display: none
+  }
+}
+
+._title_pidhh_44 {
+  color: var(--base-800);
+  font-size: 4rem;
+  font-weight: 500;
+  letter-spacing: -.12rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._title_pidhh_44 {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._title_pidhh_44 {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}

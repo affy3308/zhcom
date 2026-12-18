@@ -1,0 +1,39 @@
+._ShareButton_1707a_15 {
+  display: inline-block;
+  width: max-content
+}
+
+._link_1707a_20 {
+  align-items: center;
+  border-radius: .4rem;
+  cursor: pointer;
+  display: flex;
+  height: 4rem;
+  padding: 0 1.2rem;
+  transition: var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none;
+  white-space: nowrap
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._link_1707a_20:hover {
+    background-color: var(--base-100)
+  }
+}
+
+._link_1707a_20 svg {
+  margin-right: 1.2rem
+}
+
+._btnText_1707a_40 {
+  font-size: 1.3rem;
+  font-weight: 400;
+  letter-spacing: -.0195rem;
+  line-height: 130%;
+  margin-left: .8rem
+}
+
+._content_1707a_48 {
+  background-color: var(--opacity-black-60)
+}

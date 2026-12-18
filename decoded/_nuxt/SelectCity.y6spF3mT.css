@@ -1,0 +1,175 @@
+._SelectCity_1uzti_15 {
+  display: flex
+}
+
+._SelectCity_1uzti_15.__medium_1uzti_18 :is(._project_1uzti_19, ._title_1uzti_18) {
+  font-size: 4rem;
+  font-weight: 500;
+  letter-spacing: -.12rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._SelectCity_1uzti_15.__medium_1uzti_18 :is(._project_1uzti_19, ._title_1uzti_18) {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%
+  }
+}
+
+@media(max-width:767.98px) {
+  ._SelectCity_1uzti_15.__medium_1uzti_18 :is(._project_1uzti_19, ._title_1uzti_18) {
+    font-size: 2.4rem;
+    font-weight: 500;
+    letter-spacing: -.06rem;
+    line-height: 100%
+  }
+}
+
+._SelectCity_1uzti_15.__medium_1uzti_18 ._project_1uzti_19 {
+  color: var(--primary-600)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._SelectCity_1uzti_15.__medium_1uzti_18 ._project_1uzti_19:hover {
+    color: var(--primary-900)
+  }
+}
+
+._SelectCity_1uzti_15.__large_1uzti_51 :is(._project_1uzti_19, ._title_1uzti_18) {
+  font-size: 4rem;
+  font-weight: 500;
+  letter-spacing: -.12rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._SelectCity_1uzti_15.__large_1uzti_51 :is(._project_1uzti_19, ._title_1uzti_18) {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%
+  }
+}
+
+._SelectCity_1uzti_15.__large_1uzti_51 ._project_1uzti_19 {
+  color: var(--primary-600);
+  overflow: visible
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._SelectCity_1uzti_15.__large_1uzti_51 ._project_1uzti_19:hover {
+    color: var(--primary-900)
+  }
+}
+
+._SelectCity_1uzti_15.__small_1uzti_76 :is(._project_1uzti_19, ._title_1uzti_18) {
+  font-size: 4rem;
+  font-weight: 500;
+  letter-spacing: -.12rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._SelectCity_1uzti_15.__small_1uzti_76 :is(._project_1uzti_19, ._title_1uzti_18) {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%
+  }
+}
+
+._SelectCity_1uzti_15.__small_1uzti_76 ._project_1uzti_19 {
+  color: var(--primary-600)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  ._SelectCity_1uzti_15.__small_1uzti_76 ._project_1uzti_19:hover {
+    color: var(--primary-900)
+  }
+}
+
+._SelectCity_1uzti_15.__xLarge_1uzti_100 ._title_1uzti_18 {
+  font-size: 4.8rem;
+  font-weight: 500;
+  letter-spacing: -.144rem;
+  line-height: 100%
+}
+
+@media(max-width:1279.98px) {
+  ._SelectCity_1uzti_15.__xLarge_1uzti_100 ._title_1uzti_18 {
+    font-size: 3rem;
+    font-weight: 500;
+    letter-spacing: -.075rem;
+    line-height: 100%
+  }
+}
+
+@media(min-width:1280px) {
+  ._SelectCity_1uzti_15.__largeTitle_1uzti_115 :is(._project_1uzti_19, ._title_1uzti_18) {
+    font-size: 4.8rem;
+    font-weight: 500;
+    letter-spacing: -.144rem;
+    line-height: 100%
+  }
+}
+
+._SelectCity_1uzti_15.__wrapCity_1uzti_123 {
+  flex-wrap: wrap
+}
+
+._SelectCity_1uzti_15.__wrapCity_1uzti_123 ._title_1uzti_18.__mobile_1uzti_126 {
+  display: inline-block
+}
+
+@media(max-width:767.98px) {
+  ._SelectCity_1uzti_15 {
+    display: inline-block;
+    width: 100%
+  }
+}
+
+._title_1uzti_18 {
+  margin-bottom: .4rem;
+  margin-right: 1.2rem;
+  opacity: 1
+}
+
+._title_1uzti_18.__mobile_1uzti_126 {
+  display: none
+}
+
+@media(max-width:1279.98px) {
+  ._title_1uzti_18 {
+    margin-right: .8rem
+  }
+}
+
+@media(max-width:767.98px) {
+  ._title_1uzti_18 {
+    margin-bottom: 0
+  }
+
+  ._title_1uzti_18.__mobile_1uzti_126 {
+    display: inline-block
+  }
+}
+
+._titleText_1uzti_158.__adaptive_1uzti_158 {
+  display: none
+}
+
+@media(max-width:767.98px) {
+  ._titleText_1uzti_158.__desktop_1uzti_162 {
+    display: none
+  }
+
+  ._titleText_1uzti_158.__adaptive_1uzti_158 {
+    display: inline
+  }
+}
+
+._row_1uzti_170 {
+  display: inline-flex
+}

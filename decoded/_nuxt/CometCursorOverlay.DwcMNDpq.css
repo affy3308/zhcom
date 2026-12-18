@@ -1,0 +1,19 @@
+._CometCursorOverlay_1ddkv_15 {
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 50
+}
+
+@media(max-width:1279.98px) {
+  ._CometCursorOverlay_1ddkv_15 {
+    display: none
+  }
+}
+
+._canvas_1ddkv_27 {
+  height: 100%;
+  inset: 0;
+  position: absolute;
+  width: 100%
+}

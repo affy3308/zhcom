@@ -1,0 +1,80 @@
+._LotTooltipButton_umoda_15 ._button_umoda_15 {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  ._LotTooltipButton_umoda_15 ._button_umoda_15.__icon_umoda_22:after {
+    content: "";
+    height: 100%;
+    left: 50%;
+    min-height: 4.4rem;
+    min-width: 4.4rem;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%
+  }
+}
+
+._LotTooltipButton_umoda_15.__medium_umoda_34 ._button_umoda_15.__icon_umoda_22 {
+  height: 2.4rem;
+  width: 2.4rem
+}
+
+._LotTooltipButton_umoda_15.__large_umoda_38 ._button_umoda_15.__icon_umoda_22 {
+  height: 3.2rem;
+  width: 3.2rem
+}
+
+._LotTooltipButton_umoda_15.__active_umoda_42 ._icon_umoda_42 {
+  color: var(--error-500)
+}
+
+._LotTooltipButton_umoda_15.__active_umoda_42 ._icon_umoda_42.__fill_umoda_45 {
+  opacity: 1;
+  transform: scale(1)
+}
+
+@media(-ms-high-contrast:active), (-ms-high-contrast:none), (hover) {
+  :not(._LotTooltipButton_umoda_15.__active_umoda_42) ._button_umoda_15:hover ._icon_umoda_42 {
+    color: var(--error-300)
+  }
+
+  :not(._LotTooltipButton_umoda_15.__active_umoda_42) ._button_umoda_15:hover ._icon_umoda_42.__fill_umoda_45 {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+._LotTooltipButton_umoda_15 ._icon_umoda_42 {
+  color: var(--base-800);
+  cursor: pointer;
+  margin: 0;
+  position: absolute;
+  transition: color var(--default-transition), opacity var(--default-transition), transform var(--default-transition);
+  -webkit-user-select: none;
+  user-select: none
+}
+
+._LotTooltipButton_umoda_15 ._icon_umoda_42.__fill_umoda_45 {
+  opacity: 0;
+  transform: scale(.5);
+  z-index: 1
+}
+
+._text_umoda_72 {
+  font-family: var(--additional-font);
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: -.0195rem;
+  letter-spacing: 0;
+  line-height: 110%
+}
+
+._wrapper_46tf2_15 {
+  display: inline-block;
+  width: max-content
+}
